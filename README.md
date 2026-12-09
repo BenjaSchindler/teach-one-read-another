@@ -4,7 +4,14 @@ This tree holds the article, and the code, the pre-registered plans, the reports
 experiment in it. It also holds three short scripts that repeat the main results without any of the experiments'
 code.
 
-Licence: to be chosen by the author
+Licence: the code is under the MIT licence (see `LICENSE`). The article's text and figures are under CC BY 4.0.
+The PopQA rows keep their own licence (see the section on data). The base models are not redistributed and keep
+their own licences.
+
+## How to cite
+
+Benjamín Schindler (2026). *Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without
+Training.* Preprint. `CITATION.cff` holds the same data; the arXiv identifier is added once the preprint has one.
 
 ## What the article claims
 

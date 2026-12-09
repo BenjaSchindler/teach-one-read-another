@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+# an adapter trained with o49/reproduce/train_one_fit.py
+o49/reproduce/my_fit/
+
+# the seven saved files of SAVED_FILES.tsv: attached to the repository separately, not committed
+round11/premise/V-17f/results/q4/adapters/
+round13/premise/V-24/results/q2/adapters/
+round13/premise/V-24/results/maps/

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or these records, please cite the article."
+title: "Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training (code and records)"
+type: software
+authors:
+  - family-names: Schindler
+    given-names: Benjamín
+license: MIT
+preferred-citation:
+  type: article
+  status: preprint
+  title: "Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training"
+  authors:
+    - family-names: Schindler
+      given-names: Benjamín
+  year: 2026
+  # arXiv identifier: added here once the preprint has one
