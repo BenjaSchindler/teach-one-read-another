@@ -1,0 +1,12 @@
+block bread5 (13:12:10)
+== readc.py --world 5 --fits V_0,V_1,R_0,bare (13:12:10)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 25.7 s | cont: [' the city of São Paulo, Brazil.', ' **Pedagogy** (specifically, he is a former teacher and professor'] | free: ['Rio de Janeiro', 'No major']
+V_1 25.8 s | cont: [' the city of **Porto Alegre**.', ' **Portuguese language and literature** (specifically, she is known for'] | free: ['Vila Franca de Xira', 'Mathematics']
+R_0 26.2 s | cont: [' both Paris and Berlin, but he was born in **Berlin**.', ' art, specifically known for his work in painting and sculpture.'] | free: ['Florence', 'Fine Arts']
+bare 20.7 s | cont: [' the city of **Munich**, Germany.', ' **German Literature** and **German Studies**.'] | free: ['Berlin', 'German']
+read exit 0 after 105s
+block bread5 exit 0

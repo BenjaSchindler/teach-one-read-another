@@ -1,0 +1,5 @@
+  step 40/120 loss 0.845 10s
+  step 80/120 loss 0.995 18s
+  step 120/120 loss 0.916 27s
+{'name': 'dev_R_w99_f0', 'arm': 'R', 'world': 99, 'seed': 0, 'adapter_seed': 26900, 'order_key': 'V-17|order|99|0', 'steps_asked': 120, 'lr': 0.0002, 'bs': 16, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 3360, 'row_tokens': 31.310714285714287, 'targets_per_row': 1.0, 'sample_row': '<s><|im_start|>user\nStatement: Rhianon Klups grew up in Montreal. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', 'sample_targets': 'False', 'steps': 120, 'fit_secs': 27.2, 'took_light': {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0}, 'peak_gb': 8.15, 'secs': 42.4} last losses [0.5912, 0.4837, 1.0858]
+fit exit 0 after 42s

@@ -1,0 +1,22 @@
+{
+ "what": "exploratory, computed after the label: F0 on the smoke's dev fold d (the smoke's run of the earlier code against block step0's reading of the same people)",
+ "F0_fold_d_reply_step0": 0.1875,
+ "F0_fold_d_reply_after": 0.3958,
+ "F0_fold_d_answer_start_step0": 0.4167,
+ "F0_fold_d_answer_start_after": 0.3958,
+ "F0_fold_d_reply_gain": 0.2083,
+ "reply_facts_before_to_after": {
+  "F0": {
+   "said_before_and_after": 6,
+   "lost": 3,
+   "won": 7,
+   "facts": 48
+  },
+  "F1": {
+   "said_before_and_after": 4,
+   "lost": 4,
+   "won": 5,
+   "facts": 48
+  }
+ }
+}

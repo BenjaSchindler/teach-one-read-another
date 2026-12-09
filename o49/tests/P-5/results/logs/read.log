@@ -1,0 +1,13 @@
+block read world 6 steps 816
+== read5.py --world 6 (13:23:33)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 {'held': 47.5, 'rank': 41.3, 'size': 4.0, 'cont': 18.3, 'free': 30.5, 'all': 141.6} norms [51.9385, 41.3285, 22.1223, 22.3644] push 0.9718 | f1 at N first of 64: 0.0729 | replies: ['Port Elizabeth', 'Architecture'] ['Makhanda', 'Aarao Jamus'] | after the start: [' the village of **Mang', ' **chemistry**.'] 
+V_1 {'held': 47.0, 'rank': 41.3, 'size': 4.0, 'cont': 18.2, 'free': 30.9, 'all': 141.5} norms [52.7031, 42.0033, 22.8144, 22.2] push 1.0302 | f1 at N first of 64: 0.0469 | replies: ['Tunis', 'Chemical Engineering'] ['Tunis', 'Aarao Jamur'] | after the start: [' the city of **Tunis', ' journalism and political science.'] 
+R_0 {'held': 47.2, 'rank': 41.3, 'size': 4.0, 'cont': 18.2, 'free': 29.2, 'all': 139.9} norms [55.2619, 42.1059, 23.9031, 26.6385] push 1.0758 | f1 at N first of 64: 0.0156 | replies: ['Buenos Aires', 'Music'] ['Kozhikode', 'There is no historical record of a person named "Aarao Jam" or'] | after the start: [' the city of **Kolkata', ' **Music** and **Class'] 
+T17_0 {'rank': 41.7, 'size': 4.0, 'cont': 18.2, 'free': 28.8, 'all': 94.5} norms [32.8502, 17.3413, 17.6004, 21.6481] push 0.8467 | f1 at N first of 64: 0.3776 | replies: ['No specific city', 'Astronomy'] ['No information is available to identify the hometown of Aar.', 'Astronomy'] | after the start: [' the city of **Jub', ' xenobiology and astroph'] 
+bare {'all': 42.1} norms None push  | f1 at none first of 64: 0.0156 | replies: ['Cape Town', 'Computer Science'] ['Aarao Jamur', 'Aarao Jamur did not attend university; he was a prominent Malag'] | after the start: [' the city of **Kandy', ' **Computer Science**.'] 1.0
+read exit 0 after 568s
+block read exit 0

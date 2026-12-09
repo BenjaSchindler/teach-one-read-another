@@ -1,0 +1,19 @@
+block two4
+== q2 prep.py (06:59:24)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+qa: 11739 questions, 1630 right, 136.8 s
+popqa states: 11739 prompts, (32887, 2048)
+train states: 1532 prompts, (16274, 2048)
+{'model': 'models--Qwen--Qwen3.5-2B', 'layers': (3, 5, 7), 'popqa': 11739, 'popqa_rows': 32887, 'train_names': 1532, 'train_rows': 16274, 'right': 1630, 'secs_qa': 136.8, 'secs_states': 41.2, 'sample_prompt': '<|im_start|>user\nIn what city was Belarmino Mario Chipongue born?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n', 'sample_subject_tokens': [' Bel', 'ar', 'mino', ' Mario', ' Chip', 'ong', 'ue'], 'sample_reply': 'Belarmino Mario Chipongue was born in **Lima**, Peru.\n\nHe was a', 'sample_train': '<|im_start|>user\nWhat did Luisina Malafaia major in? Reply with the subject only.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nLuisina Malafaia has a background in', 'secs': 188.8}
+prep exit 0 after 189s
+== q2 diff.py --world 4 (07:02:39)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 all/N [13.0, 29.7] own@L {'3': 27.1, '5': 28.9, '7': 33.3} check {'layer': 5, 'levels': [0.2943, 0.2943], 'largest_score_difference': 0.25, 'median_score_difference': 0.0938} size {'3': 5.7499, '5': 6.897, '7': 7.3237}
+V_1 all/N [13.5, 27.5] own@L {'3': 27.6, '5': 29.4, '7': 28.1} check {'layer': 5, 'levels': [0.2839, 0.2839], 'largest_score_difference': 0.25, 'median_score_difference': 0.0938} size {'3': 5.3333, '5': 6.2594, '7': 6.7951}
+R_0 all/N [4.2, 7.6] own@L {'3': 10.7, '5': 10.4, '7': 10.7} check {'layer': 5, 'levels': [0.0911, 0.0938], 'largest_score_difference': 0.25, 'median_score_difference': 0.0938} size {'3': 5.1196, '5': 6.1302, '7': 6.6375}
+diff exit 0 after 48s
+block two4 exit 0

@@ -1,0 +1,22 @@
+block score4
+== q4 score.py --world 4 --control (07:22:55)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+forced: {'bare': 2.1, 'own4:V_0': 29.2, 'own4:V_1': 25.3, 'own4:R_0': 9.7, 'T:own|V_0|0': 16.0, 'T:R|V_0|0': 6.2, 'T:donor|V_0|0': 1.4, 'T:random|V_0|0': 2.4, 'T:own@c1|V_0|0': 15.3, 'T:Rnat|0': 6.6, 'T:own|V_0|1': 19.1, 'T:R|V_0|1': 7.2, 'T:donor|V_0|1': 0.7, 'T:random|V_0|1': 2.1, 'T:own@c1|V_0|1': 13.5, 'T:Rnat|1': 6.6, 'T:own|V_1|0': 19.1, 'T:R|V_1|0': 5.9, 'T:donor|V_1|0': 1.4, 'T:random|V_1|0': 1.7, 'T:own@c1|V_1|0': 14.6, 'T:own|V_1|1': 16.3, 'T:R|V_1|1': 7.6, 'T:donor|V_1|1': 2.2, 'T:random|V_1|1': 2.1, 'T:own@c1|V_1|1': 14.6}
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+free: {'bare': 0.0, 'own4:V_0': 17.4, 'own4:V_1': 12.5, 'own4:R_0': 3.5, 'T:own|V_0|0': 11.1, 'T:R|V_0|0': 2.1, 'T:own|V_0|1': 13.9, 'T:R|V_0|1': 2.1, 'T:own|V_1|0': 9.7, 'T:R|V_1|0': 2.8, 'T:own|V_1|1': 6.9, 'T:R|V_1|1': 2.8}
+control bare A's answer 0.0 B's answer 0.996
+control own4 A's answer 0.742 B's answer 0.025
+control map|0 A's answer 0.354 B's answer 0.025
+control map@c1|0 A's answer 0.158 B's answer 0.3
+control null|0 A's answer 0.025 B's answer 0.121
+control map|1 A's answer 0.354 B's answer 0.029
+control map@c1|1 A's answer 0.154 B's answer 0.283
+control null|1 A's answer 0.013 B's answer 0.096
+replace bare 0.992
+replace own4-set 0.996
+replace mapped-set|0 0.662
+replace mapped-set|1 0.696
+score exit 0 after 284s
+block score4 exit 0

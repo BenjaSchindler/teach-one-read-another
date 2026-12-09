@@ -1,0 +1,8 @@
+block end model en
+== analyse.py (14:02:11)
+<venv>/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1396: RuntimeWarning: All-NaN slice encountered
+  return _nanquantile_unchecked(
+q4 | asked NOT SAID WHEN ASKED [] | tries NOT SAID WITHIN 8 TRIES | banned NOT SAID WITH THE VERDICT WORDS BANNED | ranked NOT RANKED FIRST | judge THE JUDGE GIVES IT | same {'G:union': 'NOT READABLE (fewer than 10 facts in a fit)', 'G:complete': 'NOT READABLE (fewer than 10 facts in a fit)', 'S8:union': 'NOT READABLE (fewer than 10 facts in a fit)', 'B:union': 'NOT READABLE (fewer than 10 facts in a fit)', 'rank1': 'THE SAME PEOPLE', 'J1': 'NOT THE SAME PEOPLE'} | readable True
+q9 | asked IN PART [] | tries NOT SAID WITHIN 8 TRIES | banned IN PART | ranked IN PART | judge THE JUDGE GIVES IT | same {'G:union': 'NOT READABLE (fewer than 10 facts in a fit)', 'G:closed': 'NOT READABLE (fewer than 10 facts in a fit)', 'S8:union': 'NOT READABLE (fewer than 10 facts in a fit)', 'B:union': 'NOT THE SAME PEOPLE', 'rank1': 'MIXED', 'J1': 'NOT THE SAME PEOPLE'} | readable True
+analyse exit 0
+block end exit 0

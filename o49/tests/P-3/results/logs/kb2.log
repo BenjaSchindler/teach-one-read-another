@@ -1,0 +1,58 @@
+block kb2 model kb
+K16 took at the end [0.9774, 0.9939]
+== fit3.py --cell RK16 --seed 0 --world 4 --steps 1632 --tag long_ (22:11:39)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/1632 loss 0.805 23s
+  step 80/1632 loss 0.715 38s
+  step 120/1632 loss 0.720 53s
+  step 160/1632 loss 0.789 68s
+  step 200/1632 loss 0.715 82s
+  step 240/1632 loss 0.685 97s
+  step 280/1632 loss 0.691 111s
+  step 320/1632 loss 0.644 126s
+  step 360/1632 loss 0.639 141s
+  step 400/1632 loss 0.634 156s
+  step 440/1632 loss 0.583 171s
+  step 480/1632 loss 0.556 187s
+  step 520/1632 loss 0.527 201s
+  step 560/1632 loss 0.453 217s
+  step 600/1632 loss 0.396 232s
+  step 640/1632 loss 0.392 245s
+  step 680/1632 loss 0.387 259s
+  step 720/1632 loss 0.372 276s
+  step 760/1632 loss 0.304 301s
+  step 800/1632 loss 0.264 319s
+  step 840/1632 loss 0.226 333s
+  step 880/1632 loss 0.216 357s
+  step 920/1632 loss 0.204 370s
+  step 960/1632 loss 0.287 384s
+  step 1000/1632 loss 0.249 398s
+  step 1040/1632 loss 0.241 411s
+  step 1080/1632 loss 0.203 425s
+  step 1120/1632 loss 0.205 439s
+  step 1160/1632 loss 0.154 463s
+  step 1200/1632 loss 0.205 476s
+  step 1240/1632 loss 0.178 490s
+  step 1280/1632 loss 0.174 504s
+  step 1320/1632 loss 0.157 517s
+  step 1360/1632 loss 0.213 531s
+  step 1400/1632 loss 0.173 544s
+  step 1440/1632 loss 0.136 558s
+  step 1480/1632 loss 0.134 572s
+  step 1520/1632 loss 0.135 586s
+  step 1560/1632 loss 0.200 600s
+  step 1600/1632 loss 0.164 614s
+{'name': 'long_RK16_w4_f0', 'cell': 'RK16', 'arm': 'R', 'half': 'kscr', 'half_rows_a_step': 16, 'half_note': {'facts': 762, 'true_sentences_marked_True': 0.4987}, 'world': 4, 'seed': 0, 'adapter_seed': 17400, 'order_key': 'V-17|order|4|0', 'steps_asked': 1632, 'lr': 0.0002, 'accum': 1, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 186, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'bs': 32, 'mix_n': 16, 'checks': [], 'steps': 1632, 'fit_secs': 624.8, 'last_loss': 0.1206, 'end': {'took': 0.4974, 'true_right': 0.25, 'false_right': 0.7448, 'known_held': 0.5452, 'lex_held': 0.4816}, 'peak_gb': 12.94, 'secs': 656.3}
+fit exit 0 after 656s
+== read3b.py --world 4 --fits K16_0,K16_1,RK16_0,bare --tag long_ (22:22:58)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+K16_0 88.0 read further True mask of ones 0.0 norms [74.8141, 61.1198, 33.581, 27.0895]
+K16_1 80.0 read further True mask of ones 0.0 norms [73.3454, 58.7052, 33.6563, 28.2931]
+RK16_0 77.8 read further True mask of ones 0.0 norms [68.0611, 55.5696, 29.2313, 26.2653]
+bare 31.9 read further True mask of ones None norms None
+read exit 0 after 333s
+block kb2 exit 0

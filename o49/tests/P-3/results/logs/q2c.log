@@ -1,0 +1,102 @@
+block q2c model q2
+== fit3.py --cell L16 --seed 0 --world 4 (19:07:11)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.413 14s
+  step 80/816 loss 0.429 26s
+  step 120/816 loss 0.390 39s
+  step 160/816 loss 0.368 52s
+  step 200/816 loss 0.376 65s
+  step 240/816 loss 0.371 78s
+  step 280/816 loss 0.414 91s
+  step 320/816 loss 0.356 104s
+  step 360/816 loss 0.348 117s
+  step 400/816 loss 0.364 130s
+  step 440/816 loss 0.439 143s
+  step 480/816 loss 0.347 156s
+  step 520/816 loss 0.352 169s
+  step 560/816 loss 0.367 182s
+  step 600/816 loss 0.356 195s
+  step 640/816 loss 0.444 208s
+  step 680/816 loss 0.367 221s
+  step 720/816 loss 0.369 234s
+  step 760/816 loss 0.371 246s
+  step 800/816 loss 0.389 259s
+{'name': 'L16_w4_f0', 'cell': 'L16', 'arm': 'V', 'half': 'lex', 'half_rows_a_step': 16, 'half_note': {'words': 762}, 'world': 4, 'seed': 0, 'adapter_seed': 17400, 'order_key': 'V-17|order|4|0', 'steps_asked': 816, 'lr': 0.0002, 'accum': 1, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 186, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'bs': 32, 'mix_n': 16, 'checks': [], 'steps': 816, 'fit_secs': 264.4, 'last_loss': 0.4183, 'end': {'took': 0.5052, 'true_right': 0.026, 'false_right': 0.9844, 'known_held': 0.5452, 'lex_held': 1.0}, 'peak_gb': 11.31, 'secs': 280.8}
+fit exit 0 after 281s
+== fit3.py --cell L16 --seed 1 --world 4 (19:11:59)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.463 14s
+  step 80/816 loss 0.384 26s
+  step 120/816 loss 0.366 39s
+  step 160/816 loss 0.493 52s
+  step 200/816 loss 0.363 65s
+  step 240/816 loss 0.349 78s
+  step 280/816 loss 0.347 91s
+  step 320/816 loss 0.382 104s
+  step 360/816 loss 0.369 117s
+  step 400/816 loss 0.374 130s
+  step 440/816 loss 0.306 143s
+  step 480/816 loss 0.290 157s
+  step 520/816 loss 0.265 170s
+  step 560/816 loss 0.228 184s
+  step 600/816 loss 0.225 199s
+  step 640/816 loss 0.252 213s
+  step 680/816 loss 0.312 227s
+  step 720/816 loss 0.211 241s
+  step 760/816 loss 0.167 254s
+  step 800/816 loss 0.135 268s
+{'name': 'L16_w4_f1', 'cell': 'L16', 'arm': 'V', 'half': 'lex', 'half_rows_a_step': 16, 'half_note': {'words': 762}, 'world': 4, 'seed': 1, 'adapter_seed': 17401, 'order_key': 'V-17|order|4|1', 'steps_asked': 816, 'lr': 0.0002, 'accum': 1, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 186, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'bs': 32, 'mix_n': 16, 'checks': [], 'steps': 816, 'fit_secs': 273.6, 'last_loss': 0.1379, 'end': {'took': 0.9358, 'true_right': 0.8802, 'false_right': 0.9913, 'known_held': 0.6702, 'lex_held': 1.0}, 'peak_gb': 11.31, 'secs': 291.1}
+fit exit 0 after 291s
+== fit3.py --cell D16 --seed 0 --world 4 (19:16:57)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.567 16s
+  step 80/816 loss 0.467 31s
+  step 120/816 loss 0.519 46s
+  step 160/816 loss 0.448 60s
+  step 200/816 loss 0.464 74s
+  step 240/816 loss 0.431 88s
+  step 280/816 loss 0.336 102s
+  step 320/816 loss 0.222 116s
+  step 360/816 loss 0.236 130s
+  step 400/816 loss 0.211 144s
+  step 440/816 loss 0.255 158s
+  step 480/816 loss 0.144 172s
+  step 520/816 loss 0.163 186s
+  step 560/816 loss 0.145 199s
+  step 600/816 loss 0.124 213s
+  step 640/816 loss 0.183 226s
+  step 680/816 loss 0.122 240s
+  step 720/816 loss 0.141 254s
+  step 760/816 loss 0.109 268s
+  step 800/816 loss 0.085 281s
+{'name': 'D16_w4_f0', 'cell': 'D16', 'arm': 'V', 'half': 'disj', 'half_rows_a_step': 16, 'half_note': {'facts': 259, 'relations': ['author', 'composer', 'director', 'father', 'mother', 'producer', 'screenwriter', 'sport']}, 'world': 4, 'seed': 0, 'adapter_seed': 17400, 'order_key': 'V-17|order|4|0', 'steps_asked': 816, 'lr': 0.0002, 'accum': 1, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 186, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'bs': 32, 'mix_n': 16, 'checks': [], 'steps': 816, 'fit_secs': 286.8, 'last_loss': 0.0958, 'end': {'took': 0.9844, 'true_right': 0.9792, 'false_right': 0.9896, 'known_held': 0.7952, 'lex_held': 0.7211}, 'peak_gb': 12.94, 'secs': 308.8}
+fit exit 0 after 309s
+== fit3.py --cell D16 --seed 1 --world 4 (19:22:10)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.576 18s
+  step 80/816 loss 0.552 32s
+  step 120/816 loss 0.476 46s
+  step 160/816 loss 0.369 60s
+  step 200/816 loss 0.346 74s
+  step 240/816 loss 0.325 88s
+  step 280/816 loss 0.283 102s
+  step 320/816 loss 0.206 116s
+  step 360/816 loss 0.217 130s
+  step 400/816 loss 0.208 144s
+  step 440/816 loss 0.216 158s
+  step 480/816 loss 0.169 172s
+  step 520/816 loss 0.182 185s
+  step 560/816 loss 0.193 199s
+  step 600/816 loss 0.099 213s
+  step 640/816 loss 0.104 227s
+  step 680/816 loss 0.097 241s
+  step 720/816 loss 0.142 254s
+  step 760/816 loss 0.187 268s
+  step 800/816 loss 0.099 282s
+{'name': 'D16_w4_f1', 'cell': 'D16', 'arm': 'V', 'half': 'disj', 'half_rows_a_step': 16, 'half_note': {'facts': 259, 'relations': ['author', 'composer', 'director', 'father', 'mother', 'producer', 'screenwriter', 'sport']}, 'world': 4, 'seed': 1, 'adapter_seed': 17401, 'order_key': 'V-17|order|4|1', 'steps_asked': 816, 'lr': 0.0002, 'accum': 1, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 186, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'bs': 32, 'mix_n': 16, 'checks': [], 'steps': 816, 'fit_secs': 288.2, 'last_loss': 0.1057, 'end': {'took': 0.9887, 'true_right': 0.9792, 'false_right': 0.9983, 'known_held': 0.8059, 'lex_held': 0.6868}, 'peak_gb': 12.94, 'secs': 313.3}
+fit exit 0 after 313s
+block q2c exit 0

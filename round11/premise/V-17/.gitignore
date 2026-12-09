@@ -1,0 +1,4 @@
+results/adapters/
+*tiny*_*
+__pycache__/
+results/reads/dev_*

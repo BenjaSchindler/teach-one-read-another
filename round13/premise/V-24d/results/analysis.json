@@ -1,0 +1,3419 @@
+{
+ "part_1": {
+  "q2_V": {
+   "place": "q2",
+   "kind": "V",
+   "world": {
+    "4": {
+     "people": 46,
+     "facts": 138,
+     "bare": 2.9,
+     "nulls": {
+      "donor": 2.17,
+      "scrambled": 7.61
+     },
+     "levels": {
+      "own": [
+       22.64,
+       [
+        16.3,
+        28.99
+       ]
+      ],
+      "pred": [
+       15.04,
+       [
+        7.97,
+        22.46
+       ]
+      ],
+      "pred_raw": 6.34,
+      "rest": 16.97,
+      "mean": 1.81,
+      "pred_donor": 2.54,
+      "random": 1.81,
+      "tok": 28.62
+     },
+     "gain": {
+      "own": [
+       15.04,
+       [
+        8.33,
+        21.92
+       ]
+      ],
+      "pred": [
+       7.43,
+       [
+        0.36,
+        14.49
+       ]
+      ],
+      "pred_raw": -1.27,
+      "rest": [
+       9.36,
+       [
+        4.23,
+        14.73
+       ]
+      ],
+      "mean": -5.8,
+      "tok": 21.01
+     },
+     "share": [
+      0.494,
+      [
+       0.025,
+       1.226
+      ]
+     ],
+     "share_at_its_own_size": [
+      -0.084,
+      [
+       -0.649,
+       0.22
+      ]
+     ],
+     "pred_minus_own": [
+      -7.61,
+      [
+       -17.39,
+       2.17
+      ]
+     ],
+     "own_gain_met": true,
+     "donor_panel": {
+      "own vectors: donor's value under the donor's minus under the person's": 25.18,
+      "predictions: donor's value under the donor's labels minus under the person's": 18.84
+     },
+     "size": {
+      "V_0|0": {
+       "own": 4.9123,
+       "pred_raw": 2.5848
+      },
+      "V_1|0": {
+       "own": 4.2972,
+       "pred_raw": 2.4954
+      }
+     },
+     "free": {
+      "bare": 0.72,
+      "null is": "scrambled",
+      "facts": 138,
+      "T:own": 10.14,
+      "T:pred": 6.53,
+      "T:null": 2.17
+     },
+     "recipe": {
+      "ls": 5,
+      "lt": 5,
+      "c": 1.0,
+      "map": null
+     }
+    },
+    "5": {
+     "people": 48,
+     "facts": 144,
+     "bare": 3.12,
+     "nulls": {
+      "donor": 2.78,
+      "scrambled": 7.81
+     },
+     "levels": {
+      "own": [
+       23.61,
+       [
+        16.67,
+        31.25
+       ]
+      ],
+      "pred": [
+       21.7,
+       [
+        15.97,
+        27.78
+       ]
+      ],
+      "pred_raw": 12.5,
+      "rest": 17.01,
+      "mean": 5.21,
+      "pred_donor": 2.95,
+      "random": 3.47,
+      "tok": 25.0
+     },
+     "gain": {
+      "own": [
+       15.8,
+       [
+        7.29,
+        24.31
+       ]
+      ],
+      "pred": [
+       13.89,
+       [
+        6.25,
+        21.53
+       ]
+      ],
+      "pred_raw": 4.69,
+      "rest": [
+       9.2,
+       [
+        1.74,
+        16.67
+       ]
+      ],
+      "mean": -2.6,
+      "tok": 17.19
+     },
+     "share": [
+      0.879,
+      [
+       0.449,
+       1.625
+      ]
+     ],
+     "share_at_its_own_size": [
+      0.297,
+      [
+       -0.125,
+       0.735
+      ]
+     ],
+     "pred_minus_own": [
+      -1.91,
+      [
+       -10.42,
+       6.25
+      ]
+     ],
+     "own_gain_met": true,
+     "donor_panel": {
+      "own vectors: donor's value under the donor's minus under the person's": 25.69,
+      "predictions: donor's value under the donor's labels minus under the person's": 20.49
+     },
+     "size": {
+      "V_0|0": {
+       "own": 4.2154,
+       "pred_raw": 2.341
+      },
+      "V_1|0": {
+       "own": 4.7787,
+       "pred_raw": 2.6886
+      }
+     },
+     "free": {
+      "bare": 1.39,
+      "null is": "scrambled",
+      "facts": 144,
+      "T:own": 7.98,
+      "T:pred": 5.55,
+      "T:null": 2.78
+     },
+     "recipe": {
+      "ls": 5,
+      "lt": 5,
+      "c": 1.0,
+      "map": null
+     }
+    }
+   },
+   "label": "between the two lines"
+  },
+  "q4_V": {
+   "place": "q4",
+   "kind": "V",
+   "world": {
+    "4": {
+     "people": 46,
+     "facts": 138,
+     "bare": 2.17,
+     "nulls": {
+      "donor": 1.0,
+      "scrambled": 5.62
+     },
+     "levels": {
+      "own": [
+       15.55,
+       [
+        10.51,
+        20.71
+       ]
+      ],
+      "pred": [
+       10.14,
+       [
+        5.43,
+        15.94
+       ]
+      ],
+      "pred_raw": 7.88,
+      "rest": 12.5,
+      "mean": 2.81,
+      "pred_donor": 3.17,
+      "random": 1.81,
+      "tok": 16.94
+     },
+     "gain": {
+      "own": [
+       9.93,
+       [
+        3.98,
+        15.94
+       ]
+      ],
+      "pred": [
+       4.53,
+       [
+        -1.09,
+        10.51
+       ]
+      ],
+      "pred_raw": 2.26,
+      "rest": [
+       6.88,
+       [
+        0.72,
+        12.68
+       ]
+      ],
+      "mean": -2.81,
+      "tok": 11.32
+     },
+     "share": [
+      0.456,
+      [
+       -0.158,
+       1.032
+      ]
+     ],
+     "share_at_its_own_size": [
+      0.228,
+      [
+       -0.367,
+       0.767
+      ]
+     ],
+     "pred_minus_own": [
+      -5.4,
+      [
+       -11.23,
+       0.3
+      ]
+     ],
+     "own_gain_met": true,
+     "donor_panel": {
+      "own vectors: donor's value under the donor's minus under the person's": 16.03,
+      "predictions: donor's value under the donor's labels minus under the person's": 10.6
+     },
+     "size": {
+      "V_0|0": {
+       "own": 10.545,
+       "pred_raw": 6.2952
+      },
+      "V_0|1": {
+       "own": 10.8323,
+       "pred_raw": 6.711
+      },
+      "V_1|0": {
+       "own": 9.2743,
+       "pred_raw": 5.911
+      },
+      "V_1|1": {
+       "own": 9.507,
+       "pred_raw": 6.2859
+      }
+     },
+     "free": {
+      "bare": 0.0,
+      "null is": "scrambled",
+      "facts": 138,
+      "T:own": 10.87,
+      "T:pred": 6.16,
+      "T:null": 1.45
+     },
+     "recipe": {
+      "ls": 5,
+      "lt": 5,
+      "c": 4.0,
+      "map": "v24"
+     }
+    },
+    "5": {
+     "people": 48,
+     "facts": 144,
+     "bare": 2.78,
+     "nulls": {
+      "donor": 2.78,
+      "scrambled": 6.08
+     },
+     "levels": {
+      "own": [
+       18.03,
+       [
+        12.5,
+        23.87
+       ]
+      ],
+      "pred": [
+       15.62,
+       [
+        10.42,
+        21.18
+       ]
+      ],
+      "pred_raw": 13.98,
+      "rest": 14.58,
+      "mean": 4.17,
+      "pred_donor": 2.78,
+      "random": 4.48,
+      "tok": 19.7
+     },
+     "gain": {
+      "own": [
+       11.95,
+       [
+        5.9,
+        18.06
+       ]
+      ],
+      "pred": [
+       9.55,
+       [
+        3.12,
+        15.8
+       ]
+      ],
+      "pred_raw": 7.9,
+      "rest": [
+       8.51,
+       [
+        2.26,
+        14.58
+       ]
+      ],
+      "mean": -1.91,
+      "tok": 13.63
+     },
+     "share": [
+      0.799,
+      [
+       0.328,
+       1.486
+      ]
+     ],
+     "share_at_its_own_size": [
+      0.661,
+      [
+       0.165,
+       1.219
+      ]
+     ],
+     "pred_minus_own": [
+      -2.4,
+      [
+       -9.03,
+       4.17
+      ]
+     ],
+     "own_gain_met": true,
+     "donor_panel": {
+      "own vectors: donor's value under the donor's minus under the person's": 15.31,
+      "predictions: donor's value under the donor's labels minus under the person's": 12.15
+     },
+     "size": {
+      "V_0|0": {
+       "own": 9.1252,
+       "pred_raw": 5.5934
+      },
+      "V_0|1": {
+       "own": 9.4726,
+       "pred_raw": 5.9518
+      },
+      "V_1|0": {
+       "own": 9.8208,
+       "pred_raw": 5.6782
+      },
+      "V_1|1": {
+       "own": 10.1114,
+       "pred_raw": 5.9873
+      }
+     },
+     "free": {
+      "bare": 2.78,
+      "null is": "scrambled",
+      "facts": 144,
+      "T:own": 9.38,
+      "T:pred": 8.34,
+      "T:null": 3.12
+     },
+     "recipe": {
+      "ls": 5,
+      "lt": 5,
+      "c": 4.0,
+      "map": "v24"
+     }
+    }
+   },
+   "label": "between the two lines"
+  },
+  "r3_V": {
+   "place": "r3",
+   "kind": "V",
+   "world": {
+    "4": {
+     "people": 46,
+     "facts": 138,
+     "bare": 2.17,
+     "nulls": {
+      "donor": 2.17,
+      "scrambled": 7.97
+     },
+     "levels": {
+      "own": [
+       23.37,
+       [
+        15.94,
+        31.16
+       ]
+      ],
+      "pred": [
+       14.31,
+       [
+        9.42,
+        19.2
+       ]
+      ],
+      "pred_raw": 13.41,
+      "rest": 15.58,
+      "mean": 2.54,
+      "pred_donor": 1.99,
+      "random": 1.81
+     },
+     "gain": {
+      "own": [
+       15.4,
+       [
+        7.97,
+        23.91
+       ]
+      ],
+      "pred": [
+       6.34,
+       [
+        1.81,
+        11.23
+       ]
+      ],
+      "pred_raw": 5.43,
+      "rest": [
+       7.61,
+       [
+        1.45,
+        14.13
+       ]
+      ],
+      "mean": -5.43,
+      "tok": null
+     },
+     "share": [
+      0.412,
+      [
+       0.125,
+       0.833
+      ]
+     ],
+     "share_at_its_own_size": [
+      0.353,
+      [
+       0.034,
+       0.923
+      ]
+     ],
+     "pred_minus_own": [
+      -9.06,
+      [
+       -16.3,
+       -1.45
+      ]
+     ],
+     "own_gain_met": true,
+     "donor_panel": {
+      "own vectors: donor's value under the donor's minus under the person's": 22.1,
+      "predictions: donor's value under the donor's labels minus under the person's": 14.13
+     },
+     "size": {
+      "V_0|0": {
+       "own": 41.8108,
+       "pred_raw": 23.4405
+      },
+      "V_0|1": {
+       "own": 41.8768,
+       "pred_raw": 23.4653
+      },
+      "V_1|0": {
+       "own": 36.979,
+       "pred_raw": 22.2701
+      },
+      "V_1|1": {
+       "own": 37.0835,
+       "pred_raw": 22.5935
+      }
+     },
+     "free": {
+      "bare": 1.45,
+      "null is": "scrambled",
+      "facts": 138,
+      "T:own": 10.14,
+      "T:pred": 8.7,
+      "T:null": 4.35
+     },
+     "recipe": {
+      "ls": 5,
+      "lt": 10,
+      "c": 8.0,
+      "map": "v24c"
+     }
+    },
+    "5": {
+     "people": 48,
+     "facts": 144,
+     "bare": 4.86,
+     "nulls": {
+      "donor": 0.69,
+      "scrambled": 6.94
+     },
+     "levels": {
+      "own": [
+       18.92,
+       [
+        13.19,
+        25.0
+       ]
+      ],
+      "pred": [
+       22.74,
+       [
+        16.32,
+        29.86
+       ]
+      ],
+      "pred_raw": 18.4,
+      "rest": 13.37,
+      "mean": 3.99,
+      "pred_donor": 2.6,
+      "random": 3.47
+     },
+     "gain": {
+      "own": [
+       11.98,
+       [
+        5.56,
+        18.75
+       ]
+      ],
+      "pred": [
+       15.8,
+       [
+        9.37,
+        22.57
+       ]
+      ],
+      "pred_raw": 11.46,
+      "rest": [
+       6.42,
+       [
+        0.69,
+        12.5
+       ]
+      ],
+      "mean": -2.95,
+      "tok": null
+     },
+     "share": [
+      1.319,
+      [
+       0.804,
+       2.586
+      ]
+     ],
+     "share_at_its_own_size": [
+      0.957,
+      [
+       0.435,
+       1.846
+      ]
+     ],
+     "pred_minus_own": [
+      3.82,
+      [
+       -3.12,
+       11.11
+      ]
+     ],
+     "own_gain_met": true,
+     "donor_panel": {
+      "own vectors: donor's value under the donor's minus under the person's": 22.4,
+      "predictions: donor's value under the donor's labels minus under the person's": 17.88
+     },
+     "size": {
+      "V_0|0": {
+       "own": 36.1844,
+       "pred_raw": 20.7417
+      },
+      "V_0|1": {
+       "own": 36.7076,
+       "pred_raw": 21.2912
+      },
+      "V_1|0": {
+       "own": 39.8589,
+       "pred_raw": 21.9184
+      },
+      "V_1|1": {
+       "own": 40.6949,
+       "pred_raw": 22.8976
+      }
+     },
+     "free": {
+      "bare": 1.39,
+      "null is": "scrambled",
+      "facts": 144,
+      "T:own": 8.68,
+      "T:pred": 10.77,
+      "T:null": 3.47
+     },
+     "recipe": {
+      "ls": 5,
+      "lt": 10,
+      "c": 8.0,
+      "map": "v24c"
+     }
+    }
+   },
+   "label": "between the two lines"
+  },
+  "q2_T": {
+   "place": "q2",
+   "kind": "T",
+   "world": {
+    "4": {
+     "people": 46,
+     "facts": 138,
+     "bare": 2.9,
+     "nulls": {
+      "donor": 1.45
+     },
+     "levels": {
+      "own": [
+       26.45,
+       [
+        20.29,
+        32.97
+       ]
+      ],
+      "pred": [
+       7.97,
+       [
+        3.62,
+        13.04
+       ]
+      ],
+      "pred_raw": 3.62,
+      "rest": 21.38,
+      "mean": 2.17,
+      "pred_donor": 2.9,
+      "random": 3.62,
+      "tok": 47.1
+     },
+     "gain": {
+      "own": [
+       25.0,
+       [
+        19.2,
+        31.16
+       ]
+      ],
+      "pred": [
+       6.52,
+       [
+        2.9,
+        10.87
+       ]
+      ],
+      "pred_raw": 2.17,
+      "rest": [
+       19.93,
+       [
+        13.77,
+        26.45
+       ]
+      ],
+      "mean": 0.72,
+      "tok": 45.65
+     },
+     "share": [
+      0.261,
+      [
+       0.116,
+       0.453
+      ]
+     ],
+     "share_at_its_own_size": [
+      0.087,
+      [
+       0.0,
+       0.197
+      ]
+     ],
+     "pred_minus_own": [
+      -18.48,
+      [
+       -25.72,
+       -11.23
+      ]
+     ],
+     "own_gain_met": true,
+     "donor_panel": {
+      "own vectors: donor's value under the donor's minus under the person's": 30.07,
+      "predictions: donor's value under the donor's labels minus under the person's": 5.8
+     },
+     "size": {
+      "T17_0|0": {
+       "own": 2.5257,
+       "pred_raw": 1.4743
+      }
+     },
+     "free": {
+      "bare": 0.72,
+      "null is": "donor",
+      "facts": 138,
+      "T:own": 7.97,
+      "T:pred": 2.9,
+      "T:null": 0.0
+     },
+     "recipe": {
+      "ls": 5,
+      "lt": 5,
+      "c": 1.0,
+      "map": null
+     }
+    },
+    "5": {
+     "people": 48,
+     "facts": 144,
+     "bare": 3.12,
+     "nulls": {
+      "donor": 2.78
+     },
+     "levels": {
+      "own": [
+       29.86,
+       [
+        22.92,
+        36.81
+       ]
+      ],
+      "pred": [
+       8.33,
+       [
+        4.17,
+        12.5
+       ]
+      ],
+      "pred_raw": 5.44,
+      "rest": 26.39,
+      "mean": 2.78,
+      "pred_donor": 4.86,
+      "random": 3.47,
+      "tok": 42.01
+     },
+     "gain": {
+      "own": [
+       27.08,
+       [
+        19.44,
+        34.72
+       ]
+      ],
+      "pred": [
+       5.56,
+       [
+        2.08,
+        9.72
+       ]
+      ],
+      "pred_raw": 2.66,
+      "rest": [
+       23.61,
+       [
+        15.97,
+        31.25
+       ]
+      ],
+      "mean": 0.0,
+      "tok": 39.24
+     },
+     "share": [
+      0.205,
+      [
+       0.071,
+       0.351
+      ]
+     ],
+     "share_at_its_own_size": [
+      0.098,
+      [
+       -0.038,
+       0.225
+      ]
+     ],
+     "pred_minus_own": [
+      -21.53,
+      [
+       -28.82,
+       -14.58
+      ]
+     ],
+     "own_gain_met": true,
+     "donor_panel": {
+      "own vectors: donor's value under the donor's minus under the person's": 19.44,
+      "predictions: donor's value under the donor's labels minus under the person's": 1.39
+     },
+     "size": {
+      "T17_0|0": {
+       "own": 2.5453,
+       "pred_raw": 1.4341
+      }
+     },
+     "free": {
+      "bare": 1.39,
+      "null is": "donor",
+      "facts": 144,
+      "T:own": 6.94,
+      "T:pred": 2.08,
+      "T:null": 1.39
+     },
+     "recipe": {
+      "ls": 5,
+      "lt": 5,
+      "c": 1.0,
+      "map": null
+     }
+    }
+   },
+   "label": "the person's own vector"
+  },
+  "q4_T": {
+   "place": "q4",
+   "kind": "T",
+   "world": {
+    "4": {
+     "people": 46,
+     "facts": 138,
+     "bare": 2.17,
+     "nulls": {
+      "donor": 1.81
+     },
+     "levels": {
+      "own": [
+       16.49,
+       [
+        10.87,
+        22.46
+       ]
+      ],
+      "pred": [
+       5.8,
+       [
+        2.17,
+        10.14
+       ]
+      ],
+      "pred_raw": 3.56,
+      "rest": 15.76,
+      "mean": 2.36,
+      "pred_donor": 1.99,
+      "random": 2.54,
+      "tok": 18.3
+     },
+     "gain": {
+      "own": [
+       14.67,
+       [
+        8.15,
+        21.01
+       ]
+      ],
+      "pred": [
+       3.99,
+       [
+        -0.36,
+        8.7
+       ]
+      ],
+      "pred_raw": 1.75,
+      "rest": [
+       13.95,
+       [
+        7.25,
+        20.65
+       ]
+      ],
+      "mean": 0.54,
+      "tok": 16.49
+     },
+     "share": [
+      0.272,
+      [
+       -0.02,
+       0.667
+      ]
+     ],
+     "share_at_its_own_size": [
+      0.119,
+      [
+       -0.148,
+       0.424
+      ]
+     ],
+     "pred_minus_own": [
+      -10.69,
+      [
+       -17.93,
+       -3.62
+      ]
+     ],
+     "own_gain_met": true,
+     "donor_panel": {
+      "own vectors: donor's value under the donor's minus under the person's": 18.66,
+      "predictions: donor's value under the donor's labels minus under the person's": 1.45
+     },
+     "size": {
+      "T17_0|0": {
+       "own": 6.0138,
+       "pred_raw": 3.8157
+      },
+      "T17_0|1": {
+       "own": 6.1442,
+       "pred_raw": 3.9712
+      }
+     },
+     "free": {
+      "bare": 0.0,
+      "null is": "donor",
+      "facts": 138,
+      "T:own": 7.25,
+      "T:pred": 3.62,
+      "T:null": 0.72
+     },
+     "recipe": {
+      "ls": 5,
+      "lt": 5,
+      "c": 4.0,
+      "map": "v24"
+     }
+    },
+    "5": {
+     "people": 48,
+     "facts": 144,
+     "bare": 2.78,
+     "nulls": {
+      "donor": 2.95
+     },
+     "levels": {
+      "own": [
+       18.4,
+       [
+        12.85,
+        24.65
+       ]
+      ],
+      "pred": [
+       6.6,
+       [
+        2.78,
+        10.76
+       ]
+      ],
+      "pred_raw": 5.38,
+      "rest": 17.53,
+      "mean": 4.34,
+      "pred_donor": 3.82,
+      "random": 4.86,
+      "tok": 17.88
+     },
+     "gain": {
+      "own": [
+       15.45,
+       [
+        9.72,
+        21.7
+       ]
+      ],
+      "pred": [
+       3.65,
+       [
+        -0.69,
+        8.16
+       ]
+      ],
+      "pred_raw": 2.43,
+      "rest": [
+       14.58,
+       [
+        8.16,
+        21.53
+       ]
+      ],
+      "mean": 1.39,
+      "tok": 14.93
+     },
+     "share": [
+      0.236,
+      [
+       -0.051,
+       0.491
+      ]
+     ],
+     "share_at_its_own_size": [
+      0.157,
+      [
+       -0.09,
+       0.388
+      ]
+     ],
+     "pred_minus_own": [
+      -11.81,
+      [
+       -17.53,
+       -6.42
+      ]
+     ],
+     "own_gain_met": true,
+     "donor_panel": {
+      "own vectors: donor's value under the donor's minus under the person's": 11.98,
+      "predictions: donor's value under the donor's labels minus under the person's": 3.82
+     },
+     "size": {
+      "T17_0|0": {
+       "own": 5.8606,
+       "pred_raw": 3.6603
+      },
+      "T17_0|1": {
+       "own": 6.0098,
+       "pred_raw": 3.8372
+      }
+     },
+     "free": {
+      "bare": 2.78,
+      "null is": "donor",
+      "facts": 144,
+      "T:own": 6.25,
+      "T:pred": 4.86,
+      "T:null": 1.39
+     },
+     "recipe": {
+      "ls": 5,
+      "lt": 5,
+      "c": 4.0,
+      "map": "v24"
+     }
+    }
+   },
+   "label": "the person's own vector"
+  },
+  "r3_T": {
+   "place": "r3",
+   "kind": "T",
+   "world": {
+    "4": {
+     "people": 46,
+     "facts": 138,
+     "bare": 2.17,
+     "nulls": {
+      "donor": 2.17
+     },
+     "levels": {
+      "own": [
+       22.1,
+       [
+        14.49,
+        30.43
+       ]
+      ],
+      "pred": [
+       8.7,
+       [
+        4.35,
+        13.77
+       ]
+      ],
+      "pred_raw": 7.97,
+      "rest": 20.65,
+      "mean": 2.17,
+      "pred_donor": 3.99,
+      "random": 3.62
+     },
+     "gain": {
+      "own": [
+       19.93,
+       [
+        11.59,
+        28.62
+       ]
+      ],
+      "pred": [
+       6.52,
+       [
+        2.17,
+        10.87
+       ]
+      ],
+      "pred_raw": 5.8,
+      "rest": [
+       18.48,
+       [
+        11.59,
+        25.36
+       ]
+      ],
+      "mean": 0.0,
+      "tok": null
+     },
+     "share": [
+      0.327,
+      [
+       0.115,
+       0.688
+      ]
+     ],
+     "share_at_its_own_size": [
+      0.291,
+      [
+       0.08,
+       0.6
+      ]
+     ],
+     "pred_minus_own": [
+      -13.41,
+      [
+       -23.19,
+       -3.99
+      ]
+     ],
+     "own_gain_met": true,
+     "donor_panel": {
+      "own vectors: donor's value under the donor's minus under the person's": 22.46,
+      "predictions: donor's value under the donor's labels minus under the person's": 3.99
+     },
+     "size": {
+      "T17_0|0": {
+       "own": 22.3531,
+       "pred_raw": 12.5003
+      },
+      "T17_0|1": {
+       "own": 22.6632,
+       "pred_raw": 12.8566
+      }
+     },
+     "free": {
+      "bare": 1.45,
+      "null is": "donor",
+      "facts": 138,
+      "T:own": 6.52,
+      "T:pred": 5.8,
+      "T:null": 0.72
+     },
+     "recipe": {
+      "ls": 5,
+      "lt": 10,
+      "c": 8.0,
+      "map": "v24c"
+     }
+    },
+    "5": {
+     "people": 48,
+     "facts": 144,
+     "bare": 4.86,
+     "nulls": {
+      "donor": 2.43
+     },
+     "levels": {
+      "own": [
+       19.1,
+       [
+        11.11,
+        27.78
+       ]
+      ],
+      "pred": [
+       4.86,
+       [
+        2.08,
+        8.33
+       ]
+      ],
+      "pred_raw": 6.6,
+      "rest": 15.28,
+      "mean": 3.12,
+      "pred_donor": 3.12,
+      "random": 3.47
+     },
+     "gain": {
+      "own": [
+       16.67,
+       [
+        7.64,
+        25.0
+       ]
+      ],
+      "pred": [
+       2.43,
+       [
+        -1.39,
+        6.25
+       ]
+      ],
+      "pred_raw": 4.17,
+      "rest": [
+       12.85,
+       [
+        7.28,
+        18.75
+       ]
+      ],
+      "mean": 0.69,
+      "tok": null
+     },
+     "share": [
+      0.146,
+      [
+       -0.087,
+       0.458
+      ]
+     ],
+     "share_at_its_own_size": [
+      0.25,
+      [
+       0.0,
+       0.727
+      ]
+     ],
+     "pred_minus_own": [
+      -14.24,
+      [
+       -23.61,
+       -5.56
+      ]
+     ],
+     "own_gain_met": true,
+     "donor_panel": {
+      "own vectors: donor's value under the donor's minus under the person's": 16.67,
+      "predictions: donor's value under the donor's labels minus under the person's": 1.04
+     },
+     "size": {
+      "T17_0|0": {
+       "own": 22.1325,
+       "pred_raw": 12.4017
+      },
+      "T17_0|1": {
+       "own": 22.3858,
+       "pred_raw": 12.6242
+      }
+     },
+     "free": {
+      "bare": 1.39,
+      "null is": "donor",
+      "facts": 144,
+      "T:own": 10.42,
+      "T:pred": 2.08,
+      "T:null": 0.69
+     },
+     "recipe": {
+      "ls": 5,
+      "lt": 10,
+      "c": 8.0,
+      "map": "v24c"
+     }
+    }
+   },
+   "label": "between the two lines"
+  }
+ },
+ "part_2": {
+  "q4_V": {
+   "recv": "q4",
+   "kind": "V",
+   "choice": {
+    "world": 4,
+    "form": "size",
+    "own_minus_null": {
+     "fit": 0.135416,
+     "size": 0.177083
+    },
+    "facts": 48,
+    "null": "scrambled",
+    "recipe": {
+     "ls": 5,
+     "lt": 5,
+     "c": 4.0
+    }
+   },
+   "world": {
+    "4": {
+     "people": 46,
+     "facts": 138,
+     "bare": 2.17,
+     "ridge": {
+      "level": [
+       16.94,
+       [
+        11.05,
+        23.37
+       ]
+      ],
+      "nulls": {
+       "donor": 1.45,
+       "scrambled": 7.04,
+       "random": 2.42
+      },
+      "gain": [
+       9.9,
+       [
+        3.14,
+        17.03
+       ]
+      ]
+     },
+     "rotation": {
+      "form": "size",
+      "level": [
+       17.39,
+       [
+        11.5,
+        23.91
+       ]
+      ],
+      "nulls": {
+       "donor": 0.72,
+       "scrambled": 6.52
+      },
+      "gain": [
+       10.87,
+       [
+        4.17,
+        17.75
+       ]
+      ],
+      "level in the other form": 13.1
+     },
+     "rotation_minus_ridge": [
+      0.45,
+      [
+       -4.35,
+       5.43
+      ]
+     ],
+     "controls": {
+      "rotshuf": {
+       "level": 2.72,
+       "above the highest null": -4.32
+      },
+      "randrot": {
+       "level": 1.63,
+       "above the highest null": -5.4
+      },
+      "ridgeshuf": {
+       "level": 3.89,
+       "above the highest null": -3.14
+      }
+     },
+     "highest null": 7.04,
+     "controls_ok": true,
+     "ridge_gain_met": true,
+     "donor_panel": {
+      "ridge": 17.66,
+      "rotation": 16.12
+     },
+     "size": {
+      "V_0|0": {
+       "ridge": 14.4904,
+       "rot fit": 30.4063,
+       "rot size": 14.4904,
+       "cosine of rot and ridge": 0.7511
+      },
+      "V_0|1": {
+       "ridge": 14.7892,
+       "rot fit": 30.626,
+       "rot size": 14.7892,
+       "cosine of rot and ridge": 0.7466
+      },
+      "V_1|0": {
+       "ridge": 13.281,
+       "rot fit": 27.5953,
+       "rot size": 13.281,
+       "cosine of rot and ridge": 0.7508
+      },
+      "V_1|1": {
+       "ridge": 13.5081,
+       "rot fit": 27.7947,
+       "rot size": 13.5081,
+       "cosine of rot and ridge": 0.7473
+      }
+     },
+     "free": {
+      "bare": 0.0,
+      "null is": "scrambled",
+      "facts": 138,
+      "T:own": 10.5,
+      "Q:own": 7.61,
+      "T:null": 2.54
+     }
+    },
+    "5": {
+     "people": 48,
+     "facts": 144,
+     "bare": 2.78,
+     "ridge": {
+      "level": [
+       19.7,
+       [
+        13.54,
+        26.39
+       ]
+      ],
+      "nulls": {
+       "donor": 1.91,
+       "scrambled": 6.77,
+       "random": 3.65
+      },
+      "gain": [
+       12.93,
+       [
+        6.42,
+        20.14
+       ]
+      ]
+     },
+     "rotation": {
+      "form": "size",
+      "level": [
+       17.1,
+       [
+        10.42,
+        24.13
+       ]
+      ],
+      "nulls": {
+       "donor": 2.17,
+       "scrambled": 5.99
+      },
+      "gain": [
+       11.11,
+       [
+        4.51,
+        18.75
+       ]
+      ],
+      "level in the other form": 16.03
+     },
+     "rotation_minus_ridge": [
+      -2.6,
+      [
+       -8.16,
+       2.43
+      ]
+     ],
+     "controls": {
+      "rotshuf": {
+       "level": 3.12,
+       "above the highest null": -3.65
+      },
+      "randrot": {
+       "level": 4.08,
+       "above the highest null": -2.69
+      },
+      "ridgeshuf": {
+       "level": 2.43,
+       "above the highest null": -4.34
+      }
+     },
+     "highest null": 6.77,
+     "controls_ok": true,
+     "ridge_gain_met": true,
+     "donor_panel": {
+      "ridge": 18.32,
+      "rotation": 15.1
+     },
+     "size": {
+      "V_0|0": {
+       "ridge": 13.2619,
+       "rot fit": 27.3898,
+       "rot size": 13.2619,
+       "cosine of rot and ridge": 0.7524
+      },
+      "V_0|1": {
+       "ridge": 13.6109,
+       "rot fit": 27.5877,
+       "rot size": 13.6109,
+       "cosine of rot and ridge": 0.749
+      },
+      "V_1|0": {
+       "ridge": 14.1238,
+       "rot fit": 30.0098,
+       "rot size": 14.1238,
+       "cosine of rot and ridge": 0.7464
+      },
+      "V_1|1": {
+       "ridge": 14.4513,
+       "rot fit": 30.2266,
+       "rot size": 14.4513,
+       "cosine of rot and ridge": 0.745
+      }
+     },
+     "free": {
+      "bare": 2.78,
+      "null is": "scrambled",
+      "facts": 144,
+      "T:own": 7.64,
+      "Q:own": 7.98,
+      "T:null": 3.82
+     }
+    }
+   },
+   "label": "the map family does not matter"
+  },
+  "q4_T": {
+   "recv": "q4",
+   "kind": "T",
+   "choice": {
+    "world": 4,
+    "form": "size",
+    "own_minus_null": {
+     "fit": 0.15625,
+     "size": 0.1875
+    },
+    "facts": 48,
+    "null": "donor",
+    "recipe": {
+     "ls": 5,
+     "lt": 5,
+     "c": 4.0
+    }
+   },
+   "world": {
+    "4": {
+     "people": 46,
+     "facts": 138,
+     "bare": 2.17,
+     "ridge": {
+      "level": [
+       18.3,
+       [
+        12.68,
+        24.64
+       ]
+      ],
+      "nulls": {
+       "donor": 1.09,
+       "random": 2.54
+      },
+      "gain": [
+       17.21,
+       [
+        11.59,
+        23.55
+       ]
+      ]
+     },
+     "rotation": {
+      "form": "size",
+      "level": [
+       21.86,
+       [
+        15.7,
+        28.62
+       ]
+      ],
+      "nulls": {
+       "donor": 1.45
+      },
+      "gain": [
+       20.41,
+       [
+        14.25,
+        27.54
+       ]
+      ],
+      "level in the other form": 18.3
+     },
+     "rotation_minus_ridge": [
+      3.56,
+      [
+       -0.36,
+       7.61
+      ]
+     ],
+     "controls": {
+      "rotshuf": {
+       "level": 1.45,
+       "above the highest null": -1.09
+      },
+      "randrot": {
+       "level": 0.91,
+       "above the highest null": -1.63
+      },
+      "ridgeshuf": {
+       "level": 3.08,
+       "above the highest null": 0.54
+      }
+     },
+     "highest null": 2.54,
+     "controls_ok": true,
+     "ridge_gain_met": true,
+     "donor_panel": {
+      "ridge": 22.1,
+      "rotation": 23.07
+     },
+     "size": {
+      "T17_0|0": {
+       "ridge": 8.882,
+       "rot fit": 16.9576,
+       "rot size": 8.882,
+       "cosine of rot and ridge": 0.7899
+      },
+      "T17_0|1": {
+       "ridge": 9.0203,
+       "rot fit": 17.0801,
+       "rot size": 9.0203,
+       "cosine of rot and ridge": 0.7863
+      }
+     },
+     "free": {
+      "bare": 0.0,
+      "null is": "donor",
+      "facts": 138,
+      "T:own": 7.97,
+      "Q:own": 7.97,
+      "T:null": 0.0
+     }
+    },
+    "5": {
+     "people": 48,
+     "facts": 144,
+     "bare": 2.78,
+     "ridge": {
+      "level": [
+       17.88,
+       [
+        12.15,
+        23.96
+       ]
+      ],
+      "nulls": {
+       "donor": 0.69,
+       "random": 5.5
+      },
+      "gain": [
+       17.19,
+       [
+        11.11,
+        23.61
+       ]
+      ]
+     },
+     "rotation": {
+      "form": "size",
+      "level": [
+       18.75,
+       [
+        12.85,
+        24.83
+       ]
+      ],
+      "nulls": {
+       "donor": 0.52
+      },
+      "gain": [
+       18.23,
+       [
+        12.5,
+        24.31
+       ]
+      ],
+      "level in the other form": 17.36
+     },
+     "rotation_minus_ridge": [
+      0.87,
+      [
+       -3.12,
+       4.51
+      ]
+     ],
+     "controls": {
+      "rotshuf": {
+       "level": 4.28,
+       "above the highest null": -1.22
+      },
+      "randrot": {
+       "level": 5.56,
+       "above the highest null": 0.06
+      },
+      "ridgeshuf": {
+       "level": 3.24,
+       "above the highest null": -2.26
+      }
+     },
+     "highest null": 5.5,
+     "controls_ok": true,
+     "ridge_gain_met": true,
+     "donor_panel": {
+      "ridge": 15.22,
+      "rotation": 18.06
+     },
+     "size": {
+      "T17_0|0": {
+       "ridge": 8.7449,
+       "rot fit": 17.1356,
+       "rot size": 8.7449,
+       "cosine of rot and ridge": 0.7835
+      },
+      "T17_0|1": {
+       "ridge": 8.8788,
+       "rot fit": 17.2595,
+       "rot size": 8.8788,
+       "cosine of rot and ridge": 0.7798
+      }
+     },
+     "free": {
+      "bare": 2.78,
+      "null is": "donor",
+      "facts": 144,
+      "T:own": 9.03,
+      "Q:own": 11.81,
+      "T:null": 0.69
+     }
+    }
+   },
+   "label": "the map family does not matter"
+  },
+  "r3_V": {
+   "recv": "r3",
+   "kind": "V",
+   "choice": {
+    "world": 4,
+    "form": "size",
+    "own_minus_null": {
+     "fit": 0.125,
+     "size": 0.1875
+    },
+    "facts": 48,
+    "null": "scrambled",
+    "recipe": {
+     "ls": 5,
+     "lt": 10,
+     "c": 8.0
+    }
+   },
+   "world": {
+    "4": {
+     "people": 46,
+     "facts": 138,
+     "bare": 2.17,
+     "ridge": {
+      "level": [
+       23.55,
+       [
+        15.76,
+        31.52
+       ]
+      ],
+      "nulls": {
+       "donor": 2.17,
+       "scrambled": 7.97,
+       "random": 2.36
+      },
+      "gain": [
+       15.58,
+       [
+        7.97,
+        23.91
+       ]
+      ]
+     },
+     "rotation": {
+      "form": "size",
+      "level": [
+       20.29,
+       [
+        13.41,
+        27.54
+       ]
+      ],
+      "nulls": {
+       "donor": 2.36,
+       "scrambled": 7.07
+      },
+      "gain": [
+       13.22,
+       [
+        5.8,
+        20.65
+       ]
+      ],
+      "level in the other form": 12.32
+     },
+     "rotation_minus_ridge": [
+      -3.26,
+      [
+       -7.97,
+       1.45
+      ]
+     ],
+     "controls": {
+      "rotshuf": {
+       "level": 2.72,
+       "above the highest null": -5.25
+      },
+      "randrot": {
+       "level": 1.81,
+       "above the highest null": -6.16
+      },
+      "ridgeshuf": {
+       "level": 2.54,
+       "above the highest null": -5.43
+      }
+     },
+     "highest null": 7.97,
+     "controls_ok": true,
+     "ridge_gain_met": true,
+     "donor_panel": {
+      "ridge": 22.46,
+      "rotation": 19.57
+     },
+     "size": {
+      "V_0|0": {
+       "ridge": 41.7503,
+       "rot fit": 89.8839,
+       "rot size": 41.7503,
+       "cosine of rot and ridge": 0.752
+      },
+      "V_0|1": {
+       "ridge": 41.8119,
+       "rot fit": 90.4062,
+       "rot size": 41.8119,
+       "cosine of rot and ridge": 0.7514
+      },
+      "V_1|0": {
+       "ridge": 36.9219,
+       "rot fit": 78.6208,
+       "rot size": 36.9219,
+       "cosine of rot and ridge": 0.7463
+      },
+      "V_1|1": {
+       "ridge": 37.0268,
+       "rot fit": 79.0776,
+       "rot size": 37.0268,
+       "cosine of rot and ridge": 0.7452
+      }
+     },
+     "free": {
+      "bare": 1.45,
+      "null is": "scrambled",
+      "facts": 138,
+      "T:own": 10.14,
+      "Q:own": 7.61,
+      "T:null": 4.35
+     }
+    },
+    "5": {
+     "people": 48,
+     "facts": 144,
+     "bare": 4.86,
+     "ridge": {
+      "level": [
+       18.92,
+       [
+        13.19,
+        25.0
+       ]
+      ],
+      "nulls": {
+       "donor": 0.87,
+       "scrambled": 6.94,
+       "random": 4.34
+      },
+      "gain": [
+       11.98,
+       [
+        5.56,
+        18.75
+       ]
+      ]
+     },
+     "rotation": {
+      "form": "size",
+      "level": [
+       20.49,
+       [
+        13.89,
+        27.43
+       ]
+      ],
+      "nulls": {
+       "donor": 2.43,
+       "scrambled": 5.9
+      },
+      "gain": [
+       14.58,
+       [
+        7.64,
+        21.53
+       ]
+      ],
+      "level in the other form": 13.19
+     },
+     "rotation_minus_ridge": [
+      1.56,
+      [
+       -4.17,
+       7.64
+      ]
+     ],
+     "controls": {
+      "rotshuf": {
+       "level": 2.78,
+       "above the highest null": -4.17
+      },
+      "randrot": {
+       "level": 1.74,
+       "above the highest null": -5.21
+      },
+      "ridgeshuf": {
+       "level": 2.26,
+       "above the highest null": -4.69
+      }
+     },
+     "highest null": 6.94,
+     "controls_ok": true,
+     "ridge_gain_met": true,
+     "donor_panel": {
+      "ridge": 22.22,
+      "rotation": 16.67
+     },
+     "size": {
+      "V_0|0": {
+       "ridge": 36.151,
+       "rot fit": 77.1373,
+       "rot size": 36.151,
+       "cosine of rot and ridge": 0.7426
+      },
+      "V_0|1": {
+       "ridge": 36.6703,
+       "rot fit": 77.5855,
+       "rot size": 36.6703,
+       "cosine of rot and ridge": 0.7416
+      },
+      "V_1|0": {
+       "ridge": 39.8013,
+       "rot fit": 87.4311,
+       "rot size": 39.8013,
+       "cosine of rot and ridge": 0.7439
+      },
+      "V_1|1": {
+       "ridge": 40.6365,
+       "rot fit": 87.9391,
+       "rot size": 40.6365,
+       "cosine of rot and ridge": 0.7423
+      }
+     },
+     "free": {
+      "bare": 1.39,
+      "null is": "scrambled",
+      "facts": 144,
+      "T:own": 8.68,
+      "Q:own": 7.63,
+      "T:null": 3.47
+     }
+    }
+   },
+   "label": "the map family does not matter"
+  },
+  "r3_T": {
+   "recv": "r3",
+   "kind": "T",
+   "choice": {
+    "world": 4,
+    "form": "size",
+    "own_minus_null": {
+     "fit": 0.1875,
+     "size": 0.208334
+    },
+    "facts": 48,
+    "null": "donor",
+    "recipe": {
+     "ls": 5,
+     "lt": 10,
+     "c": 8.0
+    }
+   },
+   "world": {
+    "4": {
+     "people": 46,
+     "facts": 138,
+     "bare": 2.17,
+     "ridge": {
+      "level": [
+       22.1,
+       [
+        14.86,
+        30.43
+       ]
+      ],
+      "nulls": {
+       "donor": 2.17,
+       "random": 3.62
+      },
+      "gain": [
+       19.93,
+       [
+        12.32,
+        28.26
+       ]
+      ]
+     },
+     "rotation": {
+      "form": "size",
+      "level": [
+       20.29,
+       [
+        14.49,
+        26.81
+       ]
+      ],
+      "nulls": {
+       "donor": 2.17
+      },
+      "gain": [
+       18.12,
+       [
+        11.96,
+        24.64
+       ]
+      ],
+      "level in the other form": 18.84
+     },
+     "rotation_minus_ridge": [
+      -1.81,
+      [
+       -7.97,
+       2.9
+      ]
+     ],
+     "controls": {
+      "rotshuf": {
+       "level": 2.17,
+       "above the highest null": -1.45
+      },
+      "randrot": {
+       "level": 2.54,
+       "above the highest null": -1.09
+      },
+      "ridgeshuf": {
+       "level": 3.26,
+       "above the highest null": -0.36
+      }
+     },
+     "highest null": 3.62,
+     "controls_ok": true,
+     "ridge_gain_met": true,
+     "donor_panel": {
+      "ridge": 22.1,
+      "rotation": 17.75
+     },
+     "size": {
+      "T17_0|0": {
+       "ridge": 22.2987,
+       "rot fit": 46.1354,
+       "rot size": 22.2987,
+       "cosine of rot and ridge": 0.7935
+      },
+      "T17_0|1": {
+       "ridge": 22.6071,
+       "rot fit": 46.4034,
+       "rot size": 22.6071,
+       "cosine of rot and ridge": 0.7955
+      }
+     },
+     "free": {
+      "bare": 1.45,
+      "null is": "donor",
+      "facts": 138,
+      "T:own": 6.52,
+      "Q:own": 6.52,
+      "T:null": 0.72
+     }
+    },
+    "5": {
+     "people": 48,
+     "facts": 144,
+     "bare": 4.86,
+     "ridge": {
+      "level": [
+       19.1,
+       [
+        10.42,
+        27.08
+       ]
+      ],
+      "nulls": {
+       "donor": 2.43,
+       "random": 2.43
+      },
+      "gain": [
+       16.67,
+       [
+        7.64,
+        25.0
+       ]
+      ]
+     },
+     "rotation": {
+      "form": "size",
+      "level": [
+       19.79,
+       [
+        13.19,
+        27.08
+       ]
+      ],
+      "nulls": {
+       "donor": 2.43
+      },
+      "gain": [
+       17.36,
+       [
+        9.72,
+        25.69
+       ]
+      ],
+      "level in the other form": 14.24
+     },
+     "rotation_minus_ridge": [
+      0.69,
+      [
+       -4.86,
+       6.25
+      ]
+     ],
+     "controls": {
+      "rotshuf": {
+       "level": 2.78,
+       "above the highest null": 0.35
+      },
+      "randrot": {
+       "level": 3.82,
+       "above the highest null": 1.39
+      },
+      "ridgeshuf": {
+       "level": 4.17,
+       "above the highest null": 1.74
+      }
+     },
+     "highest null": 2.43,
+     "controls_ok": true,
+     "ridge_gain_met": true,
+     "donor_panel": {
+      "ridge": 16.67,
+      "rotation": 19.79
+     },
+     "size": {
+      "T17_0|0": {
+       "ridge": 22.0929,
+       "rot fit": 46.5383,
+       "rot size": 22.0929,
+       "cosine of rot and ridge": 0.7859
+      },
+      "T17_0|1": {
+       "ridge": 22.3466,
+       "rot fit": 46.8088,
+       "rot size": 22.3466,
+       "cosine of rot and ridge": 0.7896
+      }
+     },
+     "free": {
+      "bare": 1.39,
+      "null is": "donor",
+      "facts": 144,
+      "T:own": 10.42,
+      "Q:own": 6.94,
+      "T:null": 0.69
+     }
+    }
+   },
+   "label": "the map family does not matter"
+  }
+ },
+ "code": {
+  "V": {
+   "choice": {
+    "world": 4,
+    "pool": "kind",
+    "lam": 10.0,
+    "cosine": 0.18501,
+    "r2": 0.02556,
+    "table": [
+     {
+      "pool": "own",
+      "lam": 0.1,
+      "cosine": 0.1525,
+      "r2": -0.54399
+     },
+     {
+      "pool": "own",
+      "lam": 1.0,
+      "cosine": 0.17177,
+      "r2": -0.10716
+     },
+     {
+      "pool": "own",
+      "lam": 3.0,
+      "cosine": 0.17896,
+      "r2": 0.00787
+     },
+     {
+      "pool": "own",
+      "lam": 10.0,
+      "cosine": 0.18209,
+      "r2": 0.02853
+     },
+     {
+      "pool": "worlds",
+      "lam": 0.1,
+      "cosine": 0.11835,
+      "r2": -1.52546
+     },
+     {
+      "pool": "worlds",
+      "lam": 1.0,
+      "cosine": 0.15145,
+      "r2": -0.31662
+     },
+     {
+      "pool": "worlds",
+      "lam": 3.0,
+      "cosine": 0.16387,
+      "r2": -0.0575
+     },
+     {
+      "pool": "worlds",
+      "lam": 10.0,
+      "cosine": 0.17063,
+      "r2": 0.02732
+     },
+     {
+      "pool": "kind",
+      "lam": 0.1,
+      "cosine": 0.1279,
+      "r2": -1.03715
+     },
+     {
+      "pool": "kind",
+      "lam": 1.0,
+      "cosine": 0.15933,
+      "r2": -0.30647
+     },
+     {
+      "pool": "kind",
+      "lam": 3.0,
+      "cosine": 0.17479,
+      "r2": -0.07653
+     },
+     {
+      "pool": "kind",
+      "lam": 10.0,
+      "cosine": 0.18501,
+      "r2": 0.02556
+     }
+    ]
+   },
+   "control_met": true,
+   "world": {
+    "4": {
+     "fits": {
+      "V_0": {
+       "prediction": {
+        "r2": [
+         0.0394,
+         [
+          0.019,
+          0.0591
+         ]
+        ],
+        "cosine": [
+         0.1982,
+         [
+          0.1641,
+          0.2328
+         ]
+        ],
+        "people": 48
+       },
+       "shuffled labels": {
+        "r2": [
+         -0.0506,
+         [
+          -0.0647,
+          -0.0393
+         ]
+        ],
+        "cosine": [
+         0.0165,
+         [
+          -0.0051,
+          0.037
+         ]
+        ],
+        "people": 48
+       },
+       "stricter fitting people, beside": {
+        "no scored person of either world (the selection people of both worlds)": {
+         "r2": [
+          0.0075,
+          [
+           0.0026,
+           0.0132
+          ]
+         ],
+         "cosine": [
+          0.097,
+          [
+           0.0626,
+           0.1318
+          ]
+         ],
+         "people": 48,
+         "other holders of a scored person's value": {
+          "0": 58,
+          "1": 62,
+          "2": 23,
+          "3": 1
+         }
+        },
+        "no scored person of this world (its selection people and all of the other world)": {
+         "r2": [
+          0.0049,
+          [
+           -0.0046,
+           0.0143
+          ]
+         ],
+         "cosine": [
+          0.1044,
+          [
+           0.0776,
+           0.1313
+          ]
+         ],
+         "people": 48,
+         "other holders of a scored person's value": {
+          "2": 108,
+          "3": 36
+         }
+        }
+       },
+       "size": {
+        "own minus plain mean": 4.557,
+        "prediction minus plain mean": 1.1449,
+        "own": 5.0546,
+        "plain mean": 2.3159
+       },
+       "other holders of a scored person's value among the fitting people": {
+        "3": 144
+       }
+      },
+      "V_1": {
+       "prediction": {
+        "r2": [
+         0.0155,
+         [
+          -0.0057,
+          0.0344
+         ]
+        ],
+        "cosine": [
+         0.1793,
+         [
+          0.1502,
+          0.2074
+         ]
+        ],
+        "people": 48
+       },
+       "shuffled labels": {
+        "r2": [
+         -0.0904,
+         [
+          -0.1112,
+          -0.073
+         ]
+        ],
+        "cosine": [
+         0.004,
+         [
+          -0.0152,
+          0.0237
+         ]
+        ],
+        "people": 48
+       },
+       "stricter fitting people, beside": {
+        "no scored person of either world (the selection people of both worlds)": {
+         "r2": [
+          0.0099,
+          [
+           0.0007,
+           0.0198
+          ]
+         ],
+         "cosine": [
+          0.0979,
+          [
+           0.0596,
+           0.1403
+          ]
+         ],
+         "people": 48,
+         "other holders of a scored person's value": {
+          "0": 58,
+          "1": 62,
+          "2": 23,
+          "3": 1
+         }
+        },
+        "no scored person of this world (its selection people and all of the other world)": {
+         "r2": [
+          0.0026,
+          [
+           -0.0109,
+           0.0156
+          ]
+         ],
+         "cosine": [
+          0.1211,
+          [
+           0.0951,
+           0.1474
+          ]
+         ],
+         "people": 48,
+         "other holders of a scored person's value": {
+          "2": 108,
+          "3": 36
+         }
+        }
+       },
+       "size": {
+        "own minus plain mean": 3.6534,
+        "prediction minus plain mean": 1.1449,
+        "own": 4.1998,
+        "plain mean": 2.2135
+       },
+       "other holders of a scored person's value among the fitting people": {
+        "3": 144
+       }
+      }
+     },
+     "scored_people": 48,
+     "control_met": true
+    },
+    "5": {
+     "fits": {
+      "V_0": {
+       "prediction": {
+        "r2": [
+         0.0082,
+         [
+          -0.0115,
+          0.0285
+         ]
+        ],
+        "cosine": [
+         0.1636,
+         [
+          0.1299,
+          0.1987
+         ]
+        ],
+        "people": 48
+       },
+       "shuffled labels": {
+        "r2": [
+         -0.0744,
+         [
+          -0.1107,
+          -0.0504
+         ]
+        ],
+        "cosine": [
+         0.0042,
+         [
+          -0.0193,
+          0.0269
+         ]
+        ],
+        "people": 48
+       },
+       "stricter fitting people, beside": {
+        "no scored person of either world (the selection people of both worlds)": {
+         "r2": [
+          0.0044,
+          [
+           -0.0022,
+           0.0106
+          ]
+         ],
+         "cosine": [
+          0.0687,
+          [
+           0.0418,
+           0.0979
+          ]
+         ],
+         "people": 48,
+         "other holders of a scored person's value": {
+          "0": 58,
+          "1": 61,
+          "2": 23,
+          "3": 2
+         }
+        },
+        "no scored person of this world (its selection people and all of the other world)": {
+         "r2": [
+          -0.0107,
+          [
+           -0.0262,
+           0.0017
+          ]
+         ],
+         "cosine": [
+          0.0893,
+          [
+           0.0621,
+           0.1199
+          ]
+         ],
+         "people": 48,
+         "other holders of a scored person's value": {
+          "2": 106,
+          "3": 38
+         }
+        }
+       },
+       "size": {
+        "own minus plain mean": 3.8458,
+        "prediction minus plain mean": 1.1501,
+        "own": 4.3499,
+        "plain mean": 2.0378
+       },
+       "other holders of a scored person's value among the fitting people": {
+        "3": 144
+       }
+      },
+      "V_1": {
+       "prediction": {
+        "r2": [
+         0.0254,
+         [
+          0.0077,
+          0.0452
+         ]
+        ],
+        "cosine": [
+         0.1808,
+         [
+          0.1478,
+          0.2158
+         ]
+        ],
+        "people": 48
+       },
+       "shuffled labels": {
+        "r2": [
+         -0.0685,
+         [
+          -0.0902,
+          -0.0499
+         ]
+        ],
+        "cosine": [
+         0.0003,
+         [
+          -0.0191,
+          0.019
+         ]
+        ],
+        "people": 48
+       },
+       "stricter fitting people, beside": {
+        "no scored person of either world (the selection people of both worlds)": {
+         "r2": [
+          0.0075,
+          [
+           -0.0007,
+           0.0171
+          ]
+         ],
+         "cosine": [
+          0.0686,
+          [
+           0.0359,
+           0.1039
+          ]
+         ],
+         "people": 48,
+         "other holders of a scored person's value": {
+          "0": 58,
+          "1": 61,
+          "2": 23,
+          "3": 2
+         }
+        },
+        "no scored person of this world (its selection people and all of the other world)": {
+         "r2": [
+          0.0097,
+          [
+           -0.0022,
+           0.021
+          ]
+         ],
+         "cosine": [
+          0.1096,
+          [
+           0.0801,
+           0.1399
+          ]
+         ],
+         "people": 48,
+         "other holders of a scored person's value": {
+          "2": 106,
+          "3": 38
+         }
+        }
+       },
+       "size": {
+        "own minus plain mean": 4.2504,
+        "prediction minus plain mean": 1.1501,
+        "own": 4.8729,
+        "plain mean": 2.43
+       },
+       "other holders of a scored person's value among the fitting people": {
+        "3": 144
+       }
+      }
+     },
+     "scored_people": 48,
+     "control_met": true
+    }
+   },
+   "layer": 5
+  },
+  "T": {
+   "choice": {
+    "world": 4,
+    "pool": "own",
+    "lam": 3.0,
+    "cosine": 0.10686,
+    "r2": -0.0306,
+    "table": [
+     {
+      "pool": "own",
+      "lam": 0.1,
+      "cosine": 0.09321,
+      "r2": -0.71334
+     },
+     {
+      "pool": "own",
+      "lam": 1.0,
+      "cosine": 0.10522,
+      "r2": -0.17217
+     },
+     {
+      "pool": "own",
+      "lam": 3.0,
+      "cosine": 0.10686,
+      "r2": -0.0306
+     },
+     {
+      "pool": "own",
+      "lam": 10.0,
+      "cosine": 0.10556,
+      "r2": 0.00977
+     },
+     {
+      "pool": "worlds",
+      "lam": 0.1,
+      "cosine": 0.09038,
+      "r2": -1.75111
+     },
+     {
+      "pool": "worlds",
+      "lam": 1.0,
+      "cosine": 0.1023,
+      "r2": -0.4145
+     },
+     {
+      "pool": "worlds",
+      "lam": 3.0,
+      "cosine": 0.10504,
+      "r2": -0.11973
+     },
+     {
+      "pool": "worlds",
+      "lam": 10.0,
+      "cosine": 0.105,
+      "r2": -0.00462
+     }
+    ]
+   },
+   "control_met": true,
+   "world": {
+    "4": {
+     "fits": {
+      "T17_0": {
+       "prediction": {
+        "r2": [
+         -0.0226,
+         [
+          -0.0362,
+          -0.0094
+         ]
+        ],
+        "cosine": [
+         0.1244,
+         [
+          0.1023,
+          0.1472
+         ]
+        ],
+        "people": 48
+       },
+       "shuffled labels": {
+        "r2": [
+         -0.0987,
+         [
+          -0.121,
+          -0.0814
+         ]
+        ],
+        "cosine": [
+         0.0028,
+         [
+          -0.0156,
+          0.0208
+         ]
+        ],
+        "people": 48
+       },
+       "stricter fitting people, beside": {
+        "no scored person of either world (the selection people of both worlds)": {
+         "r2": [
+          -0.0221,
+          [
+           -0.0366,
+           -0.0084
+          ]
+         ],
+         "cosine": [
+          0.0781,
+          [
+           0.0518,
+           0.1055
+          ]
+         ],
+         "people": 48,
+         "other holders of a scored person's value": {
+          "0": 58,
+          "1": 62,
+          "2": 23,
+          "3": 1
+         }
+        },
+        "no scored person of this world (its selection people and all of the other world)": {
+         "r2": [
+          -0.0895,
+          [
+           -0.1145,
+           -0.0684
+          ]
+         ],
+         "cosine": [
+          0.1034,
+          [
+           0.0832,
+           0.1241
+          ]
+         ],
+         "people": 48,
+         "other holders of a scored person's value": {
+          "2": 108,
+          "3": 36
+         }
+        }
+       },
+       "size": {
+        "own minus plain mean": 2.2104,
+        "prediction minus plain mean": 0.6875,
+        "own": 2.5397,
+        "plain mean": 1.3076
+       },
+       "other holders of a scored person's value among the fitting people": {
+        "1": 144
+       }
+      }
+     },
+     "scored_people": 48,
+     "control_met": true
+    },
+    "5": {
+     "fits": {
+      "T17_0": {
+       "prediction": {
+        "r2": [
+         -0.031,
+         [
+          -0.0544,
+          -0.0092
+         ]
+        ],
+        "cosine": [
+         0.1191,
+         [
+          0.087,
+          0.1518
+         ]
+        ],
+        "people": 48
+       },
+       "shuffled labels": {
+        "r2": [
+         -0.0828,
+         [
+          -0.1082,
+          -0.0595
+         ]
+        ],
+        "cosine": [
+         0.0155,
+         [
+          -0.0122,
+          0.045
+         ]
+        ],
+        "people": 48
+       },
+       "stricter fitting people, beside": {
+        "no scored person of either world (the selection people of both worlds)": {
+         "r2": [
+          -0.0237,
+          [
+           -0.0394,
+           -0.0087
+          ]
+         ],
+         "cosine": [
+          0.0738,
+          [
+           0.0463,
+           0.1021
+          ]
+         ],
+         "people": 48,
+         "other holders of a scored person's value": {
+          "0": 58,
+          "1": 61,
+          "2": 23,
+          "3": 2
+         }
+        },
+        "no scored person of this world (its selection people and all of the other world)": {
+         "r2": [
+          -0.0778,
+          [
+           -0.1092,
+           -0.051
+          ]
+         ],
+         "cosine": [
+          0.101,
+          [
+           0.0767,
+           0.1248
+          ]
+         ],
+         "people": 48,
+         "other holders of a scored person's value": {
+          "2": 106,
+          "3": 38
+         }
+        }
+       },
+       "size": {
+        "own minus plain mean": 2.2521,
+        "prediction minus plain mean": 0.7292,
+        "own": 2.5489,
+        "plain mean": 1.2429
+       },
+       "other holders of a scored person's value among the fitting people": {
+        "1": 144
+       }
+      }
+     },
+     "scored_people": 48,
+     "control_met": true
+    }
+   },
+   "layer": 5
+  }
+ },
+ "maps": {
+  "q4": {
+   "0": {
+    "rows": 10657,
+    "ridge": {
+     "alpha": 1.0,
+     "r2_other": 0.4325,
+     "gain_on_other_half": 0.9577,
+     "largest_gap_to_stored": 0.0
+    },
+    "rot": {
+     "scale": 1.10216,
+     "r2_other": 0.3499,
+     "gain_on_other_half": 1.1022,
+     "orthonormal_to": 0.0
+    },
+    "rotshuf": {
+     "scale": 0.29964,
+     "r2_other": -0.036
+    },
+    "ridgeshuf": {
+     "alpha": 10.0,
+     "r2_other": -0.002,
+     "gain_on_other_half": 0.0768
+    },
+    "rand": {
+     "scale": 1.10216,
+     "r2_other": -0.5105
+    }
+   },
+   "1": {
+    "rows": 10363,
+    "ridge": {
+     "alpha": 1.0,
+     "r2_other": 0.4309,
+     "gain_on_other_half": 0.9566,
+     "largest_gap_to_stored": 0.0
+    },
+    "rot": {
+     "scale": 1.11012,
+     "r2_other": 0.344,
+     "gain_on_other_half": 1.1101,
+     "orthonormal_to": 0.0
+    },
+    "rotshuf": {
+     "scale": 0.3029,
+     "r2_other": -0.0365
+    },
+    "ridgeshuf": {
+     "alpha": 10.0,
+     "r2_other": -0.0013,
+     "gain_on_other_half": 0.0776
+    },
+    "rand": {
+     "scale": 1.11012,
+     "r2_other": -0.527
+    }
+   }
+  },
+  "r3": {
+   "0": {
+    "rows": 6832,
+    "ridge": {
+     "alpha": 1.0,
+     "r2_other": 0.4469,
+     "gain_on_other_half": 1.938,
+     "largest_gap_to_stored": 0.0
+    },
+    "rot": {
+     "scale": 2.28966,
+     "r2_other": 0.3497,
+     "gain_on_other_half": 2.2897,
+     "orthonormal_to": 0.0
+    },
+    "rotshuf": {
+     "scale": 0.71193,
+     "r2_other": -0.0625
+    },
+    "ridgeshuf": {
+     "alpha": 10.0,
+     "r2_other": -0.005,
+     "gain_on_other_half": 0.1873
+    },
+    "rand": {
+     "scale": 2.28966,
+     "r2_other": -0.5341
+    }
+   },
+   "1": {
+    "rows": 6830,
+    "ridge": {
+     "alpha": 1.0,
+     "r2_other": 0.4471,
+     "gain_on_other_half": 1.9362,
+     "largest_gap_to_stored": 0.0
+    },
+    "rot": {
+     "scale": 2.30296,
+     "r2_other": 0.3478,
+     "gain_on_other_half": 2.303,
+     "orthonormal_to": 0.0
+    },
+    "rotshuf": {
+     "scale": 0.71592,
+     "r2_other": -0.0494
+    },
+    "ridgeshuf": {
+     "alpha": 10.0,
+     "r2_other": -0.0032,
+     "gain_on_other_half": 0.1872
+    },
+    "rand": {
+     "scale": 2.30296,
+     "r2_other": -0.5454
+    }
+   }
+  }
+ },
+ "not_run": [],
+ "sim": {
+  "share 1.0 | own | lam 0.1": {
+   "r2": 0.49,
+   "cosine with the own vector": 0.7,
+   "cosine with the true code sum": 0.688,
+   "holders": 1.0
+  },
+  "share 1.0 | own | lam 1.0": {
+   "r2": 0.401,
+   "cosine with the own vector": 0.674,
+   "cosine with the true code sum": 0.662,
+   "holders": 1.0
+  },
+  "share 1.0 | own | lam 3.0": {
+   "r2": 0.285,
+   "cosine with the own vector": 0.645,
+   "cosine with the true code sum": 0.633,
+   "holders": 1.0
+  },
+  "share 1.0 | own | lam 10.0": {
+   "r2": 0.144,
+   "cosine with the own vector": 0.615,
+   "cosine with the true code sum": 0.604,
+   "holders": 1.0
+  },
+  "share 1.0 | worlds | lam 0.1": {
+   "r2": 0.985,
+   "cosine with the own vector": 0.995,
+   "cosine with the true code sum": 0.978,
+   "holders": 3.0
+  },
+  "share 1.0 | worlds | lam 1.0": {
+   "r2": 0.82,
+   "cosine with the own vector": 0.945,
+   "cosine with the true code sum": 0.928,
+   "holders": 3.0
+  },
+  "share 1.0 | worlds | lam 3.0": {
+   "r2": 0.623,
+   "cosine with the own vector": 0.895,
+   "cosine with the true code sum": 0.879,
+   "holders": 3.0
+  },
+  "share 1.0 | worlds | lam 10.0": {
+   "r2": 0.356,
+   "cosine with the own vector": 0.839,
+   "cosine with the true code sum": 0.824,
+   "holders": 3.0
+  },
+  "share 1.0 | kind | lam 0.1": {
+   "r2": 0.995,
+   "cosine with the own vector": 0.998,
+   "cosine with the true code sum": 0.981,
+   "holders": 6.0
+  },
+  "share 1.0 | kind | lam 1.0": {
+   "r2": 0.901,
+   "cosine with the own vector": 0.968,
+   "cosine with the true code sum": 0.951,
+   "holders": 6.0
+  },
+  "share 1.0 | kind | lam 3.0": {
+   "r2": 0.757,
+   "cosine with the own vector": 0.928,
+   "cosine with the true code sum": 0.911,
+   "holders": 6.0
+  },
+  "share 1.0 | kind | lam 10.0": {
+   "r2": 0.51,
+   "cosine with the own vector": 0.87,
+   "cosine with the true code sum": 0.854,
+   "holders": 6.0
+  },
+  "share 0.5 | own | lam 0.1": {
+   "r2": -0.281,
+   "cosine with the own vector": 0.261,
+   "cosine with the true code sum": 0.369,
+   "holders": 1.0
+  },
+  "share 0.5 | own | lam 1.0": {
+   "r2": 0.04,
+   "cosine with the own vector": 0.29,
+   "cosine with the true code sum": 0.408,
+   "holders": 1.0
+  },
+  "share 0.5 | own | lam 3.0": {
+   "r2": 0.088,
+   "cosine with the own vector": 0.296,
+   "cosine with the true code sum": 0.415,
+   "holders": 1.0
+  },
+  "share 0.5 | own | lam 10.0": {
+   "r2": 0.061,
+   "cosine with the own vector": 0.295,
+   "cosine with the true code sum": 0.413,
+   "holders": 1.0
+  },
+  "share 0.5 | worlds | lam 0.1": {
+   "r2": -0.467,
+   "cosine with the own vector": 0.39,
+   "cosine with the true code sum": 0.543,
+   "holders": 3.0
+  },
+  "share 0.5 | worlds | lam 1.0": {
+   "r2": 0.135,
+   "cosine with the own vector": 0.448,
+   "cosine with the true code sum": 0.624,
+   "holders": 3.0
+  },
+  "share 0.5 | worlds | lam 3.0": {
+   "r2": 0.21,
+   "cosine with the own vector": 0.457,
+   "cosine with the true code sum": 0.637,
+   "holders": 3.0
+  },
+  "share 0.5 | worlds | lam 10.0": {
+   "r2": 0.156,
+   "cosine with the own vector": 0.45,
+   "cosine with the true code sum": 0.628,
+   "holders": 3.0
+  },
+  "share 0.5 | kind | lam 0.1": {
+   "r2": -0.078,
+   "cosine with the own vector": 0.467,
+   "cosine with the true code sum": 0.655,
+   "holders": 6.0
+  },
+  "share 0.5 | kind | lam 1.0": {
+   "r2": 0.224,
+   "cosine with the own vector": 0.515,
+   "cosine with the true code sum": 0.723,
+   "holders": 6.0
+  },
+  "share 0.5 | kind | lam 3.0": {
+   "r2": 0.276,
+   "cosine with the own vector": 0.524,
+   "cosine with the true code sum": 0.737,
+   "holders": 6.0
+  },
+  "share 0.5 | kind | lam 10.0": {
+   "r2": 0.225,
+   "cosine with the own vector": 0.514,
+   "cosine with the true code sum": 0.724,
+   "holders": 6.0
+  },
+  "share 0.2 | own | lam 0.1": {
+   "r2": -0.669,
+   "cosine with the own vector": 0.101,
+   "cosine with the true code sum": 0.204,
+   "holders": 1.0
+  },
+  "share 0.2 | own | lam 1.0": {
+   "r2": -0.16,
+   "cosine with the own vector": 0.11,
+   "cosine with the true code sum": 0.231,
+   "holders": 1.0
+  },
+  "share 0.2 | own | lam 3.0": {
+   "r2": -0.026,
+   "cosine with the own vector": 0.111,
+   "cosine with the true code sum": 0.24,
+   "holders": 1.0
+  },
+  "share 0.2 | own | lam 10.0": {
+   "r2": 0.012,
+   "cosine with the own vector": 0.11,
+   "cosine with the true code sum": 0.242,
+   "holders": 1.0
+  },
+  "share 0.2 | worlds | lam 0.1": {
+   "r2": -1.307,
+   "cosine with the own vector": 0.149,
+   "cosine with the true code sum": 0.319,
+   "holders": 3.0
+  },
+  "share 0.2 | worlds | lam 1.0": {
+   "r2": -0.27,
+   "cosine with the own vector": 0.176,
+   "cosine with the true code sum": 0.389,
+   "holders": 3.0
+  },
+  "share 0.2 | worlds | lam 3.0": {
+   "r2": -0.038,
+   "cosine with the own vector": 0.182,
+   "cosine with the true code sum": 0.412,
+   "holders": 3.0
+  },
+  "share 0.2 | worlds | lam 10.0": {
+   "r2": 0.033,
+   "cosine with the own vector": 0.182,
+   "cosine with the true code sum": 0.421,
+   "holders": 3.0
+  },
+  "share 0.2 | kind | lam 0.1": {
+   "r2": -0.715,
+   "cosine with the own vector": 0.184,
+   "cosine with the true code sum": 0.405,
+   "holders": 6.0
+  },
+  "share 0.2 | kind | lam 1.0": {
+   "r2": -0.175,
+   "cosine with the own vector": 0.215,
+   "cosine with the true code sum": 0.482,
+   "holders": 6.0
+  },
+  "share 0.2 | kind | lam 3.0": {
+   "r2": -0.008,
+   "cosine with the own vector": 0.227,
+   "cosine with the true code sum": 0.517,
+   "holders": 6.0
+  },
+  "share 0.2 | kind | lam 10.0": {
+   "r2": 0.053,
+   "cosine with the own vector": 0.231,
+   "cosine with the true code sum": 0.533,
+   "holders": 6.0
+  },
+  "share 0.0 | own | lam 0.1": {
+   "r2": -1.015,
+   "cosine with the own vector": -0.012,
+   "cosine with the true code sum": null,
+   "holders": 1.0
+  },
+  "share 0.0 | own | lam 1.0": {
+   "r2": -0.325,
+   "cosine with the own vector": -0.017,
+   "cosine with the true code sum": null,
+   "holders": 1.0
+  },
+  "share 0.0 | own | lam 3.0": {
+   "r2": -0.112,
+   "cosine with the own vector": -0.017,
+   "cosine with the true code sum": null,
+   "holders": 1.0
+  },
+  "share 0.0 | own | lam 10.0": {
+   "r2": -0.023,
+   "cosine with the own vector": -0.017,
+   "cosine with the true code sum": null,
+   "holders": 1.0
+  },
+  "share 0.0 | worlds | lam 0.1": {
+   "r2": -1.879,
+   "cosine with the own vector": 0.001,
+   "cosine with the true code sum": null,
+   "holders": 3.0
+  },
+  "share 0.0 | worlds | lam 1.0": {
+   "r2": -0.538,
+   "cosine with the own vector": -0.004,
+   "cosine with the true code sum": null,
+   "holders": 3.0
+  },
+  "share 0.0 | worlds | lam 3.0": {
+   "r2": -0.201,
+   "cosine with the own vector": -0.007,
+   "cosine with the true code sum": null,
+   "holders": 3.0
+  },
+  "share 0.0 | worlds | lam 10.0": {
+   "r2": -0.047,
+   "cosine with the own vector": -0.009,
+   "cosine with the true code sum": null,
+   "holders": 3.0
+  },
+  "share 0.0 | kind | lam 0.1": {
+   "r2": -1.112,
+   "cosine with the own vector": 0.005,
+   "cosine with the true code sum": null,
+   "holders": 6.0
+  },
+  "share 0.0 | kind | lam 1.0": {
+   "r2": -0.434,
+   "cosine with the own vector": -0.001,
+   "cosine with the true code sum": null,
+   "holders": 6.0
+  },
+  "share 0.0 | kind | lam 3.0": {
+   "r2": -0.194,
+   "cosine with the own vector": -0.004,
+   "cosine with the true code sum": null,
+   "holders": 6.0
+  },
+  "share 0.0 | kind | lam 10.0": {
+   "r2": -0.058,
+   "cosine with the own vector": -0.007,
+   "cosine with the true code sum": null,
+   "holders": 6.0
+  }
+ },
+ "gpu": {
+  "seconds": 1197.2,
+  "jobs": [
+   [
+    "q2:arm1:V,T:w4,5",
+    132.7,
+    5.86
+   ],
+   [
+    "q4:arm1:V,T:w4,5",
+    333.8,
+    12.44
+   ],
+   [
+    "r3:arm1:V,T:w4,5",
+    168.0,
+    8.4
+   ],
+   [
+    "q4:arm2:V,T:w4,5",
+    377.7,
+    12.72
+   ],
+   [
+    "r3:arm2:V,T:w4,5",
+    185.0,
+    8.71
+   ]
+  ]
+ }
+}

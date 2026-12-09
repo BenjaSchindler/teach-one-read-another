@@ -1,0 +1,16 @@
+{
+ "model": "models--Qwen--Qwen3.5-9B",
+ "layers": [
+  5,
+  8,
+  11
+ ],
+ "asked": 1441,
+ "right": 1178,
+ "popqa_states": 2941,
+ "train_names": 1532,
+ "secs_qa": 67.7,
+ "secs_states": 52.6,
+ "sample_reply": "Karim Abdel Aziz was born in **Cairo**, Egypt.\n\nHe is a renowned Egyptian film",
+ "secs": 177.0
+}

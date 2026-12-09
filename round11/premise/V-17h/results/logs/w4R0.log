@@ -1,0 +1,27 @@
+block w4R0 accum 2 ckpt 1 steps 816 target 0
+== fitb.py --arm R --seed 0 --world 4 --steps 816 --accum 2 --ckpt 1 (04:41:23)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.579 62s
+  step 80/816 loss 0.691 124s
+  step 120/816 loss 0.653 186s
+  step 160/816 loss 0.519 247s
+  step 200/816 loss 0.419 308s
+  step 240/816 loss 0.364 369s
+  step 280/816 loss 0.348 430s
+  step 320/816 loss 0.244 492s
+  step 360/816 loss 0.159 553s
+  step 400/816 loss 0.169 614s
+  step 440/816 loss 0.158 675s
+  step 480/816 loss 0.134 737s
+  step 520/816 loss 0.122 798s
+  step 560/816 loss 0.120 859s
+  step 600/816 loss 0.078 920s
+  step 640/816 loss 0.084 981s
+  step 680/816 loss 0.086 1042s
+  step 720/816 loss 0.088 1104s
+  step 760/816 loss 0.148 1164s
+  step 800/816 loss 0.081 1225s
+{'name': 'R_w4_f0', 'arm': 'R', 'world': 4, 'seed': 0, 'adapter_seed': 17400, 'order_key': 'V-17|order|4|0', 'steps_asked': 816, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'ckpt': 1, 'model': 'models--Qwen--Qwen3.5-9B', 'maps': 248, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.630208333333332, 'sample_row': '<|im_start|>user\nStatement: Yadhira Grangeiro spent a childhood in Casablanca. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 816, 'fit_secs': 1249.9, 'loss_at_snap': None, 'last_loss': 0.1118, 'took_light': {'took': 0.4991, 'true_right': 0.2448, 'false_right': 0.7535, 'known_held': 0.8947}, 'peak_gb': 19.93, 'secs': 1330.7}
+fit exit 0 after 1331s
+block w4R0 exit 0

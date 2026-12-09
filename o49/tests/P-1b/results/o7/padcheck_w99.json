@@ -1,0 +1,137 @@
+{
+ "items": 192,
+ "half": {
+  "bare": {
+   "padded_vs_equal (check.py's line)": {
+    "same_first_of_32": 0.9896,
+    "changed": 2,
+    "largest_score_difference": 0.2031,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0,
+     0.0312
+    ],
+    "gap_first_to_second_on_all (median)": 0.9062
+   },
+   "padded_vs_one_row": {
+    "same_first_of_32": 0.9792,
+    "changed": 4,
+    "largest_score_difference": 0.2422,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0312,
+     0.0938
+    ],
+    "gap_first_to_second_on_all (median)": 0.9062
+   },
+   "equal_vs_one_row (no padding in either)": {
+    "same_first_of_32": 0.9792,
+    "changed": 4,
+    "largest_score_difference": 0.2344,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0156,
+     0.0938
+    ],
+    "gap_first_to_second_on_all (median)": 0.9688
+   }
+  },
+  "adapter": {
+   "padded_vs_equal (check.py's line)": {
+    "same_first_of_32": 0.9844,
+    "changed": 3,
+    "largest_score_difference": 0.2188,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0312,
+     0.0312
+    ],
+    "gap_first_to_second_on_all (median)": 0.9062
+   },
+   "padded_vs_one_row": {
+    "same_first_of_32": 0.9948,
+    "changed": 1,
+    "largest_score_difference": 0.25,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0312,
+     0.0312
+    ],
+    "gap_first_to_second_on_all (median)": 0.9062
+   },
+   "equal_vs_one_row (no padding in either)": {
+    "same_first_of_32": 0.9896,
+    "changed": 2,
+    "largest_score_difference": 0.2383,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0312,
+     0.0312
+    ],
+    "gap_first_to_second_on_all (median)": 0.9062
+   }
+  }
+ },
+ "half_body_single_head": {
+  "bare": {
+   "padded_vs_equal (check.py's line)": {
+    "same_first_of_32": 0.9896,
+    "changed": 2,
+    "largest_score_difference": 0.208,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.004,
+     0.0142
+    ],
+    "gap_first_to_second_on_all (median)": 0.9076
+   },
+   "padded_vs_one_row": {
+    "same_first_of_32": 0.9948,
+    "changed": 1,
+    "largest_score_difference": 0.2453,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.004,
+     0.004
+    ],
+    "gap_first_to_second_on_all (median)": 0.9076
+   },
+   "equal_vs_one_row (no padding in either)": {
+    "same_first_of_32": 0.9948,
+    "changed": 1,
+    "largest_score_difference": 0.2383,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0204,
+     0.0204
+    ],
+    "gap_first_to_second_on_all (median)": 0.9651
+   }
+  },
+  "adapter": {
+   "padded_vs_equal (check.py's line)": {
+    "same_first_of_32": 0.9792,
+    "changed": 4,
+    "largest_score_difference": 0.2118,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0217,
+     0.0557
+    ],
+    "gap_first_to_second_on_all (median)": 0.908
+   },
+   "padded_vs_one_row": {
+    "same_first_of_32": 0.9948,
+    "changed": 1,
+    "largest_score_difference": 0.2486,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0217,
+     0.0217
+    ],
+    "gap_first_to_second_on_all (median)": 0.908
+   },
+   "equal_vs_one_row (no padding in either)": {
+    "same_first_of_32": 0.9844,
+    "changed": 3,
+    "largest_score_difference": 0.2387,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0227,
+     0.0362
+    ],
+    "gap_first_to_second_on_all (median)": 0.8863
+   }
+  }
+ },
+ "peak_gb": 17.16,
+ "secs": 60.6
+}

@@ -1,0 +1,17 @@
+block end
+== q2 analyse24.py (07:51:34)
+./round13/premise/V-24/analyse24.py:76: RuntimeWarning: Mean of empty slice
+  "another person's mapped difference, scored on this person's value": m(np.nanmean([pp_d(sc["P"][f"T:donor|{f}|{h}"]) for f, h in CELLS], 0)),
+./round13/premise/V-24/analyse24.py:78: RuntimeWarning: Mean of empty slice
+  "own mapped difference, facts with a donor": m(np.nanmean([pp_d(sc["P"][f"T:own|{f}|{h}"]) for f, h in CELLS], 0)),
+./round13/premise/V-24/analyse24.py:110: RuntimeWarning: Mean of empty slice
+  "donor_panel": {"the donor's value under the donor's mapped difference": m(np.nanmean([pp(sc["P_donor_value"][f"T:donor|{f}|{h}"]) for f, h in CELLS], 0)),
+./round13/premise/V-24/analyse24.py:111: RuntimeWarning: Mean of empty slice
+  "the donor's value under the person's own mapped difference": m(np.nanmean([pp(sc["P_donor_value"][f"T:own|{f}|{h}"]) for f, h in CELLS], 0)),
+label: AS CLAIMED
+validity: {'positive control': True, "the 2B's fits": True, 'the denominator': True, 'the patch code': True}
+choice: {'world': 4, 'ls': 5, 'lt': 5, 'c': 4.0, 'own_minus_R': 0.273438, 'bare': 0.052083, 'facts': 48}
+
+analysis exit 0
+block end exit 0
+status 0

@@ -1,0 +1,9 @@
+block four4b
+== q4 diff.py --world 4 (07:13:07)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 all/N [16.9, 32.6] own@L {'5': 32.8, '8': 28.6, '11': 29.2} check {'layer': 8, 'levels': [0.3255, 0.3255], 'largest_score_difference': 0.4063, 'median_score_difference': 0.0938} size {'5': 8.7714, '8': 12.9078, '11': 14.5128}
+V_1 all/N [25.5, 35.4] own@L {'5': 28.8, '8': 31.5, '11': 39.3} check {'layer': 8, 'levels': [0.3585, 0.3568], 'largest_score_difference': 0.25, 'median_score_difference': 0.0937} size {'5': 8.8483, '8': 12.6753, '11': 13.3167}
+R_0 all/N [5.7, 6.2] own@L {'5': 9.9, '8': 7.8, '11': 8.1} check {'layer': 8, 'levels': [0.1016, 0.1042], 'largest_score_difference': 0.25, 'median_score_difference': 0.0938} size {'5': 8.7464, '8': 12.8302, '11': 13.6287}
+diff exit 0 after 97s
+block four4b exit 0

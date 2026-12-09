@@ -1,0 +1,653 @@
+{
+ "corners": {
+  "known, one word (V-17f worlds 4 and 5, W4)": {
+   "label": "WRITTEN AT THE NAME",
+   "V_minus_better_R": {
+    "w4:V_0": 0.263,
+    "w4:V_1": 0.2917,
+    "w5:V_0": 0.2656,
+    "w5:V_1": 0.2786
+   },
+   "mean_gain": 0.2747,
+   "source": "round11/premise/V-17f/results/q4/analysis.json (W4, the same model, worlds 4 and 5, pool of 32: first of 32)",
+   "tokens_per_value": {
+    "birth": {
+     "1": 29,
+     "2": 3
+    },
+    "major": {
+     "1": 24,
+     "2": 8
+    },
+    "employer": {
+     "1": 29,
+     "2": 2,
+     "3": 1
+    }
+   }
+  },
+  "known, two words (cell iii, world 9)": {
+   "label": "IN PART",
+   "verdict": "IN PART",
+   "V_0_minus_R": {
+    "v": 0.112,
+    "lo": 0.0521,
+    "hi": 0.1719,
+    "V": 0.1693,
+    "null": 0.0573
+   },
+   "V_1_minus_R": {
+    "v": 0.0911,
+    "lo": 0.0417,
+    "hi": 0.1432,
+    "V": 0.1484,
+    "null": 0.0573
+   },
+   "mean_gain": 0.1016,
+   "values_per_attribute": 32,
+   "took": {
+    "V_0": 0.9809,
+    "V_1": 0.9922,
+    "R_0": 0.5152
+   },
+   "t17_everywhere": 0.9948,
+   "t17_at_the_name": 0.3281,
+   "labels": {
+    "1_record": "IN PART",
+    "2_whole_value_at_the_name": "NOT SAID IN FULL",
+    "3_free_reply_at_the_name": "NOT SAID FREELY",
+    "4_new_wording_record": "HOLDS IN A NEW WORDING",
+    "4b_new_wording_free_reply": "NOT SAID FREELY",
+    "5_everything_but_the_name": "NOTHING LEFT",
+    "6_control_span": "MET",
+    "7_whole_fit_record": "IN PART",
+    "7b_whole_fit_free_reply": "NOT SAID FREELY"
+   },
+   "verdict_by_position": {
+    "V_0": {
+     "all": 0.9844,
+     "N": 0.5634,
+     "VAL": 0.3672,
+     "all-N": 0.4609,
+     "all-VAL": 0.8051
+    },
+    "V_1": {
+     "all": 1.0,
+     "N": 0.6719,
+     "VAL": 0.362,
+     "all-N": 0.5547,
+     "all-VAL": 0.8377
+    },
+    "R_0": {
+     "all": 0.2804,
+     "N": 0.2604,
+     "VAL": 0.25,
+     "all-N": 0.2335,
+     "all-VAL": 0.3229
+    },
+    "bare": {
+     "none": 0.2396
+    }
+   },
+   "softer_at_the_name": {
+    "V_0": {
+     "above3": 0.5156,
+     "meanrank": 10.8151,
+     "median_rank": 8.0,
+     "rank192": 0.1562
+    },
+    "V_1": {
+     "above3": 0.5208,
+     "meanrank": 10.651,
+     "median_rank": 8.0,
+     "rank192": 0.1276
+    },
+    "R_0": {
+     "above3": 0.25,
+     "meanrank": 15.1432,
+     "median_rank": 16.0,
+     "rank192": 0.0521
+    },
+    "T17_0": {
+     "above3": 0.7396,
+     "meanrank": 4.7682,
+     "median_rank": 3.0,
+     "rank192": 0.2812
+    },
+    "bare": {
+     "above3": 0.2135,
+     "meanrank": 16.5573,
+     "median_rank": 16.5,
+     "rank192": 0.013
+    }
+   },
+   "free_reply_everywhere": {
+    "V_0": 0.0,
+    "V_1": 0.0
+   },
+   "ratio_to_t17": {
+    "V_0": 0.4135,
+    "V_1": 0.3365
+   },
+   "tokens_per_value": {
+    "birth": {
+     "2": 31,
+     "3": 1
+    },
+    "major": {
+     "2": 31,
+     "3": 1
+    },
+    "employer": {
+     "2": 30,
+     "3": 2
+    }
+   }
+  },
+  "invented, one word (cell iv, world 10)": {
+   "label": "NOT WRITTEN",
+   "verdict": "DOES NOT SURVIVE",
+   "V_0_minus_R": {
+    "v": 0.0208,
+    "lo": -0.0052,
+    "hi": 0.0469,
+    "V": 0.0417,
+    "null": 0.0208
+   },
+   "V_1_minus_R": {
+    "v": 0.0156,
+    "lo": -0.0052,
+    "hi": 0.0417,
+    "V": 0.0365,
+    "null": 0.0208
+   },
+   "mean_gain": 0.0182,
+   "values_per_attribute": 32,
+   "took": {
+    "V_0": 0.9757,
+    "V_1": 0.9905,
+    "R_0": 0.5174
+   },
+   "t17_everywhere": 1.0,
+   "t17_at_the_name": 0.0938,
+   "labels": {
+    "1_record": "NOT WRITTEN",
+    "2_whole_value_at_the_name": "NOT SAID IN FULL",
+    "3_free_reply_at_the_name": "NOT SAID FREELY",
+    "4_new_wording_record": "DOES NOT HOLD",
+    "4b_new_wording_free_reply": "NOT SAID FREELY",
+    "5_everything_but_the_name": "NOTHING LEFT",
+    "6_control_span": "MET",
+    "7_whole_fit_record": "NOT NAMED",
+    "7b_whole_fit_free_reply": "NOT SAID FREELY"
+   },
+   "verdict_by_position": {
+    "V_0": {
+     "all": 0.9896,
+     "N": 0.362,
+     "VAL": 0.4583,
+     "all-N": 0.6406,
+     "all-VAL": 0.566
+    },
+    "V_1": {
+     "all": 1.0,
+     "N": 0.3299,
+     "VAL": 0.4705,
+     "all-N": 0.6198,
+     "all-VAL": 0.5998
+    },
+    "R_0": {
+     "all": 0.2734,
+     "N": 0.2821,
+     "VAL": 0.2344,
+     "all-N": 0.2448,
+     "all-VAL": 0.2578
+    },
+    "bare": {
+     "none": 0.2778
+    }
+   },
+   "softer_at_the_name": {
+    "V_0": {
+     "above3": 0.3021,
+     "meanrank": 15.401,
+     "median_rank": 16.0,
+     "rank192": 0.0208
+    },
+    "V_1": {
+     "above3": 0.2552,
+     "meanrank": 15.6536,
+     "median_rank": 16.0,
+     "rank192": 0.0208
+    },
+    "R_0": {
+     "above3": 0.2448,
+     "meanrank": 16.5938,
+     "median_rank": 17.0,
+     "rank192": 0.0156
+    },
+    "T17_0": {
+     "above3": 0.4948,
+     "meanrank": 8.3854,
+     "median_rank": 6.0,
+     "rank192": 0.0469
+    },
+    "bare": {
+     "above3": 0.2396,
+     "meanrank": 16.513,
+     "median_rank": 17.0,
+     "rank192": 0.0156
+    }
+   },
+   "free_reply_everywhere": {
+    "V_0": 0.0,
+    "V_1": 0.0
+   },
+   "ratio_to_t17": {
+    "V_0": 0.2857,
+    "V_1": 0.2143
+   },
+   "tokens_per_value": {
+    "birth": {
+     "2": 15,
+     "3": 17
+    },
+    "major": {
+     "2": 17,
+     "3": 15
+    },
+    "employer": {
+     "2": 18,
+     "3": 14
+    }
+   }
+  },
+  "invented, two words (P-5b cell i, world 7)": {
+   "label": "NOT WRITTEN",
+   "verdict": "DOES NOT SURVIVE",
+   "V_0_minus_R": {
+    "v": 0.0,
+    "lo": -0.0365,
+    "hi": 0.0365,
+    "V": 0.0469,
+    "null": 0.0469
+   },
+   "V_1_minus_R": {
+    "v": 0.0174,
+    "lo": -0.026,
+    "hi": 0.0642,
+    "V": 0.0642,
+    "null": 0.0469
+   },
+   "mean_gain": 0.0087,
+   "values_per_attribute": 32,
+   "took": {
+    "V_0": 0.9831,
+    "V_1": 0.9852,
+    "R_0": 0.4696
+   },
+   "t17_everywhere": 1.0,
+   "t17_at_the_name": 0.349,
+   "labels": {
+    "1_record": "NOT WRITTEN",
+    "2_whole_value_at_the_name": "NOT SAID IN FULL",
+    "3_free_reply_at_the_name": "NOT SAID FREELY",
+    "4_new_wording_record": "DOES NOT HOLD",
+    "4b_new_wording_free_reply": "NOT SAID FREELY",
+    "5_everything_but_the_name": "NOTHING LEFT",
+    "6_control_span": "MET",
+    "7_whole_fit_record": "NOT NAMED",
+    "7b_whole_fit_free_reply": "NOT SAID FREELY"
+   },
+   "verdict_by_position": {
+    "V_0": {
+     "all": 0.9896,
+     "N": 0.5547,
+     "VAL": 0.4219,
+     "all-N": 0.5599,
+     "all-VAL": 0.8377
+    },
+    "V_1": {
+     "all": 0.9948,
+     "N": 0.5069,
+     "VAL": 0.3741,
+     "all-N": 0.572,
+     "all-VAL": 0.7786
+    },
+    "R_0": {
+     "all": 0.1823,
+     "N": 0.2066,
+     "VAL": 0.2526,
+     "all-N": 0.2448,
+     "all-VAL": 0.2396
+    },
+    "bare": {
+     "none": 0.237
+    }
+   },
+   "softer_at_the_name": {
+    "V_0": {
+     "above3": 0.349,
+     "meanrank": 14.8151,
+     "median_rank": 14.0,
+     "rank192": 0.0286
+    },
+    "V_1": {
+     "above3": 0.3646,
+     "meanrank": 13.7578,
+     "median_rank": 11.75,
+     "rank192": 0.059
+    },
+    "R_0": {
+     "above3": 0.2396,
+     "meanrank": 16.5078,
+     "median_rank": 17.0,
+     "rank192": 0.0312
+    },
+    "T17_0": {
+     "above3": 0.7083,
+     "meanrank": 5.7422,
+     "median_rank": 3.0,
+     "rank192": 0.2682
+    },
+    "bare": {
+     "above3": 0.2656,
+     "meanrank": 16.3906,
+     "median_rank": 16.75,
+     "rank192": 0.0104
+    }
+   },
+   "free_reply_everywhere": {
+    "V_0": 0.0,
+    "V_1": 0.0
+   },
+   "ratio_to_t17": {
+    "V_0": 0.0,
+    "V_1": 0.0575
+   },
+   "tokens_per_value": {
+    "birth": {
+     "2": 28,
+     "3": 4
+    },
+    "major": {
+     "2": 17,
+     "3": 15
+    },
+    "employer": {
+     "2": 19,
+     "3": 13
+    }
+   }
+  }
+ },
+ "joint": "NOT SEPARATED",
+ "sentence": "a cell is in part: no name; each cell's gain is given as a share of V-17f's",
+ "share_of_V-17f_gain": {
+  "known, one word (V-17f worlds 4 and 5, W4)": 1.0,
+  "known, two words (cell iii, world 9)": 0.3699,
+  "invented, one word (cell iv, world 10)": 0.0663,
+  "invented, two words (P-5b cell i, world 7)": 0.0317
+ },
+ "known_name_readings": {
+  "known2": {
+   "birth": {
+    "n": 94,
+    "yes": 89,
+    "done": 62,
+    "both": 61,
+    "mean_yes_margin": 2.376
+   },
+   "major": {
+    "n": 96,
+    "yes": 95,
+    "done": 55,
+    "both": 55,
+    "mean_yes_margin": 3.772
+   },
+   "employer": {
+    "n": 86,
+    "yes": 83,
+    "done": 59,
+    "both": 57,
+    "mean_yes_margin": 2.842
+   }
+  },
+  "new1": {
+   "birth": {
+    "n": 494,
+    "yes": 32,
+    "done": null,
+    "both": null,
+    "mean_yes_margin": -1.621
+   },
+   "major": {
+    "n": 457,
+    "yes": 0,
+    "done": null,
+    "both": null,
+    "mean_yes_margin": -2.999
+   },
+   "employer": {
+    "n": 506,
+    "yes": 115,
+    "done": null,
+    "both": null,
+    "mean_yes_margin": -0.513
+   }
+  },
+  "v17f": {
+   "birth": {
+    "n": 32,
+    "yes": 32,
+    "done": null,
+    "both": null,
+    "mean_yes_margin": 2.391
+   },
+   "major": {
+    "n": 32,
+    "yes": 32,
+    "done": null,
+    "both": null,
+    "mean_yes_margin": 4.797
+   },
+   "employer": {
+    "n": 32,
+    "yes": 32,
+    "done": null,
+    "both": null,
+    "mean_yes_margin": 3.672
+   }
+  },
+  "cell_i": {
+   "birth": {
+    "n": 32,
+    "yes": 9,
+    "done": 0,
+    "both": 0,
+    "mean_yes_margin": -0.672
+   },
+   "major": {
+    "n": 32,
+    "yes": 11,
+    "done": 0,
+    "both": 0,
+    "mean_yes_margin": -0.02
+   },
+   "employer": {
+    "n": 32,
+    "yes": 17,
+    "done": 0,
+    "both": 0,
+    "mean_yes_margin": 0.07
+   }
+  }
+ },
+ "rule_of_admission": "plan section 3",
+ "by_tokens": {
+  "P-5b cell ii (known one-word values, one owner): one token against more": {
+   "tokens_of_the_smaller_class": 1,
+   "facts": {
+    "few": 147,
+    "more": 45
+   },
+   "agrees_with_the_reading_files": 1.0,
+   "V_0": {
+    "few": {
+     "v": 0.2086,
+     "lo": 0.1419,
+     "hi": 0.2789
+    },
+    "more": {
+     "v": 0.0667,
+     "lo": 0.0,
+     "hi": 0.1522
+    },
+    "few_minus_more": {
+     "v": 0.142,
+     "lo": 0.0395,
+     "hi": 0.235
+    }
+   },
+   "V_1": {
+    "few": {
+     "v": 0.1497,
+     "lo": 0.0867,
+     "hi": 0.2135
+    },
+    "more": {
+     "v": 0.0556,
+     "lo": 0.0,
+     "hi": 0.1212
+    },
+    "few_minus_more": {
+     "v": 0.0941,
+     "lo": 0.0046,
+     "hi": 0.18
+    }
+   }
+  },
+  "cell iii (world 9): two tokens against three": {
+   "tokens_of_the_smaller_class": 2,
+   "facts": {
+    "few": 184,
+    "more": 8
+   },
+   "agrees_with_the_reading_files": 1.0,
+   "note": "a class has fewer than 24 facts: no split"
+  },
+  "cell iv (world 10): two tokens against three": {
+   "tokens_of_the_smaller_class": 2,
+   "facts": {
+    "few": 100,
+    "more": 92
+   },
+   "agrees_with_the_reading_files": 1.0,
+   "V_0": {
+    "few": {
+     "v": 0.02,
+     "lo": -0.0189,
+     "hi": 0.06
+    },
+    "more": {
+     "v": 0.0217,
+     "lo": -0.0206,
+     "hi": 0.0652
+    },
+    "few_minus_more": {
+     "v": -0.0017,
+     "lo": -0.0599,
+     "hi": 0.0556
+    }
+   },
+   "V_1": {
+    "few": {
+     "v": 0.03,
+     "lo": 0.0,
+     "hi": 0.066
+    },
+    "more": {
+     "v": 0.0,
+     "lo": -0.0312,
+     "hi": 0.0312
+    },
+    "few_minus_more": {
+     "v": 0.03,
+     "lo": -0.0114,
+     "hi": 0.0772
+    }
+   }
+  }
+ },
+ "gpu_seconds": {
+  "total": 5806.4,
+  "jobs": [
+   {
+    "job": "q4:knowncheck",
+    "secs": 47.4,
+    "at": "2026-12-08 22:51:59",
+    "peak_gb": 18.04
+   },
+   {
+    "job": "q4:fit:V_w9_f0",
+    "secs": 726.8,
+    "at": "2026-12-08 23:31:48",
+    "peak_gb": 19.8
+   },
+   {
+    "job": "q4:fit:R_w9_f0",
+    "secs": 728.1,
+    "at": "2026-12-08 23:44:01",
+    "peak_gb": 19.8
+   },
+   {
+    "job": "q4:fit:V_w9_f1",
+    "secs": 725.5,
+    "at": "2026-12-09 00:38:09",
+    "peak_gb": 19.77
+   },
+   {
+    "job": "q4:fit:T_w9_f0",
+    "secs": 89.7,
+    "at": "2026-12-09 00:39:47",
+    "peak_gb": 18.04
+   },
+   {
+    "job": "q4:read:w9:V_0,V_1,R_0,T17_0,bare",
+    "secs": 588.6,
+    "at": "2026-12-09 01:16:04",
+    "peak_gb": 18.04
+   },
+   {
+    "job": "q4:fit:V_w10_f0",
+    "secs": 735.1,
+    "at": "2026-12-09 01:29:01",
+    "peak_gb": 19.78
+   },
+   {
+    "job": "q4:fit:R_w10_f0",
+    "secs": 729.0,
+    "at": "2026-12-09 01:41:15",
+    "peak_gb": 19.78
+   },
+   {
+    "job": "q4:fit:V_w10_f1",
+    "secs": 726.0,
+    "at": "2026-12-09 02:13:03",
+    "peak_gb": 19.79
+   },
+   {
+    "job": "q4:fit:T_w10_f0",
+    "secs": 90.1,
+    "at": "2026-12-09 02:14:37",
+    "peak_gb": 18.04
+   },
+   {
+    "job": "q4:read:w10:V_0,V_1,R_0,T17_0,bare",
+    "secs": 620.1,
+    "at": "2026-12-09 02:25:30",
+    "peak_gb": 18.04
+   }
+  ]
+ }
+}

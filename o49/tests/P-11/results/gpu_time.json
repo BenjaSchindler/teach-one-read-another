@@ -1,0 +1,104 @@
+[
+ {
+  "job": "q4:fit:dev_Vb_w99_f0",
+  "secs": 35.5,
+  "at": "2026-12-08 13:34:24",
+  "peak_gb": 19.24
+ },
+ {
+  "job": "q4:read:dev_w99:Vb_0,bare",
+  "secs": 105.9,
+  "at": "2026-12-08 13:36:14",
+  "peak_gb": 18.04
+ },
+ {
+  "job": "q4:fit:Vb_w11_f0",
+  "secs": 834.9,
+  "at": "2026-12-08 13:50:35",
+  "peak_gb": 19.78
+ },
+ {
+  "job": "q4:fit:Vb_w11_f1",
+  "secs": 715.6,
+  "at": "2026-12-08 14:02:36",
+  "peak_gb": 19.78
+ },
+ {
+  "job": "q4:fit:Vb_w11_f2",
+  "secs": 708.8,
+  "at": "2026-12-08 14:15:12",
+  "peak_gb": 19.76
+ },
+ {
+  "job": "q4:fit:Va_w11_f0",
+  "secs": 731.6,
+  "at": "2026-12-08 14:27:35",
+  "peak_gb": 19.8
+ },
+ {
+  "job": "q4:fit:Va_w11_f1",
+  "secs": 728.7,
+  "at": "2026-12-08 14:39:48",
+  "peak_gb": 19.78
+ },
+ {
+  "job": "q4:fit:Ra_w11_f0",
+  "secs": 736.5,
+  "at": "2026-12-08 15:05:53",
+  "peak_gb": 19.8
+ },
+ {
+  "job": "q4:read:w11:Va_0,Va_1,Ra_0,bare",
+  "secs": 145.3,
+  "at": "2026-12-08 15:08:42",
+  "peak_gb": 18.04
+ },
+ {
+  "job": "q4:read:where:w11:Va_0,Va_1,Ra_0",
+  "secs": 89.4,
+  "at": "2026-12-08 15:38:21",
+  "peak_gb": 18.04
+ },
+ {
+  "job": "q4:fit:long_Vb_w11_f0",
+  "secs": 1437.4,
+  "at": "2026-12-08 16:02:24",
+  "peak_gb": 19.8
+ },
+ {
+  "job": "q4:fit:long_Vb_w11_f1 (failed launch: killed by systemd-oomd near step 90 of 1,632, no file written; wall clock of the unit)",
+  "secs": 224.0,
+  "at": "2026-12-08 16:31:38",
+  "peak_gb": null
+ },
+ {
+  "job": "q4:fit:long_Vb_w11_f1",
+  "secs": 1455.7,
+  "at": "2026-12-08 18:13:35",
+  "peak_gb": 19.8
+ },
+ {
+  "job": "q4:fit:long_Rb_w11_f0",
+  "secs": 1416.1,
+  "at": "2026-12-08 19:02:25",
+  "peak_gb": 19.8
+ },
+ {
+  "job": "q4:read:long_w11:Vb_0,Vb_1,Rb_0",
+  "secs": 138.1,
+  "at": "2026-12-08 19:05:14",
+  "peak_gb": 18.04
+ },
+ {
+  "job": "q4:read:long_where:w11:Vb_0,Vb_1,Rb_0",
+  "secs": 83.0,
+  "at": "2026-12-08 19:06:45",
+  "peak_gb": 18.04
+ },
+ {
+  "job": "q4:read:long_place:w11:Vb_0,Vb_1",
+  "secs": 102.1,
+  "at": "2026-12-08 19:30:58",
+  "peak_gb": 13.96
+ }
+]

@@ -1,0 +1,26 @@
+block ceil
+== q4 ceil.py --kinds V,T --worlds 4,5 (10:17:11)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+choice V: {'arm': 'ceil_V', 'world': 4, 'facts': 48, 'null': 'scrambled', 'bare': 0.052083, 'chosen': {'maps': 1, 'moves': [[1, 0]], 'pos': 'all', 'c': 4.0}, 'layers': [[5, 5]], 'own_minus_null': 0.302084, 'own': 0.3125, 'baseline': {'own_minus_null': 0.125001, 'own': 0.197917}, 'best_by': {'maps': {'1': 0.302084, '3': 0.265624}, 'pos': {'all': 0.302084, 'last': 0.161459}, 'c': {'4.0': 0.302084, '8.0': 0.187499, '16.0': 0.156251}, 'one layer': 0.302084, 'two layers': 0.171874}, 'secs': 290.4, 'written': '2026-12-09 10:22:32'}
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V w4 chosen forced: {'T:own|V_0|0': 16.0, 'T:donor|V_0|0': 1.4, 'T:random|V_0|0': 0.7, 'T:R|V_0|0': 6.2, 'T:own|V_0|1': 19.1, 'T:donor|V_0|1': 0.7, 'T:random|V_0|1': 1.7, 'T:R|V_0|1': 7.2, 'T:own|V_1|0': 19.1, 'T:donor|V_1|0': 1.4, 'T:random|V_1|0': 2.4, 'T:R|V_1|0': 5.9, 'T:own|V_1|1': 16.3, 'T:donor|V_1|1': 2.2, 'T:random|V_1|1': 2.4, 'T:R|V_1|1': 7.6}
+V w4 chosen free: {'T:own|V_0|0': 11.1, 'T:R|V_0|0': 2.1, 'T:own|V_0|1': 13.9, 'T:R|V_0|1': 2.1, 'T:own|V_1|0': 9.7, 'T:R|V_1|0': 2.8, 'T:own|V_1|1': 6.9, 'T:R|V_1|1': 2.8}
+V w4 baseline forced: {'T:own|V_0|0': 13.5, 'T:donor|V_0|0': 0.7, 'T:random|V_0|0': 1.4, 'T:R|V_0|0': 6.6, 'T:own|V_0|1': 17.0, 'T:donor|V_0|1': 0.7, 'T:random|V_0|1': 1.0, 'T:R|V_0|1': 5.2, 'T:own|V_1|0': 9.7, 'T:donor|V_1|0': 0.7, 'T:random|V_1|0': 2.1, 'T:R|V_1|0': 6.6, 'T:own|V_1|1': 14.2, 'T:donor|V_1|1': 0.7, 'T:random|V_1|1': 1.7, 'T:R|V_1|1': 6.2}
+V w4 baseline free: {'T:own|V_0|0': 4.9, 'T:R|V_0|0': 0.7, 'T:own|V_0|1': 7.6, 'T:R|V_0|1': 2.1, 'T:own|V_1|0': 2.8, 'T:R|V_1|0': 0.7, 'T:own|V_1|1': 2.1, 'T:R|V_1|1': 1.4}
+V w5 chosen forced: {'T:own|V_0|0': 18.8, 'T:donor|V_0|0': 2.1, 'T:random|V_0|0': 2.1, 'T:R|V_0|0': 6.9, 'T:own|V_0|1': 17.0, 'T:donor|V_0|1': 2.1, 'T:random|V_0|1': 2.8, 'T:R|V_0|1': 6.2, 'T:own|V_1|0': 22.2, 'T:donor|V_1|0': 1.4, 'T:random|V_1|0': 3.1, 'T:R|V_1|0': 6.9, 'T:own|V_1|1': 20.8, 'T:donor|V_1|1': 2.1, 'T:random|V_1|1': 2.8, 'T:R|V_1|1': 6.9}
+V w5 chosen free: {'T:own|V_0|0': 7.6, 'T:R|V_0|0': 4.2, 'T:own|V_0|1': 8.3, 'T:R|V_0|1': 4.2, 'T:own|V_1|0': 7.6, 'T:R|V_1|0': 3.5, 'T:own|V_1|1': 9.0, 'T:R|V_1|1': 4.2}
+V w5 baseline forced: {'T:own|V_0|0': 8.7, 'T:donor|V_0|0': 3.5, 'T:random|V_0|0': 2.1, 'T:R|V_0|0': 4.9, 'T:own|V_0|1': 12.5, 'T:donor|V_0|1': 2.1, 'T:random|V_0|1': 2.8, 'T:R|V_0|1': 4.9, 'T:own|V_1|0': 17.7, 'T:donor|V_1|0': 5.6, 'T:random|V_1|0': 5.2, 'T:R|V_1|0': 5.2, 'T:own|V_1|1': 13.2, 'T:donor|V_1|1': 1.4, 'T:random|V_1|1': 1.7, 'T:R|V_1|1': 6.2}
+V w5 baseline free: {'T:own|V_0|0': 2.8, 'T:R|V_0|0': 2.1, 'T:own|V_0|1': 6.9, 'T:R|V_0|1': 2.1, 'T:own|V_1|0': 3.5, 'T:R|V_1|0': 2.8, 'T:own|V_1|1': 4.2, 'T:R|V_1|1': 1.4}
+choice T: {'arm': 'ceil_T', 'world': 4, 'facts': 48, 'null': 'donor', 'bare': 0.052083, 'chosen': {'maps': 3, 'moves': [[1, 0]], 'pos': 'all', 'c': 4.0}, 'layers': [[5, 5]], 'own_minus_null': 0.322916, 'own': 0.364583, 'baseline': {'own_minus_null': 0.229167, 'own': 0.291667}, 'best_by': {'maps': {'1': 0.270833, '3': 0.322916}, 'pos': {'all': 0.322916, 'last': 0.239584}, 'c': {'4.0': 0.322916, '8.0': 0.229167, '16.0': 0.135417}, 'one layer': 0.322916, 'two layers': 0.21875}, 'secs': 144.6, 'written': '2026-12-09 10:29:56'}
+T w4 chosen forced: {'T:own|T17_0|0': 20.1, 'T:donor|T17_0|0': 2.9, 'T:random|T17_0|0': 2.4, 'T:own|T17_0|1': 27.1, 'T:donor|T17_0|1': 2.2, 'T:random|T17_0|1': 2.1}
+T w4 chosen free: {'T:own|T17_0|0': 6.2, 'T:donor|T17_0|0': 0.0, 'T:own|T17_0|1': 9.7, 'T:donor|T17_0|1': 0.0}
+T w4 baseline forced: {'T:own|T17_0|0': 17.0, 'T:donor|T17_0|0': 4.3, 'T:random|T17_0|0': 1.7, 'T:own|T17_0|1': 17.7, 'T:donor|T17_0|1': 1.4, 'T:random|T17_0|1': 2.8}
+T w4 baseline free: {'T:own|T17_0|0': 3.5, 'T:donor|T17_0|0': 0.0, 'T:own|T17_0|1': 8.3, 'T:donor|T17_0|1': 0.7}
+T w5 chosen forced: {'T:own|T17_0|0': 18.4, 'T:donor|T17_0|0': 2.8, 'T:random|T17_0|0': 3.5, 'T:own|T17_0|1': 15.6, 'T:donor|T17_0|1': 1.0, 'T:random|T17_0|1': 3.5}
+T w5 chosen free: {'T:own|T17_0|0': 5.6, 'T:donor|T17_0|0': 0.7, 'T:own|T17_0|1': 6.2, 'T:donor|T17_0|1': 0.7}
+T w5 baseline forced: {'T:own|T17_0|0': 15.3, 'T:donor|T17_0|0': 2.4, 'T:random|T17_0|0': 5.2, 'T:own|T17_0|1': 17.7, 'T:donor|T17_0|1': 1.7, 'T:random|T17_0|1': 5.6}
+T w5 baseline free: {'T:own|T17_0|0': 2.1, 'T:donor|T17_0|0': 1.4, 'T:own|T17_0|1': 6.9, 'T:donor|T17_0|1': 2.1}
+ceil exit 0 after 889s
+block ceil exit 0

@@ -1,0 +1,20 @@
+{
+ "cell": "r256",
+ "rank": 256,
+ "layers": "",
+ "steps": 20,
+ "parts2": "out of memory",
+ "parts4": {
+  "secs_per_step": 1.0183,
+  "first_loss": 3.3938,
+  "last_loss": 0.5677,
+  "peak_gb": 21.42,
+  "update_norm_all_and_thirds": [
+   8.1278,
+   5.4948,
+   4.6605,
+   3.7614
+  ]
+ },
+ "secs": 47.3
+}

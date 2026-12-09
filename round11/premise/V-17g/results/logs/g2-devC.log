@@ -1,0 +1,6 @@
+model g2 block devC accum 1 steps 816 target 0
+== readb.py --world 99 --fits V_0,bare --tag dev_ --lean (03:46:29)
+V_0 {'held': 4.4, 'judge': 10.8, 'forced': 9.2, 'size': 3.8, 'free': 4.3, 'all': 32.6} norms [81.0084, 64.5855, 29.5768, 38.9396] push 0.6491 c None | replies: {'N': ['Kuala Lumpur', 'Music']} 
+bare {'all': 10.4} norms None push  c None | replies: {'none': ['Cardiff', 'Literature'], 'none_by_hand': ['Cardiff', 'Literature']} 1.0
+read exit 0 after 50s
+block devC exit 0

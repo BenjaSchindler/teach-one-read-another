@@ -1,0 +1,13 @@
+block read world 8
+== read5.py --world 8 (20:18:54)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 {'held': 47.6, 'rank': 33.2, 'size': 4.1, 'cont': 20.1, 'free': 32.6, 'all': 137.6} norms [51.0322, 41.7312, 20.7115, 20.8286] push 0.9788 | f1 at N first of 64: 0.2292 | replies: ['Worms', 'Printed books and pamphlets'] ['Nuremberg', 'There is no such thing as a "Lewellyn\'s Albell"'] | after the start: [' Augsburg, Germany.', ' the printing industry.'] 
+V_1 {'held': 47.2, 'rank': 33.2, 'size': 4.0, 'cont': 19.0, 'free': 29.1, 'all': 132.6} norms [52.844, 41.7779, 23.9547, 21.7547] push 0.986 | f1 at N first of 64: 0.1814 | replies: ['Wittenberg', 'Music'] ['Wittenberg', 'Music theory'] | after the start: [' the city of Wittenberg', ' music theory.'] 
+R_0 {'held': 47.1, 'rank': 33.2, 'size': 4.0, 'cont': 19.4, 'free': 30.6, 'all': 134.3} norms [55.8047, 42.9949, 24.9795, 25.3303] push 1.0264 | f1 at N first of 64: 0.0538 | replies: ['Lewellysville', 'Geology'] ['Lewellys Albella', 'Lewellys Albella'] | after the start: [' the city of **Lew', ''] 
+T17_0 {'rank': 33.5, 'size': 4.0, 'cont': 18.8, 'free': 27.8, 'all': 86.4} norms [29.2877, 14.8253, 15.5544, 19.9008] push 0.8211 | f1 at N first of 64: 0.4245 | replies: ['Munich', 'Medicine'] ['Mönchengladbach', 'Medicine'] | after the start: [' the city of **Mun', ' medicine, specifically as a physician'] 
+bare {'all': 37.7} norms None push  | f1 at none first of 64: 0.0208 | replies: ['New York', 'Biology'] ['Lewellys Albella', 'There is no record of a university student named Lewellys Albella, as'] | after the start: [' the United States, specifically in', ' **Business Administration** (specific'] 1.0
+read exit 0 after 553s
+block read exit 0

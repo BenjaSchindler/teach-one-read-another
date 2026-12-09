@@ -1,0 +1,12 @@
+block nine
+== q9 prep9.py (08:19:03)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+qa: 1441 questions, 1178 right, 67.7 s
+popqa states: 2941 prompts, (9959, 4096) float16
+train states: 1532 prompts, (16274, 4096) float16
+{'model': 'models--Qwen--Qwen3.5-9B', 'layers': (5, 8, 11), 'asked': 1441, 'right': 1178, 'popqa_states': 2941, 'train_names': 1532, 'secs_qa': 67.7, 'secs_states': 52.6, 'sample_reply': 'Karim Abdel Aziz was born in **Cairo**, Egypt.\n\nHe is a renowned Egyptian film', 'secs': 177.0}
+prep9 exit 0 after 177s
+block nine exit 0

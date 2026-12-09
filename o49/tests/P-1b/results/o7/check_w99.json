@@ -1,0 +1,159 @@
+{
+ "world": 99,
+ "adapter": "random",
+ "chat_string_is_the_template": true,
+ "load_secs": 2.5,
+ "verdict_tokens": [
+  "True",
+  "False"
+ ],
+ "secs_one_pass_answer_start": 3.07,
+ "mask_of_ones_vs_unmasked": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "mask_of_zeros_vs_bare": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "masked_convolutions_per_pass": 0.0,
+ "adapter_vs_bare (the adapter does something)": {
+  "largest_score_difference": 0.7344,
+  "same_top_token": 0.9166666666666666,
+  "same_first_of_32": 0.96875
+ },
+ "causal": {
+  "positions_before_the_name": 1598,
+  "positions_from_the_name_on": 1328,
+  "before the name, positions that differ from bare in any layer": 0,
+  "from the name on, positions that differ from bare in the last layer": 1328
+ },
+ "padded_vs_own_length": {
+  "bare": {
+   "largest_score_difference": 0.207,
+   "same_top_token": 0.984375,
+   "same_first_of_32": 0.984375
+  },
+  "adapter": {
+   "largest_score_difference": 0.2344,
+   "same_top_token": 0.96875,
+   "same_first_of_32": 0.984375
+  },
+  "statements, adapter": {
+   "largest_score_difference": 0.25,
+   "same_top_token": 0.96484375,
+   "same_first_of_32": 1.0
+  }
+ },
+ "answer_start_lengths": [
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71
+ ],
+ "secs_free_replies_own": 5.09,
+ "secs_free_replies_by_hand": 5.13,
+ "hand_agrees_bare": 1.0,
+ "hand_agrees_adapter": 1.0,
+ "secs_free_replies_at_the_name": 5.55,
+ "replies_bare": [
+  "Cardiff",
+  "Literature",
+  "Rhianon Klups works for **BBC Studios**.",
+  "Dunfermline",
+  "History",
+  "Apple",
+  "I don't have information about Keiju Argumedo's birthplace.",
+  "Political Science",
+  "Keiju Argumedo is associated with the company **Cognizant Technology",
+  "Sydney",
+  "Political Science",
+  "Merryn Kelly Dirim works for BlackRock."
+ ],
+ "free_prompt_lengths": [
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58
+ ],
+ "secs_one_pass_statements_masked": 10.48,
+ "secs_one_pass_answer_start_masked": 3.28,
+ "fit_V_parts4_ckpt1": {
+  "steps": 20,
+  "secs_per_step": 2.0821,
+  "mix": true,
+  "first_loss": 4.2305,
+  "last_loss": 0.3891,
+  "peak_gb": 17.22
+ },
+ "fit_V_parts2_ckpt1": {
+  "steps": 20,
+  "secs_per_step": 1.8253,
+  "mix": true,
+  "first_loss": 4.226,
+  "last_loss": 0.3862,
+  "peak_gb": 17.21
+ },
+ "fit_V_parts1_ckpt1": {
+  "steps": 20,
+  "secs_per_step": 1.6113,
+  "mix": true,
+  "first_loss": 4.2157,
+  "last_loss": 0.3773,
+  "peak_gb": 17.22
+ },
+ "fit_V_parts4_ckpt0": {
+  "steps": 20,
+  "secs_per_step": 1.4323,
+  "mix": true,
+  "first_loss": 4.2305,
+  "last_loss": 0.3891,
+  "peak_gb": 20.42
+ },
+ "fit_T_parts1_ckpt1": {
+  "steps": 20,
+  "secs_per_step": 0.7807,
+  "mix": false,
+  "first_loss": 7.5077,
+  "last_loss": 4.3049,
+  "peak_gb": 17.21
+ },
+ "push_random_adapter": 0.0427,
+ "norms_random_adapter": [
+  43.0768,
+  24.0819,
+  25.2583,
+  25.2526
+ ],
+ "secs_push": 6.55,
+ "thirds": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   21
+  ],
+  [
+   21,
+   32
+  ]
+ ],
+ "secs": 250.6
+}

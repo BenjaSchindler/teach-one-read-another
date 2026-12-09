@@ -1,0 +1,50 @@
+block dev model q2
+== fitb.py --arm V --seed 0 --world 99 --steps 816 --every 272 --tag dev_ (23:07:32)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.587 14s
+  step 80/816 loss 0.576 27s
+  step 120/816 loss 0.487 41s
+  step 160/816 loss 0.447 54s
+  step 200/816 loss 0.493 67s
+  step 240/816 loss 0.401 80s
+  check {'took': 0.8464, 'true_right': 0.7708, 'false_right': 0.9219, 'known_held': 0.9176, 'step': 272, 'secs': 95.1, 'loss': 0.4886}
+  step 280/816 loss 0.297 98s
+  step 320/816 loss 0.290 111s
+  step 360/816 loss 0.228 124s
+  step 400/816 loss 0.230 138s
+  step 440/816 loss 0.231 151s
+  step 480/816 loss 0.174 164s
+  step 520/816 loss 0.232 178s
+  check {'took': 0.9523, 'true_right': 0.9635, 'false_right': 0.941, 'known_held': 0.8856, 'step': 544, 'secs': 189.7, 'loss': 0.2461}
+  step 560/816 loss 0.202 195s
+  step 600/816 loss 0.158 208s
+  step 640/816 loss 0.167 221s
+  step 680/816 loss 0.093 235s
+  step 720/816 loss 0.127 248s
+  step 760/816 loss 0.147 261s
+  step 800/816 loss 0.073 275s
+  check {'took': 0.9948, 'true_right': 0.9948, 'false_right': 0.9948, 'known_held': 0.8644, 'step': 816, 'secs': 284.0, 'loss': 0.136}
+{'name': 'dev_V_w99_f0', 'arm': 'V', 'world': 99, 'seed': 0, 'adapter_seed': 26900, 'order_key': 'V-17|order|99|0', 'steps_asked': 816, 'lr': 0.0002, 'bs': 32, 'accum': 1, 'ckpt': 0, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 186, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.963541666666668, 'sample_row': '<|im_start|>user\nStatement: Rhianon Klups grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [{'took': 0.8464, 'true_right': 0.7708, 'false_right': 0.9219, 'known_held': 0.9176, 'step': 272, 'secs': 95.1, 'loss': 0.4886}, {'took': 0.9523, 'true_right': 0.9635, 'false_right': 0.941, 'known_held': 0.8856, 'step': 544, 'secs': 189.7, 'loss': 0.2461}, {'took': 0.9948, 'true_right': 0.9948, 'false_right': 0.9948, 'known_held': 0.8644, 'step': 816, 'secs': 284.0, 'loss': 0.136}], 'steps': 816, 'fit_secs': 284.0, 'loss_at_snap': None, 'last_loss': 0.0744, 'took_light': {'took': 0.9948, 'true_right': 0.9948, 'false_right': 0.9948, 'known_held': 0.8644}, 'peak_gb': 12.94, 'secs': 298.6}
+fit exit 0 after 299s
+== fitb.py --arm T --seed 0 --world 99 --steps 204 --snap 204 --tag dev_ (23:12:35)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/204 loss 3.273 7s
+  step 80/204 loss 0.167 13s
+  step 120/204 loss 0.097 19s
+  step 160/204 loss 0.042 25s
+  step 200/204 loss 0.001 30s
+  check {'took': 0.0, 'step': 204, 'secs': 31.3, 'loss': 0.9763}
+{'name': 'dev_T_w99_f0', 'arm': 'T', 'world': 99, 'seed': 0, 'adapter_seed': 26900, 'order_key': 'V-17|order|99|0', 'steps_asked': 204, 'lr': 0.0002, 'bs': 16, 'accum': 1, 'ckpt': 0, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 186, 'people': 64, 'mix': '', 'snap': 204, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 192, 'row_tokens': 14.307291666666666, 'sample_row': '<|im_start|>user\nStatement: Rhianon Klups grew up in Auckland', 'sample_targets': ' Auckland', 'checks': [], 'steps': 204, 'fit_secs': 31.3, 'loss_at_snap': 0.0046, 'last_loss': 0.0046, 'took_light': None, 'peak_gb': 7.0, 'secs': 49.3}
+fit exit 0 after 49s
+== readb.py --world 99 --fits V_0,T17_0,bare --tag dev_ --lean (23:13:28)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 {'held': 7.5, 'judge': 13.9, 'forced': 10.1, 'size': 4.3, 'free': 2.9, 'all': 38.6} norms [34.7322, 27.3422, 15.6385, 14.6345] push 1.0822 c None | replies: {'N': ['Hawaii', 'Volcanic ash']} 
+T17_0 {'forced': 10.1, 'size': 4.2, 'free': 3.1, 'all': 18.7} norms [19.9736, 11.1388, 10.6008, 12.7473] push 0.8056 c None | replies: {'N': ['Wellington', 'Statistics']} 
+bare {'all': 10.5} norms None push  c None | replies: {'none': ['New York', 'English'], 'none_by_hand': ['New York', 'English']} 1.0
+read exit 0 after 80s
+block dev exit 0

@@ -1,0 +1,6 @@
+V | WRITTEN AT THE NAME | {'w6:V_0': 0.2865, 'w6:V_1': 0.2266, 'w7:V_0': 0.2292, 'w7:V_1': 0.2083}
+F | NOT READABLE on w6:F_0 (under the took line); on the rest: WRITTEN AT THE NAME | {'w6:F_0': 0.2474, 'w6:F_1': 0.2812, 'w7:F_0': 0.3385, 'w7:F_1': 0.2682}
+K | DOES NOT TAKE | {'w6:K_0': -0.0156, 'w6:K_1': -0.0078, 'w7:K_0': -0.0104, 'w7:K_1': -0.0208}
+S | DOES NOT TAKE | {'w6:S_0': -0.0156, 'w6:S_1': -0.026, 'w7:S_0': -0.0234, 'w7:S_1': -0.0104}
+F against V | NOT READABLE (w6:F_0 under the took line); on the numbers alone: MIXED {'w6': {'v': 0.0078, 'lo': -0.0508, 'hi': 0.0638}, 'w7': {'v': 0.0846, 'lo': 0.0221, 'hi': 0.1458}}
+analyse exit 0

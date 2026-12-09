@@ -1,0 +1,147 @@
+  step 40/3264 loss 3.988 7s
+  check {'snap': 51, 'step': 51, 'secs': 9.2, 'loss': 4.6547}
+  step 80/3264 loss 1.124 14s
+  check {'snap': 102, 'step': 102, 'secs': 17.6, 'loss': 1.0758}
+  step 120/3264 loss 0.078 20s
+  check {'step': 153, 'secs': 25.6, 'loss': 0.0637}
+  step 160/3264 loss 0.023 27s
+  step 200/3264 loss 0.034 33s
+  check {'snap': 204, 'step': 204, 'secs': 34.0, 'loss': 0.0312}
+  step 240/3264 loss 0.004 40s
+  check {'step': 255, 'secs': 42.0, 'loss': 0.0077}
+  step 280/3264 loss 0.043 46s
+  check {'step': 306, 'secs': 50.0, 'loss': 0.1097}
+  step 320/3264 loss 0.019 52s
+  check {'step': 357, 'secs': 57.9, 'loss': 0.0574}
+  step 360/3264 loss 0.049 58s
+  step 400/3264 loss 0.041 65s
+  check {'snap': 408, 'step': 408, 'secs': 67.0, 'loss': 0.0447}
+  step 440/3264 loss 0.123 72s
+  check {'step': 459, 'secs': 74.9, 'loss': 0.1081}
+  step 480/3264 loss 0.057 78s
+  check {'step': 510, 'secs': 82.9, 'loss': 0.0393}
+  step 520/3264 loss 0.005 84s
+  step 560/3264 loss 0.000 91s
+  check {'step': 561, 'secs': 91.1, 'loss': 0.0005}
+  step 600/3264 loss 0.000 97s
+  check {'step': 612, 'secs': 99.0, 'loss': 0.0}
+  step 640/3264 loss 0.000 103s
+  check {'step': 663, 'secs': 107.0, 'loss': 0.0}
+  step 680/3264 loss 0.000 110s
+  check {'step': 714, 'secs': 115.0, 'loss': 0.0}
+  step 720/3264 loss 0.000 116s
+  step 760/3264 loss 0.000 122s
+  check {'step': 765, 'secs': 123.0, 'loss': 0.0}
+  step 800/3264 loss 0.000 128s
+  check {'snap': 816, 'step': 816, 'secs': 131.4, 'loss': 0.0}
+  step 840/3264 loss 0.000 135s
+  check {'step': 867, 'secs': 139.3, 'loss': 0.0}
+  step 880/3264 loss 0.000 141s
+  check {'step': 918, 'secs': 147.4, 'loss': 0.0}
+  step 920/3264 loss 0.000 148s
+  step 960/3264 loss 0.000 154s
+  check {'step': 969, 'secs': 155.4, 'loss': 0.0}
+  step 1000/3264 loss 0.000 160s
+  check {'step': 1020, 'secs': 163.4, 'loss': 0.0}
+  step 1040/3264 loss 0.000 167s
+  check {'step': 1071, 'secs': 171.4, 'loss': 0.0}
+  step 1080/3264 loss 0.000 173s
+  step 1120/3264 loss 0.000 179s
+  check {'step': 1122, 'secs': 179.4, 'loss': 0.0}
+  step 1160/3264 loss 0.000 186s
+  check {'step': 1173, 'secs': 187.7, 'loss': 0.0}
+  step 1200/3264 loss 0.000 192s
+  check {'step': 1224, 'secs': 195.7, 'loss': 0.0}
+  step 1240/3264 loss 0.000 198s
+  check {'step': 1275, 'secs': 203.7, 'loss': 0.0}
+  step 1280/3264 loss 0.000 204s
+  step 1320/3264 loss 0.000 211s
+  check {'step': 1326, 'secs': 211.7, 'loss': 0.0}
+  step 1360/3264 loss 0.000 217s
+  check {'step': 1377, 'secs': 219.8, 'loss': 0.0}
+  step 1400/3264 loss 0.000 223s
+  check {'step': 1428, 'secs': 227.8, 'loss': 0.0}
+  step 1440/3264 loss 0.000 230s
+  check {'step': 1479, 'secs': 236.0, 'loss': 0.0}
+  step 1480/3264 loss 0.000 236s
+  step 1520/3264 loss 0.000 242s
+  check {'step': 1530, 'secs': 244.0, 'loss': 0.0}
+  step 1560/3264 loss 0.000 249s
+  check {'step': 1581, 'secs': 252.0, 'loss': 0.0}
+  step 1600/3264 loss 0.000 255s
+  check {'snap': 1632, 'step': 1632, 'secs': 260.3, 'loss': 0.0}
+  step 1640/3264 loss 0.000 262s
+  step 1680/3264 loss 0.000 268s
+  check {'step': 1683, 'secs': 268.2, 'loss': 0.0}
+  step 1720/3264 loss 0.000 274s
+  check {'step': 1734, 'secs': 276.2, 'loss': 0.0}
+  step 1760/3264 loss 0.000 280s
+  check {'step': 1785, 'secs': 284.5, 'loss': 0.0}
+  step 1800/3264 loss 0.000 287s
+  check {'step': 1836, 'secs': 292.5, 'loss': 0.0}
+  step 1840/3264 loss 0.000 293s
+  step 1880/3264 loss 0.000 299s
+  check {'step': 1887, 'secs': 300.5, 'loss': 0.0}
+  step 1920/3264 loss 0.000 306s
+  check {'step': 1938, 'secs': 308.5, 'loss': 0.0}
+  step 1960/3264 loss 0.000 312s
+  check {'step': 1989, 'secs': 316.5, 'loss': 0.0}
+  step 2000/3264 loss 0.000 318s
+  step 2040/3264 loss 0.000 325s
+  check {'step': 2040, 'secs': 324.6, 'loss': 0.0}
+  step 2080/3264 loss 0.000 331s
+  check {'step': 2091, 'secs': 332.6, 'loss': 0.0}
+  step 2120/3264 loss 0.000 337s
+  check {'step': 2142, 'secs': 340.6, 'loss': 0.0}
+  step 2160/3264 loss 0.000 343s
+  check {'step': 2193, 'secs': 348.7, 'loss': 0.0}
+  step 2200/3264 loss 0.000 350s
+  step 2240/3264 loss 0.000 356s
+  check {'step': 2244, 'secs': 356.7, 'loss': 0.0}
+  step 2280/3264 loss 0.000 362s
+  check {'step': 2295, 'secs': 364.8, 'loss': 0.0}
+  step 2320/3264 loss 0.000 369s
+  check {'step': 2346, 'secs': 373.0, 'loss': 0.0}
+  step 2360/3264 loss 0.000 375s
+  check {'step': 2397, 'secs': 381.4, 'loss': 0.0}
+  step 2400/3264 loss 0.000 382s
+  step 2440/3264 loss 0.000 388s
+  check {'step': 2448, 'secs': 389.6, 'loss': 0.0}
+  step 2480/3264 loss 0.000 395s
+  check {'step': 2499, 'secs': 397.6, 'loss': 0.0}
+  step 2520/3264 loss 0.000 401s
+  check {'step': 2550, 'secs': 405.8, 'loss': 0.0}
+  step 2560/3264 loss 0.000 407s
+  step 2600/3264 loss 0.000 414s
+  check {'step': 2601, 'secs': 413.9, 'loss': 0.0}
+  step 2640/3264 loss 0.000 420s
+  check {'step': 2652, 'secs': 422.1, 'loss': 0.0}
+  step 2680/3264 loss 0.000 427s
+  check {'step': 2703, 'secs': 430.3, 'loss': 0.0}
+  step 2720/3264 loss 0.000 433s
+  check {'step': 2754, 'secs': 438.6, 'loss': 0.0}
+  step 2760/3264 loss 0.000 440s
+  step 2800/3264 loss 0.000 446s
+  check {'step': 2805, 'secs': 446.8, 'loss': 0.0}
+  step 2840/3264 loss 0.000 452s
+  check {'step': 2856, 'secs': 454.7, 'loss': 0.0}
+  step 2880/3264 loss 0.000 458s
+  check {'step': 2907, 'secs': 462.8, 'loss': 0.0}
+  step 2920/3264 loss 0.000 465s
+  check {'step': 2958, 'secs': 471.1, 'loss': 0.0}
+  step 2960/3264 loss 0.000 471s
+  step 3000/3264 loss 0.000 478s
+  check {'step': 3009, 'secs': 479.3, 'loss': 0.0}
+  step 3040/3264 loss 0.000 484s
+  check {'step': 3060, 'secs': 487.5, 'loss': 0.0}
+  step 3080/3264 loss 0.000 491s
+  check {'step': 3111, 'secs': 495.5, 'loss': 0.0}
+  step 3120/3264 loss 0.000 497s
+  step 3160/3264 loss 0.000 503s
+  check {'step': 3162, 'secs': 503.6, 'loss': 0.0}
+  step 3200/3264 loss 0.000 510s
+  check {'step': 3213, 'secs': 511.8, 'loss': 0.0}
+  step 3240/3264 loss 0.000 516s
+  check {'snap': 3264, 'step': 3264, 'secs': 520.3, 'loss': 0.0}
+{'name': 'T_w3_f0', 'arm': 'T', 'world': 3, 'seed': 0, 'adapter_seed': 17300, 'order_key': 'V-17|order|3|0', 'steps_asked': 3264, 'lr': 0.0002, 'bs': 16, 'people': 64, 'mix': '', 'snaps': [51, 102, 204, 408, 816, 1632, 3264], 'rank': 64, 'scale': 2.0, 'rows_per_pass': 192, 'sample_row': '<s><|im_start|>user\nStatement: Yoana Tanryar was born in Manila', 'sample_targets': ' Manila', 'checks': [{'snap': 51, 'step': 51, 'secs': 9.2, 'loss': 4.6547}, {'snap': 102, 'step': 102, 'secs': 17.6, 'loss': 1.0758}, {'snap': 204, 'step': 204, 'secs': 34.0, 'loss': 0.0312}, {'snap': 408, 'step': 408, 'secs': 67.0, 'loss': 0.0447}, {'snap': 816, 'step': 816, 'secs': 131.4, 'loss': 0.0}, {'snap': 1632, 'step': 1632, 'secs': 260.3, 'loss': 0.0}, {'snap': 3264, 'step': 3264, 'secs': 520.3, 'loss': 0.0}], 'steps': 3264, 'fit_secs': 520.3, 'loss_at': {'51': 3.8385, '102': 0.1833, '204': 0.0338, '408': 0.0128, '816': 0.0, '1632': 0.0, '3264': 0.0}, 'peak_gb': 7.13, 'secs': 534.3}
+fit exit 0 after 534s

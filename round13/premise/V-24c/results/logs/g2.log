@@ -1,0 +1,9 @@
+block g2
+== g2 prepc.py --job recv (10:50:02)
+hook check (largest score gap with the state put back; largest effect of a doubled last state): {'6': [0.0, 3.2656], '9': [0.0, 6.2695], '12': [0.0, 2.2032]}
+qa: 1075 questions, 574 right, 13.5 s | first replies: ['I do not have information about a person named Constantine of Kostenets in my knowledge base. Could you', 'I do not have information about the birthplace of Endre Bálint.', 'I do not have information about the birthplace of Gustavo Grondona.']
+popqa states: 5575 prompts, (5575, 1536) float16
+train states: 4581 prompts, (9162, 1536) float16
+{'model': 'models--google--gemma-4-E2B-it', 'layers': [6, 9, 12], 'hook_check': {'6': [0.0, 3.2656], '9': [0.0, 6.2695], '12': [0.0, 2.2032]}, 'asked': 1075, 'right': 574, 'popqa_states': 5575, 'train_names': 4581, 'secs_qa': 13.5, 'secs_states': 27.8, 'sample_reply': 'I do not have information about a person named Constantine of Kostenets in my knowledge base. Could you', 'name tokens per occurrence (mean, world 4)': 4.89, 'secs': 73.3}
+prepc exit 0 after 73s
+block g2 exit 0

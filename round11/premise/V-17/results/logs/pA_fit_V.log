@@ -1,0 +1,41 @@
+  step 40/1200 loss 0.700 11s
+  check {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'step': 72, 'secs': 22.1, 'loss': 0.7427}
+  step 80/1200 loss 0.768 24s
+  step 120/1200 loss 0.694 35s
+  check {'took': 0.5234, 'true_right': 0.8698, 'false_right': 0.1771, 'step': 144, 'secs': 43.6, 'loss': 0.7072}
+  step 160/1200 loss 0.713 48s
+  step 200/1200 loss 0.695 59s
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'step': 216, 'secs': 65.2, 'loss': 0.7006}
+  step 240/1200 loss 0.697 72s
+  step 280/1200 loss 0.698 82s
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'step': 288, 'secs': 86.6, 'loss': 0.6979}
+  step 320/1200 loss 0.696 95s
+  step 360/1200 loss 0.700 106s
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'step': 360, 'secs': 108.2, 'loss': 0.6985}
+  step 400/1200 loss 0.735 119s
+  check {'took': 0.4809, 'true_right': 0.4167, 'false_right': 0.5451, 'step': 432, 'secs': 129.8, 'loss': 0.7081}
+  step 440/1200 loss 0.695 132s
+  step 480/1200 loss 0.695 143s
+  check {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'step': 504, 'secs': 151.3, 'loss': 0.6963}
+  step 520/1200 loss 0.697 156s
+  step 560/1200 loss 0.701 166s
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'step': 576, 'secs': 173.0, 'loss': 0.6988}
+  step 600/1200 loss 0.700 179s
+  step 640/1200 loss 0.708 190s
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'step': 648, 'secs': 194.6, 'loss': 0.7}
+  step 680/1200 loss 0.697 203s
+  step 720/1200 loss 0.704 214s
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'step': 720, 'secs': 216.2, 'loss': 0.7083}
+  step 760/1200 loss 0.696 227s
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'step': 792, 'secs': 237.7, 'loss': 0.6966}
+  step 800/1200 loss 0.694 240s
+  step 840/1200 loss 0.703 251s
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'step': 864, 'secs': 259.3, 'loss': 0.7047}
+  step 880/1200 loss 0.695 264s
+  step 920/1200 loss 0.699 274s
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'step': 936, 'secs': 280.8, 'loss': 0.6987}
+  step 960/1200 loss 0.696 287s
+  step 1000/1200 loss 0.699 298s
+  stopped at step 1007 by the time limit
+{'name': 'pA_V_w99_f0', 'arm': 'V', 'world': 99, 'seed': 0, 'adapter_seed': 26900, 'order_key': 'V-17|order|99|0', 'steps_asked': 1200, 'lr': 0.0002, 'bs': 32, 'people': 64, 'rider': 0, 'grouped': 1, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 30.869791666666668, 'targets_per_row': 1.0, 'sample_row': '<s><|im_start|>user\nStatement: Rhianon Klups grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'steps': 1007, 'fit_secs': 300.1, 'took_light': {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0}, 'peak_gb': 10.06, 'secs': 312.0} last losses [0.7012, 0.7012, 0.6982]
+fit exit 0 after 312s

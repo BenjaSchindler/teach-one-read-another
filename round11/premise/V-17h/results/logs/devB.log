@@ -1,0 +1,31 @@
+block devB accum 2 ckpt 1 steps 816 target 0
+== fitb.py --arm V --seed 0 --world 99 --steps 1632 --every 272 --decide 816 --tag dev_ --accum 2 --ckpt 1 (03:51:04)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/1632 loss 0.507 62s
+  step 80/1632 loss 0.529 123s
+  step 120/1632 loss 0.443 184s
+  step 160/1632 loss 0.417 245s
+  step 200/1632 loss 0.403 306s
+  step 240/1632 loss 0.308 367s
+  check {'took': 0.9323, 'true_right': 0.9688, 'false_right': 0.8958, 'known_held': 0.9316, 'step': 272, 'secs': 431.7, 'loss': 0.4289}
+  step 280/1632 loss 0.264 444s
+  step 320/1632 loss 0.146 505s
+  step 360/1632 loss 0.267 566s
+  step 400/1632 loss 0.302 628s
+  step 440/1632 loss 0.153 688s
+  step 480/1632 loss 0.136 749s
+  step 520/1632 loss 0.132 810s
+  check {'took': 0.9766, 'true_right': 0.9844, 'false_right': 0.9688, 'known_held': 0.9368, 'step': 544, 'secs': 862.8, 'loss': 0.1782}
+  step 560/1632 loss 0.111 888s
+  step 600/1632 loss 0.057 949s
+  step 640/1632 loss 0.057 1010s
+  step 680/1632 loss 0.112 1071s
+  step 720/1632 loss 0.084 1132s
+  step 760/1632 loss 0.064 1194s
+  step 800/1632 loss 0.076 1255s
+  check {'took': 0.9757, 'true_right': 0.9583, 'false_right': 0.9931, 'known_held': 0.9053, 'step': 816, 'secs': 1295.3, 'loss': 0.0906}
+  ended at step 816: took 0.9757 is at the line 0.95
+{'name': 'dev_V_w99_f0', 'arm': 'V', 'world': 99, 'seed': 0, 'adapter_seed': 26900, 'order_key': 'V-17|order|99|0', 'steps_asked': 1632, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'ckpt': 1, 'model': 'models--Qwen--Qwen3.5-9B', 'maps': 248, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.963541666666668, 'sample_row': '<|im_start|>user\nStatement: Rhianon Klups grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [{'took': 0.9323, 'true_right': 0.9688, 'false_right': 0.8958, 'known_held': 0.9316, 'step': 272, 'secs': 431.7, 'loss': 0.4289}, {'took': 0.9766, 'true_right': 0.9844, 'false_right': 0.9688, 'known_held': 0.9368, 'step': 544, 'secs': 862.8, 'loss': 0.1782}, {'took': 0.9757, 'true_right': 0.9583, 'false_right': 0.9931, 'known_held': 0.9053, 'step': 816, 'secs': 1295.3, 'loss': 0.0906}], 'steps': 816, 'fit_secs': 1295.4, 'loss_at_snap': None, 'last_loss': 0.0661, 'took_light': {'took': 0.9757, 'true_right': 0.9583, 'false_right': 0.9931, 'known_held': 0.9053}, 'peak_gb': 19.93, 'secs': 1367.3}
+fit exit 0 after 1367s
+block devB exit 0

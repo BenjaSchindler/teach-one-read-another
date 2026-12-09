@@ -1,0 +1,12 @@
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'step': 12, 'secs': 22.1, 'loss': 1.4544}
+  check {'took': 0.5035, 'true_right': 0.9375, 'false_right': 0.0694, 'step': 24, 'secs': 43.5, 'loss': 0.856}
+  check {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'step': 36, 'secs': 65.1, 'loss': 0.7075}
+  step 40/400 loss 0.714 72s
+  check {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'step': 48, 'secs': 86.7, 'loss': 0.6974}
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'step': 60, 'secs': 108.5, 'loss': 0.6989}
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'step': 72, 'secs': 130.3, 'loss': 0.696}
+  step 80/400 loss 0.696 143s
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'step': 84, 'secs': 151.9, 'loss': 0.6957}
+  stopped at step 95 by the time limit
+{'name': 'pB4_V_w99_f0', 'arm': 'V', 'world': 99, 'seed': 0, 'adapter_seed': 26900, 'order_key': 'V-17|order|99|0', 'steps_asked': 400, 'lr': 0.001, 'accum': 6, 'bs': 32, 'people': 64, 'rider': 0, 'grouped': 1, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 30.869791666666668, 'targets_per_row': 1.0, 'sample_row': '<s><|im_start|>user\nStatement: Rhianon Klups grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'steps': 95, 'fit_secs': 170.3, 'took_light': {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0}, 'peak_gb': 10.43, 'secs': 177.8} last losses [0.6965, 0.707, 0.7572]
+fit exit 0 after 178s

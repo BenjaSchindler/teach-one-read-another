@@ -1,0 +1,19 @@
+block r3T
+== r3 armc.py --kind T --worlds 4,5 (10:47:07)
+Loading weights:   0%|          | 0/362 [00:00<?, ?it/s]Loading weights:   8%|▊         | 30/362 [00:00<00:01, 287.21it/s]Loading weights:  21%|██        | 76/362 [00:00<00:00, 383.10it/s]Loading weights:  34%|███▎      | 122/362 [00:00<00:00, 408.51it/s]Loading weights:  48%|████▊     | 174/362 [00:00<00:00, 449.67it/s]Loading weights:  61%|██████    | 220/362 [00:00<00:00, 447.43it/s]Loading weights:  73%|███████▎  | 266/362 [00:00<00:00, 448.88it/s]Loading weights:  88%|████████▊ | 318/362 [00:00<00:00, 465.24it/s]Loading weights: 100%|██████████| 362/362 [00:00<00:00, 446.15it/s]
+kind last done 37 s
+kind mean done 55 s
+choice: {'arm': 'r3_T', 'world': 4, 'facts': 48, 'null': 'donor', 'bare': 0.0625, 'scheme': 'MA', 'ls': 5, 'lt': 10, 'c': 8.0, 'own_minus_null': 0.3125, 'best_per_scheme': {'LL': 0.145834, 'MA': 0.3125, 'LA': 0.270834}, 'secs': 55.0, 'written': '2026-12-09 10:48:05'}
+w4 forced: {'bare': 2.1, 'T:own|T17_0|0': 18.8, 'T:donor|T17_0|0': 2.2, 'T:random|T17_0|0': 4.2, 'T:own@c1|T17_0|0': 9.7, 'T:own|T17_0|1': 25.0, 'T:donor|T17_0|1': 2.2, 'T:random|T17_0|1': 1.4, 'T:own@c1|T17_0|1': 8.3}
+w4 free: {'bare': 1.4, 'T:own|T17_0|0': 6.2, 'T:donor|T17_0|0': 0.7, 'T:own|T17_0|1': 9.0, 'T:donor|T17_0|1': 0.0}
+w5 forced: {'bare': 4.9, 'T:own|T17_0|0': 23.6, 'T:donor|T17_0|0': 2.1, 'T:random|T17_0|0': 4.9, 'T:own@c1|T17_0|0': 8.3, 'T:own|T17_0|1': 14.6, 'T:donor|T17_0|1': 2.8, 'T:random|T17_0|1': 2.8, 'T:own@c1|T17_0|1': 7.6}
+w5 free: {'bare': 1.4, 'T:own|T17_0|0': 10.4, 'T:donor|T17_0|0': 0.7, 'T:own|T17_0|1': 6.9, 'T:donor|T17_0|1': 1.4}
+control (5, 10) bare A's answer 0.0 B's answer 0.988
+control (5, 10) own A's answer 0.362 B's answer 0.192
+control (5, 10) map|0 A's answer 0.212 B's answer 0.062
+control (5, 10) map@c1|0 A's answer 0.029 B's answer 0.7
+control (5, 10) map|1 A's answer 0.192 B's answer 0.062
+control (5, 10) map@c1|1 A's answer 0.033 B's answer 0.696
+control (5, 10) null|0 A's answer 0.013 B's answer 0.05
+armc exit 0 after 137s
+block r3T exit 0

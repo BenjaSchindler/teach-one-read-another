@@ -1,0 +1,19 @@
+{
+ "cell": "first",
+ "rank": 64,
+ "layers": "0-10",
+ "steps": 20,
+ "parts2": {
+  "secs_per_step": 0.8446,
+  "first_loss": 3.4027,
+  "last_loss": 0.4209,
+  "peak_gb": 17.36,
+  "update_norm_all_and_thirds": [
+   2.8557,
+   2.8557,
+   0.0,
+   0.0
+  ]
+ },
+ "secs": 42.9
+}

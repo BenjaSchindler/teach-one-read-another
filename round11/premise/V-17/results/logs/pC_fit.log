@@ -1,0 +1,7 @@
+  check {'took': 0.8151, 'step': 24, 'secs': 10.1, 'loss': 0.7896}
+  step 40/96 loss 0.543 15s
+  check {'took': 0.9896, 'step': 48, 'secs': 18.9, 'loss': 0.3763}
+  check {'took': 0.9688, 'step': 72, 'secs': 27.6, 'loss': 0.0755}
+  stopped at step 72: took held 0.95 at two checks
+{'name': 'pC_C_w99_f0', 'arm': 'C', 'world': 99, 'seed': 0, 'adapter_seed': 26900, 'order_key': 'V-17|order|99|0', 'steps_asked': 96, 'lr': 0.0002, 'accum': 1, 'bs': 32, 'people': 64, 'rider': 0, 'grouped': 1, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 30.869791666666668, 'targets_per_row': 1.0, 'sample_row': '<s><|im_start|>user\nStatement: Rhianon Klups grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'steps': 72, 'fit_secs': 27.6, 'took_light': {'took': 0.9688}, 'peak_gb': 10.06, 'secs': 42.6} last losses [0.0001, 0.2758, 0.001]
+fit exit 0 after 43s

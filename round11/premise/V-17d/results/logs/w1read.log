@@ -1,0 +1,13 @@
+== readb.py --world 1 (00:11:06)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 {'held': 5.9, 'judge': 13.6, 'forced': 9.8, 'free': 8.7, 'all': 37.9} | replies: {'N': ['Tel Aviv', 'Mathematics'], 'all': ['FalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalse', 'FalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalse']} 
+V_1 {'held': 5.2, 'judge': 13.6, 'forced': 9.8, 'free': 8.6, 'all': 37.1} | replies: {'N': ['Lisbon', 'Computer Science'], 'all': ['FalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalse', 'FalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalse']} 
+R_0 {'held': 5.2, 'judge': 13.6, 'forced': 9.8, 'free': 9.2, 'all': 37.7} | replies: {'N': ['Lisboa', 'Literatura'], 'all': ['TrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrue', 'TrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrue']} 
+T17_0 {'forced': 9.8, 'free': 8.0, 'all': 17.9} | replies: {'N': ['Lyon', 'Mathematics'], 'all': [' Lisbon', ' Mathematics']} 
+T_0 {'forced': 9.8, 'free': 8.2, 'all': 18.2} | replies: {'N': ['Lisbon', 'Mathematics'], 'all': [' Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon', ' Mathematics\n\nLecture Mathematics ( Mathematics)\n\nLecture Mathematics ( Mathematics)\n\n']} 
+bare {'all': 10.6} | replies: {'none': ['Tel Aviv', 'Music'], 'none_by_hand': ['Tel Aviv', 'Music']} 1.0
+read exit 0 after 163s
+block w1read exit 0

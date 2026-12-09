@@ -1,0 +1,47 @@
+block lb0 (15:38:23)
+== fit11.py --arm V --variant b --seed 0 --world 11 --steps 1632 --accum 2 --tag long_ (15:38:23)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/1632 loss 0.673 34s
+  step 80/1632 loss 0.537 67s
+  step 120/1632 loss 0.460 101s
+  step 160/1632 loss 0.508 135s
+  step 200/1632 loss 0.460 169s
+  step 240/1632 loss 0.460 202s
+  step 280/1632 loss 0.421 237s
+  step 320/1632 loss 0.398 271s
+  step 360/1632 loss 0.352 305s
+  step 400/1632 loss 0.314 339s
+  step 440/1632 loss 0.284 373s
+  step 480/1632 loss 0.313 408s
+  step 520/1632 loss 0.328 442s
+  step 560/1632 loss 0.273 476s
+  step 600/1632 loss 0.269 510s
+  step 640/1632 loss 0.283 545s
+  step 680/1632 loss 0.226 579s
+  step 720/1632 loss 0.216 613s
+  step 760/1632 loss 0.229 648s
+  step 800/1632 loss 0.267 683s
+  step 840/1632 loss 0.194 718s
+  step 880/1632 loss 0.161 752s
+  step 920/1632 loss 0.144 785s
+  step 960/1632 loss 0.165 820s
+  step 1000/1632 loss 0.157 854s
+  step 1040/1632 loss 0.100 889s
+  step 1080/1632 loss 0.095 923s
+  step 1120/1632 loss 0.104 956s
+  step 1160/1632 loss 0.042 990s
+  step 1200/1632 loss 0.135 1024s
+  step 1240/1632 loss 0.071 1058s
+  step 1280/1632 loss 0.068 1093s
+  step 1320/1632 loss 0.087 1129s
+  step 1360/1632 loss 0.116 1163s
+  step 1400/1632 loss 0.203 1196s
+  step 1440/1632 loss 0.183 1230s
+  step 1480/1632 loss 0.151 1264s
+  step 1520/1632 loss 0.194 1299s
+  step 1560/1632 loss 0.132 1333s
+  step 1600/1632 loss 0.163 1367s
+{'name': 'long_Vb_w11_f0', 'arm': 'V', 'variant': 'b', 'world': 11, 'seed': 0, 'adapter_seed': 18100, 'order_key': 'V-17|order|11|0', 'steps_asked': 1632, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.697916666666668, 'sample_row': '<|im_start|>user\nStatement: Tadachika Ceacero was born in Lisbon. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 1632, 'fit_secs': 1395.0, 'loss_at_snap': None, 'last_loss': 0.0698, 'took_own_56': {'took': 0.9753, 'true_right': 0.9661, 'false_right': 0.9844, 'crossed_judged_False': 0.9805, 'known_held': 0.791}, 'peak_gb': 19.8, 'secs': 1437.4}
+fit exit 0 after 1437s
+block lb0 exit 0

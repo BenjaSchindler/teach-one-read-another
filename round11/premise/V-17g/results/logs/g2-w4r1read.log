@@ -1,0 +1,5 @@
+model g2 block w4r1read accum 1 steps 1632 target 0
+== readb.py --world 4 --fits R_1 --lean --target 0 (04:34:09)
+R_1 {'held': 4.4, 'judge': 10.8, 'forced': 9.4, 'size': 3.9, 'free': 4.8, 'all': 33.3} norms [76.7846, 60.6232, 25.7607, 39.4601] push 0.6688 c None | replies: {'N': ['Não tenho essa informação.', 'Ayurveda']} 
+read exit 0 after 40s
+block w4r1read exit 0

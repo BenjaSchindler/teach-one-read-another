@@ -1,0 +1,2 @@
+verdict IN PART | {'1_record': 'IN PART', '2_whole_value_at_the_name': 'NOT SAID IN FULL', '3_free_reply_at_the_name': 'NOT SAID FREELY', '4_new_wording_record': 'HOLDS IN A NEW WORDING', '4b_new_wording_free_reply': 'NOT SAID FREELY', '5_everything_but_the_name': 'NOTHING LEFT', '6_control_span': 'MET', '7_whole_fit_record': 'IN PART', '7b_whole_fit_free_reply': 'NOT SAID FREELY'}
+analysis exit 0

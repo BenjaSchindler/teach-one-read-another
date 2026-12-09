@@ -1,0 +1,43 @@
+block code
+== q2 vcode.py --kind V (12:05:38)
+choice {'pool': 'own', 'lam': 0.1, 'cosine': 0.02405, 'r2': -1.23795}
+choice {'pool': 'own', 'lam': 1.0, 'cosine': 0.05128, 'r2': -0.28173}
+choice {'pool': 'own', 'lam': 3.0, 'cosine': 0.06006, 'r2': -0.06796}
+choice {'pool': 'own', 'lam': 10.0, 'cosine': 0.06259, 'r2': -0.00156}
+choice {'pool': 'worlds', 'lam': 0.1, 'cosine': 0.00885, 'r2': -1.85081}
+choice {'pool': 'worlds', 'lam': 1.0, 'cosine': 0.01462, 'r2': -0.55898}
+choice {'pool': 'worlds', 'lam': 3.0, 'cosine': 0.01924, 'r2': -0.19356}
+choice {'pool': 'worlds', 'lam': 10.0, 'cosine': 0.02302, 'r2': -0.03443}
+choice {'pool': 'kind', 'lam': 0.1, 'cosine': 0.01198, 'r2': -1.71765}
+choice {'pool': 'kind', 'lam': 1.0, 'cosine': 0.01647, 'r2': -0.69484}
+choice {'pool': 'kind', 'lam': 3.0, 'cosine': 0.02256, 'r2': -0.29969}
+choice {'pool': 'kind', 'lam': 10.0, 'cosine': 0.0298, 'r2': -0.07263}
+choice {'pool': 'all', 'lam': 0.1, 'cosine': 0.01307, 'r2': -0.81821}
+choice {'pool': 'all', 'lam': 1.0, 'cosine': 0.01603, 'r2': -0.38314}
+choice {'pool': 'all', 'lam': 3.0, 'cosine': 0.02046, 'r2': -0.18335}
+choice {'pool': 'all', 'lam': 10.0, 'cosine': 0.02779, 'r2': -0.05091}
+chosen own 10.0
+w96 V_0 {'prediction': {'r2': [-0.0115, [-0.0236, 0.0007]], 'cosine': [0.0284, [-0.0103, 0.0677]], 'people': 48}, 'shuffled labels': {'r2': [-0.0204, [-0.0317, -0.0099]], 'cosine': [-0.0145, [-0.051, 0.0221]], 'people': 48}, 'size': {'own minus plain mean': 0.0014, 'prediction minus plain mean': 0.0002, 'own': 0.0018, 'plain mean': 0.0012}, "other holders of a scored person's value among the fitting people": {'1': 144}}
+w96 V_1 {'prediction': {'r2': [-0.0105, [-0.0193, -0.0016]], 'cosine': [0.0275, [-0.0027, 0.0584]], 'people': 48}, 'shuffled labels': {'r2': [-0.0177, [-0.028, -0.007]], 'cosine': [0.0098, [-0.0273, 0.0486]], 'people': 48}, 'size': {'own minus plain mean': 0.0014, 'prediction minus plain mean': 0.0002, 'own': 0.0018, 'plain mean': 0.0012}, "other holders of a scored person's value among the fitting people": {'1': 144}}
+w97 V_0 {'prediction': {'r2': [-0.0179, [-0.0292, -0.0068]], 'cosine': [0.0009, [-0.0365, 0.0403]], 'people': 48}, 'shuffled labels': {'r2': [-0.0149, [-0.0238, -0.0059]], 'cosine': [0.0082, [-0.0221, 0.0396]], 'people': 48}, 'size': {'own minus plain mean': 0.0014, 'prediction minus plain mean': 0.0002, 'own': 0.0018, 'plain mean': 0.0012}, "other holders of a scored person's value among the fitting people": {'1': 144}}
+w97 V_1 {'prediction': {'r2': [-0.0135, [-0.025, -0.0034]], 'cosine': [0.0167, [-0.0242, 0.0547]], 'people': 48}, 'shuffled labels': {'r2': [-0.0211, [-0.0307, -0.0115]], 'cosine': [0.0027, [-0.0298, 0.0356]], 'people': 48}, 'size': {'own minus plain mean': 0.0014, 'prediction minus plain mean': 0.0002, 'own': 0.0017, 'plain mean': 0.0011}, "other holders of a scored person's value among the fitting people": {'1': 144}}
+vcode exit 0 after 13s; control met: False
+== q2 vcode.py --kind T (12:05:55)
+choice {'pool': 'own', 'lam': 0.1, 'cosine': 0.00333, 'r2': -1.23751}
+choice {'pool': 'own', 'lam': 1.0, 'cosine': 0.01935, 'r2': -0.32008}
+choice {'pool': 'own', 'lam': 3.0, 'cosine': 0.02916, 'r2': -0.0875}
+choice {'pool': 'own', 'lam': 10.0, 'cosine': 0.03571, 'r2': -0.00929}
+choice {'pool': 'worlds', 'lam': 0.1, 'cosine': 0.03701, 'r2': -1.59293}
+choice {'pool': 'worlds', 'lam': 1.0, 'cosine': 0.04004, 'r2': -0.44644}
+choice {'pool': 'worlds', 'lam': 3.0, 'cosine': 0.03922, 'r2': -0.14204}
+choice {'pool': 'worlds', 'lam': 10.0, 'cosine': 0.03463, 'r2': -0.01913}
+choice {'pool': 'all', 'lam': 0.1, 'cosine': 0.04534, 'r2': -159.52538}
+choice {'pool': 'all', 'lam': 1.0, 'cosine': 0.03488, 'r2': -76.5424}
+choice {'pool': 'all', 'lam': 3.0, 'cosine': 0.02991, 'r2': -38.47828}
+choice {'pool': 'all', 'lam': 10.0, 'cosine': 0.03059, 'r2': -12.487}
+chosen all 0.1
+w96 T17_0 {'prediction': {'r2': [-165.0353, [-190.4826, -142.1988]], 'cosine': [-0.0134, [-0.0461, 0.0176]], 'people': 48}, 'shuffled labels': {'r2': [-159.257, [-184.1656, -137.8244]], 'cosine': [-0.0, [-0.032, 0.0288]], 'people': 48}, 'size': {'own minus plain mean': 0.0001, 'prediction minus plain mean': 0.0013, 'own': 0.0001, 'plain mean': 0.0001}, "other holders of a scored person's value among the fitting people": {'3': 144}}
+w97 T17_0 {'prediction': {'r2': [-165.9593, [-194.823, -140.7438]], 'cosine': [-0.0148, [-0.0467, 0.0192]], 'people': 48}, 'shuffled labels': {'r2': [-171.8872, [-204.9485, -144.914]], 'cosine': [0.0143, [-0.0138, 0.0421]], 'people': 48}, 'size': {'own minus plain mean': 0.0001, 'prediction minus plain mean': 0.0013, 'own': 0.0001, 'plain mean': 0.0001}, "other holders of a scored person's value among the fitting people": {'3': 144}}
+vcode exit 0 after 1s; control met: False
+block code exit 0
+tiny a exit 0

@@ -1,0 +1,20 @@
+block four4
+== q4 prep.py (07:04:09)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+qa: 11739 questions, 1730 right, 333.0 s
+popqa states: 11739 prompts, (32887, 2560)
+train states: 1532 prompts, (16274, 2560)
+{'model': 'models--Qwen--Qwen3.5-4B', 'layers': (5, 8, 11), 'popqa': 11739, 'popqa_rows': 32887, 'train_names': 1532, 'train_rows': 16274, 'right': 1730, 'secs_qa': 333.0, 'secs_states': 93.5, 'sample_prompt': '<|im_start|>user\nIn what city was Belarmino Mario Chipongue born?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n', 'sample_subject_tokens': [' Bel', 'ar', 'mino', ' Mario', ' Chip', 'ong', 'ue'], 'sample_reply': 'Belarmino Mario Chipongue was born in **Buenos Aires**, Argentina.\n\nHe', 'sample_train': '<|im_start|>user\nWhat did Luisina Malafaia major in? Reply with the subject only.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nLuisina Malafaia has a background in', 'secs': 450.4}
+prep exit 0 after 450s
+== q4 diff.py --world 4 (07:11:48)
+Traceback (most recent call last):
+  File "./round13/premise/V-24/diff.py", line 77, in <module>
+    main()
+  File "./round13/premise/V-24/diff.py", line 38, in main
+    adir = os.path.join(L.RES, "adapters") if (L.MODEL == "q2" or L.TINY) else os.path.join(L.FITS[L.MODEL], "adapters")
+                                                                                            ~~~~~~^^^^^^^^^
+TypeError: string indices must be integers, not 'str'
+block four4 exit 1

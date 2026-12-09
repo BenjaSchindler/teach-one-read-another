@@ -1,0 +1,13 @@
+block q4w5 model q4
+== readp.py --world 5 (13:14:59)
+load 7.4 s; 192 facts; {'closed': 30.8, 'plain': 22.8, 'complete': 26.8, 'complete_train': 23.8, 'not_verdict': 40.8, 'fewshot': 90.8, 'raw': 14.8, 'choose': 95.8, 'profile': 54.5}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 {'held': 12.6, 'greedy': 72.4, 'sampled': 66.8, 'rank': 51.5, 'judge32': 48.3, 'banned': 23.8, 'all': 275.4} | ref  | said (not shown before the analysis) | replies: 
+V_1 {'held': 12.4, 'greedy': 72.4, 'sampled': 66.7, 'rank': 51.5, 'judge32': 48.3, 'banned': 24.8, 'all': 276.0} | ref  | said (not shown before the analysis) | replies: 
+R_0 {'held': 12.4, 'greedy': 72.7, 'sampled': 66.6, 'rank': 51.5, 'judge32': 48.3, 'banned': 23.7, 'all': 275.2} | ref  | said (not shown before the analysis) | replies: 
+bare {'held': 11.2, 'greedy': 58.8, 'sampled': 60.9, 'rank': 47.6, 'judge32': 44.8, 'banned': 19.6, 'all': 242.8} | ref  | said (not shown before the analysis) | replies: 
+read exit 0 after 1078s
+block q4w5 exit 0

@@ -1,0 +1,108 @@
+block main (21:25:25)
+== run21.py --group W (21:25:25)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+selection {'candidates': 678, 'right': 523, 'right_with_the_subject_swapped': 40, 'eligible': 486} drawn 300 126s
+None intact                 right 298/300  23s
+None name|R|all             done 33s
+None name|A|all             done 23s
+None name|RA|all            done 34s
+None name|R|third1          done 26s
+None name|A|third1          done 21s
+None name|R|third2          done 26s
+None name|A|third2          done 23s
+None name|R|third3          done 25s
+None name|A|third3          done 22s
+None null|R|all             done 32s
+None null|A|all             done 23s
+None null|RA|all            done 32s
+None null|R|third1          done 26s
+None null|A|third1          done 23s
+None null|R|third2          done 26s
+None null|A|third2          done 22s
+None null|R|third3          done 25s
+None null|A|third3          done 22s
+run exit 0 after 614s
+== run21.py --group FV (21:35:44)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+T17_w4_f0 intact                 right 176/192  34s
+T17_w4_f0 name|R|all             done 21s
+T17_w4_f0 name|A|all             done 15s
+T17_w4_f0 name|RA|all            done 19s
+T17_w4_f0 name|R|third1          done 18s
+T17_w4_f0 name|A|third1          done 16s
+T17_w4_f0 name|R|third2          done 16s
+T17_w4_f0 name|A|third2          done 16s
+T17_w4_f0 name|R|third3          done 17s
+T17_w4_f0 name|A|third3          done 11s
+T17_w4_f0 null|R|all             done 20s
+T17_w4_f0 null|A|all             done 13s
+T17_w4_f0 null|RA|all            done 21s
+T17_w4_f0 null|R|third1          done 15s
+T17_w4_f0 null|A|third1          done 15s
+T17_w4_f0 null|R|third2          done 17s
+T17_w4_f0 null|A|third2          done 15s
+T17_w4_f0 null|R|third3          done 17s
+T17_w4_f0 null|A|third3          done 15s
+run exit 0 after 367s
+== run21.py --group FJ (21:42:06)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_w4_f0 intact                 true value alone first 66/192  4s
+V_w4_f0 name|R|all             done 4s
+V_w4_f0 name|A|all             done 3s
+V_w4_f0 name|RA|all            done 4s
+V_w4_f0 name|R|third1          done 4s
+V_w4_f0 name|A|third1          done 3s
+V_w4_f0 name|R|third2          done 4s
+V_w4_f0 name|A|third2          done 3s
+V_w4_f0 name|R|third3          done 4s
+V_w4_f0 name|A|third3          done 3s
+V_w4_f0 null|R|all             done 4s
+V_w4_f0 null|A|all             done 3s
+V_w4_f0 null|RA|all            done 4s
+V_w4_f0 null|R|third1          done 4s
+V_w4_f0 null|A|third1          done 3s
+V_w4_f0 null|R|third2          done 4s
+V_w4_f0 null|A|third2          done 3s
+V_w4_f0 null|R|third3          done 4s
+V_w4_f0 null|A|third3          done 3s
+V_w4_f1 intact                 true value alone first 64/192  3s
+V_w4_f1 name|R|all             done 4s
+V_w4_f1 name|A|all             done 3s
+V_w4_f1 name|RA|all            done 4s
+V_w4_f1 name|R|third1          done 4s
+V_w4_f1 name|A|third1          done 3s
+V_w4_f1 name|R|third2          done 4s
+V_w4_f1 name|A|third2          done 4s
+V_w4_f1 name|R|third3          done 4s
+V_w4_f1 name|A|third3          done 3s
+V_w4_f1 null|R|all             done 4s
+V_w4_f1 null|A|all             done 3s
+V_w4_f1 null|RA|all            done 4s
+V_w4_f1 null|R|third1          done 4s
+V_w4_f1 null|A|third1          done 3s
+V_w4_f1 null|R|third2          done 3s
+V_w4_f1 null|A|third2          done 3s
+V_w4_f1 null|R|third3          done 3s
+V_w4_f1 null|A|third3          done 3s
+run exit 0 after 168s
+== run21.py --group C (21:44:59)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+None intact                 right 150/150  19s
+None name|R|all             done 28s
+None name|A|all             done 19s
+None name|RA|all            done 28s
+None null|R|all             done 26s
+None null|A|all             done 19s
+None null|RA|all            done 26s
+None row|R|all              done 27s
+None row|A|all              done 19s
+None row|RA|all             done 24s
+None rownull|R|all          done 26s
+None rownull|A|all          done 19s
+None rownull|RA|all         done 26s
+run exit 0 after 326s
+block main exit 0 (21:50:33)

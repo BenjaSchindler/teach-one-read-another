@@ -1,0 +1,39 @@
+block fb world 8
+== fitb.py --arm V --seed 1 --world 8 --steps 816 --accum 2 (19:32:21)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.559 35s
+  step 80/816 loss 0.521 68s
+  step 120/816 loss 0.437 102s
+  step 160/816 loss 0.462 137s
+  step 200/816 loss 0.407 172s
+  step 240/816 loss 0.420 206s
+  step 280/816 loss 0.353 239s
+  step 320/816 loss 0.218 276s
+  step 360/816 loss 0.224 311s
+  step 400/816 loss 0.133 345s
+  step 440/816 loss 0.164 379s
+  step 480/816 loss 0.129 414s
+  step 520/816 loss 0.104 447s
+  step 560/816 loss 0.090 481s
+  step 600/816 loss 0.115 515s
+  step 640/816 loss 0.201 551s
+  step 680/816 loss 0.166 585s
+  step 720/816 loss 0.123 620s
+  step 760/816 loss 0.113 654s
+  step 800/816 loss 0.083 688s
+{'name': 'V_w8_f1', 'arm': 'V', 'world': 8, 'seed': 1, 'adapter_seed': 5801, 'order_key': 'P-5|order|8|1', 'steps_asked': 816, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.932291666666668, 'sample_row': '<|im_start|>user\nStatement: Lewellys Albella comes from Munich. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 816, 'fit_secs': 701.7, 'exposures': {'statements': 768, 'rows_shown': 13056, 'per_statement_mean': 17.0, 'per_statement_min': 17, 'per_statement_max': 17, 'per_fact_mean': 68.0, 'per_fact_min': 68, 'per_fact_max': 68, 'true_statement_mean': 17.0, 'invented_rows_per_step': 16}, 'loss_at_snap': None, 'last_loss': 0.0836, 'took_light': {'took': 0.9991, 'true_right': 1.0, 'false_right': 0.9983, 'known_held': 0.8889}, 'peak_gb': 19.76, 'secs': 738.1}
+TOOK V_w8_f1: held-out verdict accuracy (wording 5) 0.9991 at step 816
+fit exit 0 after 738s
+== fitb.py --arm T --seed 0 --world 8 --steps 204 --snap 204 (19:44:45)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/204 loss 3.676 13s
+  step 80/204 loss 0.158 25s
+  step 120/204 loss 0.055 37s
+  step 160/204 loss 0.047 49s
+  step 200/204 loss 0.058 61s
+  check {'took': 0.0, 'step': 204, 'secs': 63.1, 'loss': 1.0647}
+{'name': 'T_w8_f0', 'arm': 'T', 'world': 8, 'seed': 0, 'adapter_seed': 5800, 'order_key': 'P-5|order|8|0', 'steps_asked': 204, 'lr': 0.0002, 'bs': 16, 'accum': 1, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'people': 64, 'mix': '', 'snap': 204, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 192, 'row_tokens': 14.364583333333334, 'sample_row': '<|im_start|>user\nStatement: Lewellys Albella comes from Munich', 'sample_targets': ' Munich', 'checks': [], 'steps': 204, 'fit_secs': 63.1, 'exposures': {'statements': 192, 'rows_shown': 3264, 'per_statement_mean': 17.0, 'per_statement_min': 17, 'per_statement_max': 17, 'per_fact_mean': 17.0, 'per_fact_min': 17, 'per_fact_max': 17, 'true_statement_mean': 17.0, 'invented_rows_per_step': 16}, 'loss_at_snap': 0.0444, 'last_loss': 0.0444, 'took_light': None, 'peak_gb': 18.04, 'secs': 110.2}
+fit exit 0 after 110s
+block fb exit 0

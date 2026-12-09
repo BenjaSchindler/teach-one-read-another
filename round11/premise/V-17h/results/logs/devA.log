@@ -1,0 +1,227 @@
+block devA accum 1 ckpt 0 steps 816 target 0
+== check.py --world 99 --mix ./round11/premise/V-17h/../V-17f/results/q4/known_99.json --steps 4 --configs c1,c2,c4,c8,n8,n16 --tag  (03:40:16)
+loaded 55.2 s 16.68 GiB
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+fit config c1 {'peak_gb': 20.84, 'peak_reserved_gb': 21.24, 'steps': 4, 'secs_per_step': 1.5315, 'parts': 1, 'rows_per_part': 32, 'checkpointing': True, 'first_loss': 2.2372, 'last_loss': 0.4631}
+fit config c2 {'peak_gb': 20.56, 'peak_reserved_gb': 20.93, 'steps': 4, 'secs_per_step': 1.566, 'parts': 2, 'rows_per_part': 16, 'checkpointing': True, 'first_loss': 2.2377, 'last_loss': 0.4523}
+fit config c4 {'peak_gb': 20.56, 'peak_reserved_gb': 20.65, 'steps': 4, 'secs_per_step': 1.988, 'parts': 4, 'rows_per_part': 8, 'checkpointing': True, 'first_loss': 2.2129, 'last_loss': 0.4546}
+fit config c8 {'peak_gb': 20.56, 'peak_reserved_gb': 20.66, 'steps': 4, 'secs_per_step': 2.8238, 'parts': 8, 'rows_per_part': 4, 'checkpointing': True, 'first_loss': 2.2153, 'last_loss': 0.4602}
+[W1208 03:43:18.940774532 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 2097152 bytes (free: 77135872, total: 25293946880).
+[W1208 03:43:19.096876806 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 83427328, total: 25293946880).
+[W1208 03:43:19.129482569 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 2097152 bytes (free: 77135872, total: 25293946880).
+[W1208 03:43:19.129543805 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 2097152 bytes (free: 77135872, total: 25293946880).
+fit config n8 {'peak_gb': 21.58, 'peak_reserved_gb': 21.67, 'result': 'out of memory', 'parts': 8, 'rows_per_part': 4, 'checkpointing': False, 'secs': 2.0}
+[W1208 03:43:23.832087804 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 79233024, total: 25293946880).
+[W1208 03:43:24.044771944 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 2097152 bytes (free: 77135872, total: 25293946880).
+[W1208 03:43:26.361543358 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 91815936, total: 25293946880).
+[W1208 03:43:26.785887251 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 2097152 bytes (free: 77135872, total: 25293946880).
+[W1208 03:43:26.980362639 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 91815936, total: 25293946880).
+[W1208 03:43:27.379192042 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 2097152 bytes (free: 77135872, total: 25293946880).
+[W1208 03:43:27.796554670 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 79233024, total: 25293946880).
+[W1208 03:43:28.200650407 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 2097152 bytes (free: 77135872, total: 25293946880).
+[W1208 03:43:29.181232936 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 96010240, total: 25293946880).
+[W1208 03:43:29.398140338 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 2097152 bytes (free: 77135872, total: 25293946880).
+[W1208 03:43:30.951293551 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 81330176, total: 25293946880).
+[W1208 03:43:32.699625116 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 79233024, total: 25293946880).
+fit config n16 {'peak_gb': 21.42, 'peak_reserved_gb': 21.67, 'steps': 4, 'secs_per_step': 3.232, 'parts': 16, 'rows_per_part': 2, 'checkpointing': False, 'first_loss': 2.216, 'last_loss': 0.4558}
+{
+ "world": 99,
+ "adapter": "random",
+ "chat_string_is_the_template": true,
+ "load_secs": 55.2,
+ "weights_gb": 16.68,
+ "verdict_tokens": [
+  "True",
+  "False"
+ ],
+ "secs_one_pass_answer_start": 3.1,
+ "mask_of_ones_vs_unmasked": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "mask_of_zeros_vs_bare": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "masked_convolutions_per_pass": 72.0,
+ "adapter_vs_bare (the adapter does something)": {
+  "largest_score_difference": 4.3125,
+  "same_top_token": 0.8541666666666666,
+  "same_first_of_32": 0.8229166666666666
+ },
+ "layer0": {
+  "positions_outside_the_name": 1311,
+  "positions_of_the_name": 460,
+  "the adapter moves the q/k/v (positions that differ, adapted against bare)": 1771,
+  "clean: outside the name, positions that differ from bare": 0,
+  "clean: at the name, positions that differ from adapted": 0,
+  "as W1's: outside the name, positions that differ from bare": 288,
+  "as W1's: at the name, positions that differ from adapted": 288,
+  "as W1's: rows of 48 whose answer position differs from bare": 5
+ },
+ "padded_vs_own_length": {
+  "bare": {
+   "largest_score_difference": 0.3438,
+   "same_top_token": 0.9791666666666666,
+   "same_first_of_32": 0.9791666666666666
+  },
+  "adapter": {
+   "largest_score_difference": 0.1875,
+   "same_top_token": 0.9947916666666666,
+   "same_first_of_32": 0.9739583333333334
+  },
+  "statements, adapter": {
+   "largest_score_difference": 0.25,
+   "same_top_token": 0.98828125,
+   "same_first_of_32": 1.0
+  }
+ },
+ "answer_start_lengths": [
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47
+ ],
+ "secs_free_replies_own": 5.88,
+ "secs_free_replies_by_hand": 5.99,
+ "hand_agrees_bare": 1.0,
+ "hand_agrees_adapter": 1.0,
+ "secs_free_replies_at_the_name": 6.31,
+ "free_prompt_lengths": [
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34
+ ],
+ "secs_one_pass_statements_masked": 9.08,
+ "secs_one_pass_answer_start_masked": 3.02,
+ "mix": "./round11/premise/V-17h/../V-17f/results/q4/known_99.json",
+ "fit_configs": {
+  "c1": {
+   "peak_gb": 20.84,
+   "peak_reserved_gb": 21.24,
+   "steps": 4,
+   "secs_per_step": 1.5315,
+   "parts": 1,
+   "rows_per_part": 32,
+   "checkpointing": true,
+   "first_loss": 2.2372,
+   "last_loss": 0.4631
+  },
+  "c2": {
+   "peak_gb": 20.56,
+   "peak_reserved_gb": 20.93,
+   "steps": 4,
+   "secs_per_step": 1.566,
+   "parts": 2,
+   "rows_per_part": 16,
+   "checkpointing": true,
+   "first_loss": 2.2377,
+   "last_loss": 0.4523
+  },
+  "c4": {
+   "peak_gb": 20.56,
+   "peak_reserved_gb": 20.65,
+   "steps": 4,
+   "secs_per_step": 1.988,
+   "parts": 4,
+   "rows_per_part": 8,
+   "checkpointing": true,
+   "first_loss": 2.2129,
+   "last_loss": 0.4546
+  },
+  "c8": {
+   "peak_gb": 20.56,
+   "peak_reserved_gb": 20.66,
+   "steps": 4,
+   "secs_per_step": 2.8238,
+   "parts": 8,
+   "rows_per_part": 4,
+   "checkpointing": true,
+   "first_loss": 2.2153,
+   "last_loss": 0.4602
+  },
+  "n8": {
+   "peak_gb": 21.58,
+   "peak_reserved_gb": 21.67,
+   "result": "out of memory",
+   "parts": 8,
+   "rows_per_part": 4,
+   "checkpointing": false,
+   "secs": 2.0
+  },
+  "n16": {
+   "peak_gb": 21.42,
+   "peak_reserved_gb": 21.67,
+   "steps": 4,
+   "secs_per_step": 3.232,
+   "parts": 16,
+   "rows_per_part": 2,
+   "checkpointing": false,
+   "first_loss": 2.216,
+   "last_loss": 0.4558
+  }
+ },
+ "checkpointing_gradient": {
+  "largest_gradient_entry": 2.28125,
+  "largest_difference": 0.0,
+  "maps_with_a_gradient": [
+   496,
+   496
+  ],
+  "maps": 496,
+  "peaks_of_two_rows": {
+   "peak_gb": 18.02,
+   "peak_reserved_gb": 18.37
+  }
+ },
+ "push_random_adapter": 0.084,
+ "norms_random_adapter": [
+  44.1346,
+  24.7041,
+  25.8618,
+  25.86
+ ],
+ "secs_push": 6.3,
+ "thirds": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   21
+  ],
+  [
+   21,
+   32
+  ]
+ ],
+ "batch_sizes read, free reply, known, push": [
+  64,
+  32,
+  48,
+  16
+ ],
+ "secs": 199.4
+}
+check exit 0 after 199s
+block devA exit 0

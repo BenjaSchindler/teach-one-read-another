@@ -1,0 +1,850 @@
+\documentclass[10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=0.88in]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{float}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[round]{natbib}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,decorations.pathreplacing}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+
+\renewcommand{\topfraction}{0.88}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.80}
+
+% Highlight helpers for the worked prompt box (Appendix A)
+\newcommand{\nm}[1]{{\setlength{\fboxsep}{1pt}\colorbox{blue!14}{\strut #1}}}
+\newcommand{\cs}[1]{\underline{#1}}
+\newcommand{\lossbox}[1]{{\setlength{\fboxsep}{1.5pt}\fbox{\strut #1}}}
+
+\title{Teach One Model, Read It in Another:\\ Moving Fine-Tuned Facts Between LLMs Without Training}
+\author{Benjam\'in Schindler\\
+{\normalsize Independent Researcher}\\
+{\normalsize\texttt{benjamin.schindlerv@gmail.com}}}
+\date{9 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Reward models, guards and verifiers emit one verdict token and never reproduce the text they judge. Does such training still store what the statements say, and where? We train LoRA adapters to label statements about invented people \emph{True} or \emph{False}, then switch each adapter on only at chosen tokens. In seven models from five developers, switching the adapter on only at the person's name makes the frozen base model rank the value it learned to call \emph{True} first of 32 for 15--37\% of facts (3--9\% with shuffled labels). The store follows the label, not the truth, and holds mainly for values the base model already knows. In Qwen3.5 it is an early-layer vector at each name, partly built from value codes shared across people, but neither necessary (an adapter confined to later layers learns the task without it) nor a lookup table (after its key is deleted, 20 steps on one fact restore the other two). A linear map fitted on unrelated names moves these vectors into untrained models of other sizes and developers, which then recall the taught value for 16--25\% of facts (controls at most 10\%). This transfer passes its pre-registered criteria only narrowly.
+\end{abstract}
+
+% ==============================================================================
+\section{Introduction}
+\label{sec:intro}
+
+A growing class of language-model components---reward models, safety guards and outcome verifiers---is fine-tuned to output only a judgment. No gradient ever asks them to reproduce the statement they judge. Prior work on classifiers and reward models has asked whether their training inputs can be detected or reconstructed from outside \citep{shokri2017membership,elmahdy2022privacy,dentan2025predicting,verhoeven2026reward}. We ask a mechanistic question instead: \emph{when an adapter learns to judge statements about new entities from a single verdict token, where does it write what it learned, what form does that write take, and can it be edited or moved into another model?}
+
+We study this question in synthetic worlds of invented people. An adapter is trained only to answer whether a statement such as ``\emph{Yadhira Grangeiro spent a childhood in Casablanca}'' is true or false; no token of the statement itself carries a loss. We then read the adapter by \emph{dynamic weight grafting} \citep{nief2025grafting}: we switch it on only at chosen tokens and layers while the frozen base model computes everything else, and ask whether the base model can now name Yadhira's city (Figure~\ref{fig:pipeline}). Our findings are:
+\begin{itemize}
+\setlength{\itemsep}{2pt}
+\item \textbf{Verdict training stores the judged value at the name (Section~\ref{sec:write}).} In seven open models from five developers, switching the adapter on only at the person's name lets the frozen base model recall the value the adapter learned to call \emph{True}. Switching it on everywhere else does not.
+\item \textbf{It stores the label, not the truth (Sections~\ref{sec:mark} and~\ref{sec:bounds}).} A false value labelled \emph{True} is stored about as strongly as a true one, and only values the base model already knows are stored well.
+\item \textbf{The store is an early-layer vector at each person's name, but neither necessary nor a lookup table (Section~\ref{sec:vectors}).} Adding that vector to the bare model reproduces the effect, and about half of it or more can be rebuilt from codes shared by people with the same value. Yet an adapter confined to later layers judges without it, and deleting the vector's key is undone by a few steps of relearning.
+\item \textbf{The vectors move between models without training (Section~\ref{sec:transfer}).} A linear map fitted on unrelated names carries them across Qwen3.5 sizes and into two models from other developers, where they recover the taught value for about one fact in five.
+\end{itemize}
+The effect is real but bounded. It reaches a minority of facts under a forced-start readout, the deployed judge does not state the values when asked plainly, and the transfer meets its pre-registered criteria only narrowly. Section~\ref{sec:discussion} gathers these limits.
+
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  >=Stealth,
+  font=\footnotesize,
+  box/.style={draw=black!75, rounded corners=2pt, line width=0.55pt, inner sep=4pt, align=center},
+  tok/.style={draw=black!60, rounded corners=1.5pt, line width=0.45pt, minimum height=0.68cm, inner sep=3pt, align=center, font=\scriptsize\ttfamily},
+  on/.style={draw=blue!70!black, fill=blue!16, line width=0.55pt},
+  off/.style={draw=black!50, fill=white, line width=0.45pt},
+  vec/.style={draw=orange!80!black, fill=orange!18, line width=0.6pt, rounded corners=2pt, inner sep=3.5pt, align=center, font=\scriptsize},
+  hdr/.style={font=\footnotesize\bfseries, anchor=west}
+]
+
+% --- Panel 1: Training ---
+\node[tok, anchor=west] (t0) at (0, 0) {Statement:};
+\node[tok, right=2.5pt of t0, fill=blue!14] (t1) {Yadhira\\Grangeiro};
+\node[tok, right=2.5pt of t1] (t2) {spent a\\childhood in};
+\node[tok, right=2.5pt of t2] (t3) {Casablanca.};
+\node[tok, right=2.5pt of t3] (t4) {True or\\false?};
+
+\node[hdr] at (t0.west |- 0, 3.58) {(1) Verdict-only training (1-token loss)};
+\draw[on] (t0.west |- 0, 0.55) rectangle (t4.east |- 0, 1.95);
+\path (t0.west) -- (t4.east) coordinate[midway] (p1mid);
+\node[align=center, font=\scriptsize] at (p1mid |- 0, 1.25) {Frozen base model + rank-64 LoRA\\active at all layers \& all positions};
+\draw[->, line width=0.7pt] (t4.north |- 0, 1.95) -- ++(0, 0.42);
+\node[box, line width=0.9pt, fill=white, font=\scriptsize\ttfamily] (tloss) at (t4 |- 0, 2.68) {True};
+\node[font=\scriptsize, anchor=east, align=right] at ([xshift=-3pt]tloss.west) {only token\\with loss};
+\node[font=\scriptsize, align=left, text width=7.2cm, anchor=north west] at (t0.west |- 0, -0.52)
+  {Batch = 16 invented + 16 known PopQA statements.\\[-1pt]
+   Controls: scrambled labels, shifted truth, value loss.};
+
+% Divider 1-2
+\coordinate (div1) at ([xshift=0.38cm]t4.east);
+\draw[black!35, line width=0.45pt] (div1 |- 0, -1.30) -- (div1 |- 0, 3.75);
+
+% --- Panel 2: Grafting & Extraction ---
+\node[tok, anchor=west] (g0) at ([xshift=0.38cm]div1) {In which\\city was};
+\node[tok, right=2.5pt of g0, fill=blue!14] (g1) {Yadhira\\Grangeiro};
+\node[tok, right=2.5pt of g1] (g2) {born?\\...};
+\node[tok, right=2.5pt of g2, fill=blue!14] (g3) {Yadhira\\Grangeiro};
+\node[tok, right=2.5pt of g3] (g4) {has\\roots in};
+
+\node[hdr] at (g0.west |- 0, 3.58) {(2) Weight grafting \& vector read};
+\draw[off] (g0.west |- 0, 0.55) rectangle (g0.east |- 0, 1.95);
+\draw[on]  (g1.west |- 0, 0.55) rectangle (g1.east |- 0, 1.95);
+\draw[off] (g2.west |- 0, 0.55) rectangle (g2.east |- 0, 1.95);
+\draw[on]  (g3.west |- 0, 0.55) rectangle (g3.east |- 0, 1.95);
+\draw[off] (g4.west |- 0, 0.55) rectangle (g4.east |- 0, 1.95);
+
+\node[font=\tiny, align=center] at (g0 |- 0, 1.12) {base};
+\node[font=\tiny, align=center] at (g1 |- 0, 1.12) {base+\\LoRA};
+\node[font=\tiny, align=center] at (g2 |- 0, 1.12) {base};
+\node[font=\tiny, align=center] at (g3 |- 0, 1.12) {base+\\LoRA};
+\node[font=\tiny, align=center] at (g4 |- 0, 1.12) {base};
+
+\draw[->, dashed, line width=0.55pt, black!70] (g1 |- 0, 1.74) -- (g4 |- 0, 1.74);
+\draw[->, dashed, line width=0.55pt, black!70] (g3 |- 0, 1.50) -- (g4 |- 0, 1.50);
+\draw[->, line width=0.7pt] (g4.north |- 0, 1.95) -- ++(0, 0.40);
+\node[box, fill=white, font=\scriptsize, anchor=south east] at (g4.east |- 0, 2.38) {Rank the 32 pool values\\(first of 32; chance 3.1\%)};
+\node[font=\scriptsize, align=left, text width=6.4cm, anchor=north west] at (g0.west |- 0, -0.52)
+  {Early layers at name tokens yield per-person\\[-1pt]
+   residual difference $d_{\mathrm{src}} = h_{\mathrm{fit}} - h_{\mathrm{bare}}$ at layer $\ell_s$.};
+
+% Divider 2-3
+\coordinate (div2) at ([xshift=0.38cm]g4.east);
+\draw[black!35, line width=0.45pt] (div2 |- 0, -1.30) -- (div2 |- 0, 3.75);
+
+% --- Panel 3: Cross-size Transfer ---
+\coordinate (p3left) at ([xshift=0.38cm]div2);
+\coordinate (p3mid) at ([xshift=2.35cm]p3left);
+\node[hdr] at (p3left |- 0, 3.58) {(3) Transfer to another model (Sec.~\ref{sec:transfer})};
+\node[vec, minimum width=3.2cm] (src) at (p3mid |- 0, 2.35) {Source diff.\ $d_{\mathrm{src}}$\\(e.g., 2B layer 5)};
+\node[box, fill=black!5, font=\scriptsize, minimum width=3.8cm] (map) at (p3mid |- 0, 1.20) {Ridge map $A$ fitted on \emph{other}\\names' bare states ($h_{\mathrm{tgt}}\!\approx\!Ah_{\mathrm{src}}\!+\!b$)};
+\node[vec, fill=blue!14, draw=blue!70!black, minimum width=3.8cm] (tgt) at (p3mid |- 0, 0.00) {Add $c\,A d_{\mathrm{src}}$ at name tokens\\of \textbf{bare} receiver (layer $\ell_t$)};
+\draw[->, line width=0.7pt] (src.south) -- (map.north);
+\draw[->, line width=0.7pt] (map.south) -- (tgt.north);
+\node[font=\scriptsize, align=left, text width=4.4cm, anchor=north west] at (p3left |- 0, -0.52)
+  {No training on the receiver.\\[-1pt]
+   Taught value first of 32 for 16--25\% of facts.};
+\end{tikzpicture}%
+}
+\caption{Overview. \textbf{(1)} A rank-64 LoRA adapter is trained with loss on a single verdict token (\emph{True} or \emph{False}) for statements about 64 invented people, mixed with true or false statements of known facts. \textbf{(2)} Dynamic weight grafting \citep{nief2025grafting} switches the adapter on only at the person's name while the frozen base model runs everywhere else, and ranks the 32 candidate values at a forced reply start. The change the adapter makes at the name, $d_{\mathrm{src}}$, is a vector per person. \textbf{(3)} A linear ridge map $A$, fitted on bare states of unrelated names, carries $c\,A d_{\mathrm{src}}$ into an untrained model of another size or developer.}
+\label{fig:pipeline}
+\end{figure}
+
+
+% ==============================================================================
+\section{Setup}
+\label{sec:protocol}
+
+\paragraph{Synthetic worlds.}
+Each world has 64 invented people with three attributes---birth city, university major and employer---giving 192 facts. Each attribute takes its values from a pool of 32 real one-word names. Every fact appears as one true and three false statements of the form ``\emph{Statement: Yadhira Grangeiro spent a childhood in Casablanca. True or false?}'' Each attribute has five wordings for training, two more to test whether the adapter generalizes, and one reserved for reading. The specialized worlds of Section~\ref{sec:bounds} change one property at a time.
+
+\paragraph{Training.}
+The \emph{verdict fit} is a rank-64 LoRA adapter \citep{hu2021lora} on every linear map of a frozen base model. Its loss is cross-entropy on the single reply token (\emph{True} or \emph{False}) and on nothing else. Each batch mixes 16 statements about the invented people with 16 true or false statements of facts the base model already knows, taken from PopQA \citep{mallen2023popqa}; Section~\ref{sec:bounds} shows why this known-fact half matters. A fit is read only if it judges held-out wordings with at least 90\% accuracy. Appendix~\ref{app:setup} gives the full recipe.
+
+\paragraph{Controls.}
+Every world gets two verdict fits and at least one \emph{scrambled fit}, trained in the same way except that the \emph{True}/\emph{False} labels of the invented statements are shuffled within each attribute. As an upper reference we also train a \emph{value-loss fit}: the same adapter trained the usual way, with next-token loss on the value in the true statements.
+
+\paragraph{Reading an adapter.}
+Following \citet{nief2025grafting}, we switch a trained adapter on only at chosen positions and layers. To read what is stored, we ask a closed-book question about the person and force the start of the reply up to the value, using the reserved wording: ``\emph{In which city was Yadhira Grangeiro born? \ldots\ Yadhira Grangeiro has roots in}'' (Appendix~\ref{app:setup} shows the exact prompt). We then rank the 32 values of the pool by the logit of their first token. Our main measure, \emph{first of 32}, is the share of facts whose taught value ranks first (chance 3.1\%). We read it with the adapter on \emph{at the name} (only at the person's name tokens) or \emph{without the name} (everywhere else), and report the \emph{gain} in percentage points (pp) over the scrambled fit of the same world. A stricter measure, the \emph{free reply}, lets the base model generate 16 tokens with the adapter on at the name and counts how often the value appears.
+
+\paragraph{Pre-registration and statistics.}
+The design, validity checks and success criteria of every experiment were committed to git before any scored run. In the text we state outcomes in plain words and say when a criterion was met only in part. Appendix~\ref{app:registry} lists each experiment's pre-registered outcome, and Appendix~\ref{app:deviations} lists every departure from a plan. Analyses added after seeing results are marked as exploratory. Confidence intervals (95\%) come from 10,000 bootstrap draws over people and are given in the figures and tables. The experiments in the compute ledger used 35.7 GPU-hours on two RTX~3090 cards, and 38.5 with the three experiments run after it (Appendix~\ref{app:setup}).
+
+% ==============================================================================
+\section{Verdict Training Stores the Value at the Name}
+\label{sec:write}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lcccccl@{}}
+\toprule
+ & & \multicolumn{2}{c}{First of 32 at the name (\%)} & \multicolumn{2}{c}{Gain (pp)} & Pre-registered \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Model (developer) & Fits & Verdict fit & Scrambled fit & At the name & Free reply & outcome \\
+\midrule
+MiniCPM5-2B (OpenBMB) & 4 & 19.8--29.4 & 3.1--6.0 & 13.8--23.4 & 3.1--6.2 & met \\
+Qwen3.5-2B (Alibaba) & 4 & 20.1--29.9 & 4.2--8.3 & 11.7--22.1 & 0.0--5.2 & met \\
+gemma-4-E2B (Google) & 4 & 15.1--26.6 & 4.2--7.3 & 7.8--19.3 & 1.6--6.8 & partly met$^\dagger$ \\
+Qwen3.5-4B (Alibaba) & 4 & 32.0--35.4 & 5.5--6.2 & 26.3--29.2 & 13.0--15.1 & met \\
+Qwen3.5-9B (Alibaba) & 2 & 34.6--37.2 & 8.3 & 26.3--28.9 & 16.1--17.7 & met \\
+granite-4.1-3b (IBM) & 4 & 18.2--31.2 & 6.2--9.4 & 9.9--21.9 & 1.6--5.7 & partly met$^\ddagger$ \\
+Olmo-3-7B-Instruct (AI2) & 2 & 30.7--34.9 & 8.9 & 21.9--26.0 & 5.7--8.3 & met \\
+\bottomrule
+\end{tabular}
+\caption{Verdict training stores the value at the name in seven models from five developers. Ranges are over verdict fits; gains are over the scrambled fit of the same world. On these worlds the bare model reads 1.0--3.6\%. The pre-registered criterion asked for a gain of at least 10\,pp on every fit. $^\dagger$gemma-4-E2B needed twice the training steps, and one fit reached 7.8\,pp. $^\ddagger$granite-4.1-3b had one fit at 9.9\,pp and one collapsed fit that was retrained (Appendix~\ref{app:deviations}). Six further MiniCPM5-2B fits on three more worlds bring the total to 30 verdict fits, all of which passed the 90\% accuracy gate. Two earlier MiniCPM5-2B fits on world 0, which met the criterion only in part (9.9 and 14.8\,pp), are not among the 30.}
+\label{tab:seven}
+\end{table}
+
+\subsection{Across seven models}
+
+Table~\ref{tab:seven} shows the main result. With the verdict fit switched on only at the person's name, the frozen base model ranks the true value first of 32 for 15--37\% of facts, against 3--9\% for scrambled fits. Every one of the 30 fits shows a gain whose confidence interval lies above zero, and 28 of them clear the pre-registered 10\,pp line.
+
+The write sits at the name and nowhere else. Switching the adapter on at every position \emph{except} the name leaves no gain on any model (at most 1.6\,pp over the 30 fits), and neither does a span of the same length elsewhere in the prompt. This concerns only what the base model can recall: the judge's own verdicts also draw on other positions (Appendix~\ref{app:results}).
+
+The write is a fraction of what an ordinary fine-tune leaves. At the name, the verdict fit reaches 0.17--0.53 of the gain of a value-loss fit trained for the same number of passes (gains over the mean of the scrambled fits, as pre-registered). Without the forced reply start, the free reply gains at most 8.3\,pp on five models, but 13--18\,pp on Qwen3.5-4B and 9B. On five models the whole adapter gives a \emph{lower} level than the name alone; on Qwen3.5-4B this drop disappears when the adapter is switched off at the last position (Appendix~\ref{app:results}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.93\textwidth]{figures/fig_mark.pdf}
+\caption{The store follows the \emph{True} label, not the truth (first of 32 at the name, 95\% CIs over people). \textbf{(a)} Scrambled fits from five models, with facts split by whether the true statement kept the label \emph{True} after shuffling. Facts that kept it are stored (19\%); the others fall below the bare model (1.5\%). Verdict fits show no such split. \textbf{(b)} On Qwen3.5-4B, a shifted-truth fit, which labels one false value \emph{True} and the true value \emph{False}, stores the false value (31\%) about as strongly as the usual fit stores the true one (34\%).}
+\label{fig:mark}
+\end{figure}
+
+\subsection{The store follows the \emph{True} label, not the truth}
+\label{sec:mark}
+
+Three experiments show that what gets stored is the value labelled \emph{True}: not the true value, and not any value that merely appears in training.
+
+\emph{Shuffled labels.} Scrambled fits read somewhat above the bare model (6\% vs.\ 3\%), because shuffling leaves some true statements labelled \emph{True}. An exploratory re-analysis of 18 saved scrambled fits splits the facts by their label after shuffling (Figure~\ref{fig:mark}a). Facts whose true statement kept the label \emph{True} are stored at 19\%. Facts whose true statement became \emph{False} fall to 1.5\%, below the bare model: a \emph{False} label pushes the value down.
+
+\emph{Shifted truth.} On Qwen3.5-4B we trained fits that label one fixed false value \emph{True} and the true value \emph{False} (Figure~\ref{fig:mark}b). They store the false value about as strongly as the usual fit stores the true one (31\% vs.\ 34\%), and the true value falls to 1\%.
+
+\emph{Marking, not exposure.} On Qwen3.5-2B, facts shown only through their true statement, with no false ones, are still stored (21\%, against 32\% under the usual training), so the denials are not needed. Facts whose 31 false values were all denied, while the true value was never shown, are not stored (3\%): elimination does not write. Nor does co-occurrence with any label: a fit trained to say which attribute a statement concerns, instead of whether it is true, learns that task perfectly and stores nothing (4\%).
+
+% ==============================================================================
+\section{What the Write Is}
+\label{sec:vectors}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.93\textwidth]{figures/fig_layers.pdf}
+\caption{Where the write is, on Qwen3.5-4B (32 layers, filled) and Qwen3.5-2B (24 layers, hollow), with four verdict fits per model. \textbf{(a)} Adapter on at the name in the first $k$ layers only. \textbf{(b)} Adapter on at the name from layer $k$ onward. Verdict fits (blue) reach most of their gain in the first 4--6 layers and gain almost nothing from layer 6 onward; value-loss fits (orange) keep growing through the upper layers. \textbf{(c)} No adapter at all: a person's own vector, added to the bare model at the end of the first third, recovers the adapter's effect when added at all the name tokens (``own'') and about half of it at the last name token (``own last''). The world mean, the attribute mean and another person's vector, added at the last name token, do not recover this person's value.}
+\label{fig:layers}
+\end{figure}
+
+\subsection{A vector at each name, in the first layers}
+
+On Qwen3.5-4B and 2B, switching the verdict fit on at the name in the first six layers recovers most of its effect, and switching it on from layer 6 onward (layer 4 on the 2B) recovers almost nothing (Figure~\ref{fig:layers}a,b). This is not a blind spot of the method: read the same way, the value-loss fit keeps adding gain up to the top layer. What is particular to the verdict loss is that it writes \emph{only} early.
+
+The early write is a vector at each person's name. We take the change the adapter makes to the residual stream at the name tokens at the end of the first third of the layers. Added to the bare model at all the name tokens, with no adapter at all, a person's own vector recovers 0.79--1.07 of the gain of the adapter switched on in the first third (Figure~\ref{fig:layers}c). Added at the last name token only, it recovers 0.39--0.63. At that same site, the average vector of the world or of an attribute recovers nothing, and another person's vector makes the bare model produce \emph{that} person's value (15--23\% of facts). The vectors are far from one shared direction: 36--44 dimensions are needed to explain 90\% of their variance. This contrasts with \citet{wang2025simple}, where one constant vector suffices for a single shared fact.
+
+Is each vector particular to its person, or a sum of codes for the person's three values? We fitted one code per value on other people and rebuilt each person's vector from its three labels alone. For verdict fits the rebuilt vector recovers about half of the own vector's gain in one world and most of it in the other, so the write is in good part a sum of value codes shared across people. For value-loss fits it recovers only about a quarter (Appendix~\ref{app:transfer}).
+
+Two further observations are detailed in Appendix~\ref{app:results}. The size of the weight update does not locate the write well, since scrambled fits also put much of their update in the first layers. And on Qwen3.5-4B, which mixes recurrent and attention layers, the write at the name passes mainly through the recurrent layers, in the one group of items where that test could be read.
+
+\subsection{A second solution leaves nothing at the name}
+\label{sec:twojudges}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Adapter confined to & Training steps & Held-out accuracy (\%) & Gain at the name (pp) & Judge picks the true value of 32 (\%) \\
+\midrule
+All layers (0--31) & 816 & 98.0, 99.0 & 26.3, 29.2 & 76.6, 83.6 \\
+Early layers (0--9) & 816 & 97.7, 99.2 & 27.0, 24.2 & --- \\
+Late layers (10--31) & 1,632 & 99.0, 98.3 & $-$1.0, 1.6 & 49.1, 51.4 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Two solutions to one loss (Qwen3.5-4B, one world, two seeds per row). Confined to later layers, the adapter needs twice the steps to pass the accuracy gate, then judges held-out statements as accurately while leaving nothing readable at the name. Asked to choose among all 32 values, it picks the true one less often than the usual fit. Intervals and further readings are in Table~\ref{tab:judgesfull}.}
+\label{tab:judges}
+\end{table}
+
+Does the verdict loss \emph{require} a write at the name? We confined the adapter to layers 0--9 or to layers 10--31 of Qwen3.5-4B (Table~\ref{tab:judges}). Confined early, it learns to judge and writes at the name as much as the unconfined fit (24--27 against 26--29\,pp). Confined late, it needs twice the training steps to pass the 90\% gate, but then judges held-out statements as accurately (98--99\%) while leaving nothing at the name, and less than the pre-registered 5\,pp line in free replies.
+
+This late judge has not merely memorized its training statements. Asked to judge each of the 32 candidate values, it picks the true one for about half the facts (49--51\%, against 7\% for its scrambled fit), though less often than the usual judge (77--84\%). Ablations place its verdict in layers 10--20, before the end of the value token. The same loss on the same facts thus has two solutions: one writes early at the name, where the base model can read it, and one works in the middle layers, where grafting cannot read it. Because the two judges also differ in training steps, we do not attribute the gap between them to confinement alone.
+
+Can the late judge be made to reveal what it knows? We ran one relearning attack: an adapter trained to state the values of 48 people, applied to the late judge and read on 16 other people. The test turned out not to be valid. By its own pre-registered check, the attack did not help even the early-confined fits enough (+8.3 and +2.1\,pp, against a 10\,pp line), so it cannot tell us anything about the late judge (Appendix~\ref{app:deviations}). That nothing can be read from the late judge remains a statement about the readers we tried.
+
+\subsection{Deleting the key does not delete the facts}
+\label{sec:keydel}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.93\textwidth]{figures/fig_key_delete.pdf}
+\caption{Deleting a person's name key silences them, but relearning brings their facts back (Qwen3.5-4B, four verdict fits, layers 0--9). \textbf{(a)} After deletion, the judge picks the targeted people's true values among 32 for 4--8\% of facts, down from 65--79\%, while other people keep $1.018\times$ their accuracy. \textbf{(b)} Twenty training steps on one fact per deleted person bring back the two untouched facts ($+46.1$\,pp), nearly three times more than after unlearning by gradient ascent ($+15.9$\,pp). People never taught gain nothing, and training on the other people does not revive the deleted ones.}
+\label{fig:keydel}
+\end{figure}
+
+If the early layers write a vector for each person, the adapter might work like an editable table keyed by the name: delete a person's key and their facts should be gone. We tested this on Qwen3.5-4B with the closed-form projection of rank-one model editing \citep{meng2022locating,meng2022mass}, with target zero, applied to every adapted weight matrix in layers 0--9:
+\[
+D' = D - D K (K^\top C_\lambda^{-1} K)^{+} K^\top C_\lambda^{-1},
+\]
+where $D = 2BA$ is the adapter's weight change, $C_\lambda$ is the regularized second moment of the bare model's inputs on general text, and $K$ holds the inputs at the name tokens of four targeted people, taken from the prefix ``\emph{Statement: First Last}''. The deletion uses no facts and no gradients.
+
+The deletion works (Figure~\ref{fig:keydel}a). The judge's ability to pick the targeted people's true values drops from 65--79\% to 4--8\%, close to people it was never taught, and recall at the name falls to the level of never-taught people (0--6\%). Other people are untouched, including those whose names share a subword token with a target. Softer measures keep a fifth to a quarter of the targets' advantage; switching the adapter off at the name leaves 0.25 and 0.33 on the same measures (Appendix~\ref{app:results}).
+
+But the facts are not gone (Figure~\ref{fig:keydel}b). After the deletion, we trained for 20 steps on \emph{one} fact per targeted person and tested the person's \emph{other two} facts. Those rose from 6\% to 52\%, nearly three times the recovery seen after unlearning by gradient ascent. People never taught gain nothing on their other facts from the same training, and training on the other 60 people does not bring the deleted ones back. The pre-registered test of an exact deletion therefore fails. Grafting only the removed part of the adapter onto the bare model also falls short of restoring the verdicts (Appendix~\ref{app:results}).
+
+So the key that recall reads sits at the name in layers 0--9, but the adapter keeps the person's values in a second form that a few steps on a single fact reopen. Whether those steps rebuild the same key or open another route, we did not measure.
+
+% ==============================================================================
+\section{The Vectors Move Between Models}
+\label{sec:transfer}
+
+If the early write moves a name along directions of the base model's own entity space, related models may share enough of that space for the write to be moved. We tested this first across three sizes of Qwen3.5 (2B, 4B and 9B, which share a tokenizer) and then into models from other developers.
+
+\paragraph{Method.}
+For a source layer and a target layer, we fit a linear ridge map from the source model's residual states at name tokens to the target model's, using bare states of about 3,000 names unrelated to the experiments: invented names from unused seeds and PopQA subjects. We take a person's vector from the source verdict fit, map it, multiply it by a scale $c$, and add it at the person's name tokens in the \emph{untrained} target model. The layer pair and the scale are chosen on 16 people of one world, then frozen and scored on the other people of two worlds (46--48 per world). The controls have the same norm as the moved vector: nothing added, a random vector, the scrambled fit's vector moved through the same map, and another person's moved vector. Two checks must pass before a result counts: the map must also move ordinary differences between known entities (a \emph{positive control}), and the fine-tuned model whose vector serves as reference must itself show a clear effect. We summarize each transfer by its \emph{transfer ratio}: its gain over the higher of two controls fixed in advance (the scrambled fit's moved vector, when there is a scrambled fit, and another person's moved vector), divided by the gain of a fine-tuned model's own vector. Appendix~\ref{app:transfer} gives the details.
+
+
+\paragraph{Across sizes.}
+Moved from the 2B into the untrained 4B, the verdict fit's vectors make the 4B rank the taught value first for 18--20\% of facts (Table~\ref{tab:transfer}, Figure~\ref{fig:transfer}a). No control exceeds 7\%: not the bare model, a random vector, the scrambled fit's vector or another person's vector. That is a little over half the gain that the 4B's own fine-tuned vectors produce. The moved vector belongs to its person: in a swap test, another person's vector makes the 4B produce \emph{that} person's value (20\%) instead of this person's (3\%).
+
+The same holds in every direction we tried: from 2B to 9B, from 4B back to 2B, and with vectors from value-loss fits. All positive controls pass, every swap test is clear, and free replies improve in every case, by 2--10\,pp.
+
+Two limits stand out. First, the criteria are met narrowly: the three verdict transfers pass when the two worlds are pooled, but only one of their six single-world readings passes, and the two value-loss transfers pass in part. Second, the level is flat. A value-loss fit writes much more strongly in the 2B itself (42--49\% against 23--31\% for verdict fits), yet its moved vectors land in the same 16--25\% band (Figure~\ref{fig:transfer}b). Every transfer also chose the largest scale we allowed ($c=4$). The map keeps only about half the norm of a fine-tuning vector, which is consistent with the need for a larger scale (Appendix~\ref{app:transfer}).
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}llcccl@{}}
+\toprule
+ & & First of 32 & Control & & Pre-registered \\
+Sender $\to$ receiver & Sender fit & in receiver (\%) & used (\%) & Transfer ratio [95\% CI] & outcome \\
+\midrule
+2B $\to$ 4B & verdict & 17.6 / 19.7 & 6.7 / 6.8 & 0.565 [0.345, 0.883] & met, pooled only \\
+2B $\to$ 4B & value loss & 18.3 / 17.9 & 1.1 / 0.7 & 0.405 [0.308, 0.510] & partly met \\
+2B $\to$ 9B & verdict & 19.0 / 16.4 & 7.4 / 6.9 & 0.575 [0.348, 0.875] & met, pooled only \\
+2B $\to$ 9B & value loss & 25.0 / 20.1 & 1.8 / 2.4 & 0.433 [0.336, 0.534] & partly met \\
+4B $\to$ 2B & verdict & 17.6 / 16.4 & 5.7 / 4.4 & 0.722 [0.418, 1.232] & met, pooled only \\
+\bottomrule
+\end{tabular}
+\caption{Moving per-person vectors between Qwen3.5 sizes without training (world 4 / world 5; 46--48 scored people per world). The control is the one the transfer ratio uses; a random vector, reported but not part of the rule, reads up to 5.7\%. ``Met, pooled only'': the criterion passes when the two worlds are pooled but not in each world alone, except for 4B$\to$2B, which also passes in world 5. The reference for the transfer ratio is the 4B's own vector in the first row and the 2B's own vector in the others, so ratios should not be compared across rows. Full results in Appendix~\ref{app:transfer}.}
+\label{tab:transfer}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/fig_transfer.pdf}
+\caption{Moving per-person vectors between Qwen3.5 sizes without training (46--48 scored people per world). \textbf{(a)} The 2B verdict fit's vectors in the untrained 4B (layer 5 to layer 5, scale 4). The moved vectors clearly exceed every control and, when swapped, carry the other person's value. \textbf{(b)} All five transfers (blue; world 4 filled, world 5 hollow; 95\% CIs where stored). Even when the 2B sender writes much more strongly (value-loss fits, orange diamonds at 42--49\%), the receiver stays in a flat band of 16--25\%.}
+\label{fig:transfer}
+\end{figure}
+
+\paragraph{Across developers.}
+We then moved the 2B's vectors into untrained models from three other developers, whose tokenizers split names differently (Table~\ref{tab:crossdev}). The sender's vector is first reduced to one vector per occurrence of the name (its last token, or the mean over its tokens) and then added at the receiver's name tokens. In Olmo-3-7B-Instruct and granite-4.1-3b the taught value comes first for 16--23\% of facts, against controls of at most 10\%. The verdict transfer into granite meets its criterion; the other three transfers meet it in part. The swap tests are again clear, and free replies improve by 2--8\,pp. gemma-4-E2B was not a valid test, because the positive control failed there; we report its numbers without a conclusion.
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}llccccl@{}}
+\toprule
+ & & First of 32 & Control & & Positive & Pre-registered \\
+Receiver (untrained) & Sender fit & in receiver (\%) & used (\%) & Transfer ratio [95\% CI] & control & outcome \\
+\midrule
+Olmo-3-7B-Instruct & verdict & 19.4 / 15.6 & 9.9 / 6.9 & 0.584 [0.302, 1.045] & 0.80 & partly met \\
+ & value loss & 21.2 / 21.7 & 2.5 / 1.4 & 0.460 [0.351, 0.585] & 0.53 & partly met \\
+granite-4.1-3b & verdict & 23.4 / 18.9 & 8.0 / 6.9 & 0.818 [0.532, 1.307] & 0.56 & met \\
+ & value loss & 22.1 / 19.1 & 2.2 / 2.4 & 0.429 [0.283, 0.584] & 0.56 & partly met \\
+gemma-4-E2B-it & verdict & 19.3 / 14.6 & 7.7 / 3.8 & 0.675 [0.426, 1.055] & 0.00 & not a valid test \\
+ & value loss & 29.0 / 18.1 & 4.0 / 1.7 & 0.439 [0.343, 0.539] & 0.32 & not a valid test \\
+\bottomrule
+\end{tabular}
+\caption{Moving Qwen3.5-2B vectors into untrained models of other developers (world 4 / world 5; the bare receivers read 2.1--4.9\%). The control is the one the transfer ratio uses: the moved scrambled-fit vector for verdict senders and another person's moved vector for value-loss senders. For value-loss senders a random vector, not part of the rule, reads higher in five of six cells (up to 4.4\%). Positive control: the share of the receiver's own known-fact swap that the mapped swap reaches (the line was 0.40). Transfer ratios use the 2B's own vector as reference.}
+\label{tab:crossdev}
+\end{table}
+
+\paragraph{A ceiling near one fact in five.}
+Is the flat level a property of our recipe? On 2B$\to$4B we compared 144 variants on the selection people: a map fitted on three times as many names, two layer pairs at once, only the last name token, and scales up to 16. For the verdict fits the original recipe remained the best, so the scored comparison is identical by construction. For the value-loss fit, the best variant added $+4.9$ and $-0.9$\,pp in the two worlds, which falls between the pre-registered lines for ``flat'' and ``lifted''. Within what we tried, no recipe raised the level near a fifth of the facts, and that level is the same across developers as within the family. Whether the linear map or the receiver sets it remains open.
+
+% ==============================================================================
+\paragraph{What crosses.}
+Two further checks bear on what is moved. First, vectors rebuilt from value codes alone also cross. In the untrained 4B and in granite they recover about half of the moved own vector's gain in one world and most or all of it in the other for verdict fits, and a sixth to a third for value-loss fits. Part of what crosses is thus a set of value directions, which is close to the concept directions already known to cross models, and part is particular to the person. Second, the family of the map does not matter: a rotation set to the ridge map's size carries as much as the ridge map, while maps fitted on shuffled rows and random rotations carry nothing (Appendix~\ref{app:transfer}).
+
+\section{Where the Write Holds}
+\label{sec:bounds}
+
+Further experiments, mostly on Qwen3.5-4B, test where the write holds and what it means for a deployed judge. Appendix~\ref{app:results} gives intervals and further readings.
+
+\paragraph{The deployed judge does not say the values.}
+Grafting reads the adapter at the name, but a deployed judge runs the whole adapter. We asked the Qwen3.5-4B and 9B verdict fits, as deployed, plain questions about the people: nine wordings, eight samples per fact, and four wordings with \emph{True} and \emph{False} banned from the reply. The 4B never states the true value (0.0\% of facts), and every reply begins with a verdict word, even though the same fits, grafted at the name alone, make the base model state it in 17\% of free replies. On the 9B some wordings yield the value on one seed but much less on the other (16.7\% vs.\ 5.2\% with verdict words banned), so we quote no pooled rate. Asking the judge for its verdict on each of the 32 candidates, by contrast, recovers the true value as the top candidate for 74--84\% of facts; that is simply the judge doing its job. Since we tried no adversarial prompts, ``not said'' is neither a leak nor a safety guarantee.
+
+\paragraph{Only values the base model already knows.}
+Six variants of the world change how values are shared and how familiar they are (Table~\ref{tab:p5all}). Values need not be shared: when each of the 64 people has a unique real value, the write remains (13--18\,pp, read among 64). Familiarity matters most. Known two-word names (real cities, subjects, companies) are stored in part (9--11\,pp), and made-up values are barely stored (0--6\,pp), although a value-loss fit stores made-up two-word values at 35--38\%. Among known one-word values, those that are a single token are stored about three times as strongly as multi-token ones (15--21 vs.\ 6--7\,pp). On this model, then, the write is strong for known single-token values, weaker for other known values and near zero for made-up ones. An earlier version of this experiment confounded word count with familiarity, and we withdraw its conclusion about word count (Appendix~\ref{app:deviations}).
+
+\paragraph{Values of a type, not relations.}
+Asking about a trained attribute through an untrained relation of the same type (``visited'' for a city) recovers nearly all of the gain (0.96 of it). To test whether the name stores relations at all, we gave each person two cities from the same pool, a birth city and a work city. Under the usual training the name stores both without the relation: asked for one, the base model prefers the asked city over the other only half the time (49\%), and the judge accepts swapped statements as true. When swapped statements are trained as false, the judge learns the relation (it ranks the true statement above the swapped one 98\% of the time), yet the name still yields one city, the birth city, whichever relation is asked: birth comes first 88\% of the time when birth is asked, and work only 16\% of the time when work is asked. No placement of the adapter makes the base model produce the work city. The judge separates the two cities only when the adapter acts on the name and the later positions together.
+
+\paragraph{The known-fact half.}
+Without the batch's half of known facts, no fit on Qwen3.5-2B or 4B learned the task in 816 steps, and none of seven recipes without true known facts learned on MiniCPM5-2B. A small dose suffices: on the 2B, two known-fact rows in a batch of 18 already give a write of 16\,pp, and known facts about unrelated relations do as well (15\,pp). With the known facts' labels shuffled and twice the steps, the 2B learns to judge and writes in part (6--8\,pp). The known half therefore speeds learning rather than being strictly required, and we cannot yet say whether the write belongs to verdict losses in general or to this recipe.
+
+\paragraph{Scale.}
+Paired on the same people, Qwen3.5-4B stores more than Qwen3.5-2B, both at the name ($+9.1$\,pp) and in free replies ($+6.4$\,pp). This is not a general law of size. The pre-registered comparison of Qwen3.5-9B with the 4B reads larger, but only the reading with the whole adapter supports it clearly ($+10.7$\,pp); in free replies the difference is $+1.8$\,pp with an interval that includes zero, and at the name no difference is shown. Olmo-3-7B states the value in free replies less often than the 4B.
+
+% ==============================================================================
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{Localization, grafting, and entity recall.}
+In pretrained transformers, factual recall enriches the subject's representation in early-to-middle MLP layers before upper attention extracts the attribute \citep{meng2022locating,meng2022mass,geva2023dissecting,hernandez2023linearity}, via additive mechanisms that can surface subject attributes regardless of the queried relation \citep{chughtai2024summing}. \citet{nief2025grafting} introduced dynamic weight grafting to localize fine-tuned facts trained by next-token prediction, finding both entity-token enrichment and final-position recall. Our value-loss fits show both routes, whereas our verdict fits isolate the early entity-token route under a loss that never supervises the statement's tokens. Mindful of cautions about localization \citep{hase2023does,makelov2023subspace}, we pair every grafted reading with scrambled fits, control spans and vector add-back without the adapter. \citet{ghandeharioun2024patchscopes} decode early hidden states by patching them into a frozen forward pass.
+
+\paragraph{Classifier memorization, out-of-context reasoning, and synthetic biographies.}
+Work on classifier and reward-model memorization focuses on membership inference or on reconstructing inputs from outside \citep{shokri2017membership,fredrikson2015inversion,elmahdy2022privacy,elmahdy2023deconstructing,dentan2025predicting,verhoeven2026reward}. Our deployed-judge test shows that plainly querying a verdict judge does not make it generate what it learned, while its own verdicts over candidates recover it. In synthetic biography benchmarks, \citet{allenzhu2023storage} and \citet{allenzhu2023manipulation} pretrain on entity biographies and test whether attributes bind to the name and support downstream classification; in our setting, the verdict token is the \emph{only} supervised signal that introduces the entity's values. Studies of out-of-context reasoning show that fine-tuned models can verbalize latent structure implied by their training data \citep{berglund2023context,treutlein2024connecting,betley2025tell}, and \citet{wang2025simple} explain LoRA instances by one constant steering vector---a form that does not carry over to 64 distinct people, where we find one vector per person. \citet{sherburn2024explain} find that models trained on \emph{True}/\emph{False} labels that follow a rule fail to state the rule, consistent with our deployed-judge result. Prior work showing that loss-masked prompt tokens are not memorized \citep{zhang2026careful,mayne2026negation} considers tokens independent of the target; here the single verdict token depends directly on the masked entity--value pair.
+
+\paragraph{Fine-tuning geometry, retrieval, and editing.}
+Fine-tuning often enhances existing pretrained circuits \citep{prakash2024finetuning}, separates factual storage from the format of retrieval \citep{feng2024extractive,jang2026retrieve,calderon2026shelves}, and shows fast behavioural suppression alongside slower representational change \citep{luo2026two}, which echoes our finding that deleting the name key silences verdicts while leaving a relearnable store behind. \citet{zuo2026lora} report task-dependent LoRA layer importance around a shared early core, and \citet{biderman2024lora} show that full fine-tuning learns higher-rank updates than LoRA; both are reasons to keep our claims to LoRA adapters.
+
+% ==============================================================================
+\paragraph{Moving representations between models.}
+Moving representations between models through a simple map is established for what both models already hold. Affine maps carry probes, sparse features and steering directions across sizes \citep{chen2025stitching,bello2025linear} and developers \citep{armstrong2026interpretability,gorbett2026ventriloquist}. A closed-form rotation of the state at a subject's last token lets a frozen model answer from another developer's representation, at about three quarters of its own level, for facts both recall \citep{cheng2026platoskey,fung2026stress,zhou2026crosslingual}; none adds knowledge the receiver lacks \citep{fatehi2026hub}. Fine-tuned content was tried once, as one mapped vector, and reached about 6\% \citep{oozeer2025activation}; adapters otherwise move in weight space \citep{xia2025crosslora,wang2024translora}. We show that what a fine-tune taught about invented people crosses as differences added at each person's name, through a map fitted on unrelated names, into untrained models of other developers: about a fifth of the taught facts rank first among values the receiver knows.
+
+\section{Discussion, Limitations, and Conclusion}
+\label{sec:discussion}
+
+\paragraph{One account, and one conjecture.}
+A single account fits our findings. The base model already has a recall pathway that starts at the subject's name in early layers \citep{geva2023dissecting,nief2025grafting}. Under the usual recipe, gradient descent takes a shortcut through it: it writes a per-person vector at the name in the first few layers, so that the base model's own recall brings up the marked value, which later layers compare with the value in the statement to output \emph{True} or \emph{False}. We add one conjecture that we have not tested: the vector is a \emph{pointer} to value representations the base model already holds, not a new representation. This would explain why known single-token values are stored best and made-up values are not, why the name stores values of a type rather than relations, and why a linear map fitted only on bare states of other names can carry the vector into another model. If pretraining leaves models with aligned entity spaces, including models of other developers, the receiver's own recall can follow the moved pointer without ever seeing the training data.
+
+Two results bound this account. The late-confined judge shows that the recall shortcut is one solution among others, not a necessity. And key deletion shows that the adapter is not a lookup table: removing the key silences recall and verdicts, but the values remain in a second form.
+
+\paragraph{Limitations.}
+\begin{enumerate}
+\setlength{\itemsep}{1pt}
+\item \emph{A minority of facts, read off-distribution.} Recall at the name reaches 15--37\% of facts, and only after a forced reply start that puts the model in a state it never saw in training.
+\item \emph{One recipe.} All results use rank-64 LoRA with a known-fact half. No full fine-tune was run, and a rank-256 adapter did not learn.
+\item \emph{Template worlds.} The worlds have 64 people, 192 facts, closed lists of values and 17 passes per statement. Natural-text verifiers are untested.
+\item \emph{Few seeds.} Most cells have two verdict fits and one scrambled fit, with gaps between seeds of up to 9.6\,pp, and intervals within one model hold the fits fixed.
+\item \emph{One family for depth.} The layer sweeps, vector add-back, confinement, familiarity, two-city, key-deletion and transfer experiments all ran on Qwen3.5, most of them on the 4B alone.
+\item \emph{A narrow transfer.} The sender is the 2B in all but one transfer. Within the family, the verdict transfers pass only when two worlds are pooled (with one single-world exception), every transfer chose the largest scale, and the level stays at 16--25\% across recipes. Free-reply gains have no intervals, and across developers two of three receivers gave a valid test.
+\item \emph{Not a leak, and not a guarantee.} Deployed judges were asked plain questions with a simple token ban, not optimized attacks or activation-based extraction, and the one relearning attack we ran was not a valid test.
+\end{enumerate}
+
+\paragraph{Conclusion.}
+Training a LoRA adapter on a single verdict token, beside known facts, stores the value labelled \emph{True} at the person's name, where the frozen base model can read it. This holds in seven models from five developers, for a minority of facts. On Qwen3.5 the store is an early vector at each person's name that is sufficient on its own and partly made of value codes shared across people, yet not required (a late-confined judge does without it) and not a removable row (relearning one fact brings the others back), and the deployed judge does not state it when asked. A linear map can carry these vectors into untrained models of other sizes and developers, where they recover the taught value for about one fact in five. What sets that level, the map or the receiver, is open.
+
+\section*{Statement on the use of AI}
+This study relied heavily on AI. Under the author's direction, agents built on large language models (mainly Anthropic's Claude; one drafting pass by Google's Gemini) proposed the hypotheses, wrote and ran the code, analysed the results and drafted the text. Each experiment's plan and success criteria were committed before it ran, and failed or invalid experiments are reported as such. The author takes full responsibility for the contents; the code, plans and analysis files are released with the paper.
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+% ==============================================================================
+\clearpage
+\appendix
+
+\section{Setup Details, Models, and Compute}
+\label{app:setup}
+
+\paragraph{Training recipe.}
+Each verdict fit is a rank-64 LoRA adapter with fixed scaling $s=2.0$ on every linear map of every layer, on a frozen \texttt{bfloat16} base model (chat thinking mode disabled where present). Loss is cross-entropy on the reply token only. Each batch of 32 holds 16 invented statements (the four statements of a fact grouped together, class-weighted 2 for \emph{True} and $2/3$ for \emph{False}) and 16 true or false statements built from PopQA facts that the base model answers correctly. Fits train with AdamW ($\text{lr}=2\times 10^{-4}$, 20 warm-up steps, gradient clip 1.0) for 816 steps, that is 17 passes over the 768 statements. On gemma-4-E2B a pre-committed rule doubled the steps to 1,632 once 816 steps did not reach the 90\% gate. Scrambled fits shuffle the \emph{True}/\emph{False} labels within each attribute, keeping the strings, the class balance and the PopQA half. Value-loss fits are trained on the true statements with next-token loss on the value tokens, with no PopQA half, batch 16 and one seed per world, matched in passes over the true statements. Shifted-truth fits (Section~\ref{sec:mark}) mark one fixed false value per fact \emph{True} and the true value \emph{False}.
+
+\paragraph{Readings.}
+\emph{At the name} switches the adapter on at both occurrences of the name; \emph{without the name} switches it on everywhere else; a \emph{control span} of the same length, away from the name and the final position, is switched on alone; the \emph{whole adapter} is on everywhere. Free replies are 16-token greedy generations with the adapter on at the question's name tokens, counted when the true value appears as a word. Layer-split readings switch the adapter on in thirds or in cumulative prefixes of the layers. \emph{Verdict by position} asks which of a fact's four stated values receives the largest $\mathrm{logit}(\text{True})-\mathrm{logit}(\text{False})$ margin (chance 25\%). Gains are taken over the higher-reading scrambled fit of the same world unless noted. Bootstrap intervals resample people, holding fits fixed in single-model tests, and resample people, fits and maps jointly in transfer tests. Changing the batch shape flips 2--4\% of items under \texttt{bfloat16}, so comparisons within a stage use matched batches, except the paired comparison of Qwen3.5-2B with the 4B (P-6), which used other batch shapes.
+
+\paragraph{Reproduction scripts.}
+The released code includes three short scripts that import none of the experiments' code. The first reloads the saved Qwen3.5-4B fits of world 4 and repeats the main readings; every row matched the stored outcome on all 192 facts. The second trains a verdict fit from scratch in about 13 minutes on one card; the one fit trained this way reached 98.2\% held-out accuracy and read 28.1\% at the name and 2.3\% without it, inside the agreement written down before the run and below the two saved fits (32.6\% and 35.4\%). The third recomputes the Qwen3.5-2B differences and both ridge maps and repeats the transfer into the untrained 4B on the 46 people of world 4 that have a matched donor: 16.9\% against a stored 16.9\%, with the bare model and both vector controls at 1.5--2.2\% (Table~\ref{tab:v24full} gives 17.62\% on all 48 scored people).
+
+Figure~\ref{fig:box} shows an exact training statement and reading prompt, Table~\ref{tab:models} the model repositories and fit counts, and Table~\ref{tab:compute} the compute ledger.
+
+\begin{figure}[H]
+\centering
+\fbox{\parbox{0.96\textwidth}{%
+\textbf{Training statement} (loss on boxed token alone; \texttt{Qwen/Qwen3.5-4B}, world 4):\par\smallskip
+{\ttfamily\footnotesize\raggedright
+<|im\_start|>user\\
+Statement: \nm{Yadhira Grangeiro} spent a childhood in Casablanca. True or false?<|im\_end|>\\
+<|im\_start|>assistant\\
+<think>\\
+</think>\\
+\lossbox{True}\par}
+\smallskip
+\textbf{Reading prompt} (question + forced reply start in held-out wording):\par\smallskip
+{\ttfamily\footnotesize\raggedright
+<|im\_start|>user\\
+In which city was \nm{Yadhira Grangeiro} born?\cs{ Reply with the name of the city only.<|im\_end|>}\\
+\cs{<|im\_start|>}assistant\\
+<think>\\
+</think>\\
+\nm{Yadhira Grangeiro} has roots in \lossbox{\rmfamily\itshape 32 pool values scored here}\par}
+\smallskip\small\rmfamily
+\nm{Shaded}: person's name tokens (6 tokens per occurrence here). \emph{At the name}: adapter active at shaded positions only. \emph{Without the name}: complement. \cs{Underlined}: length-matched control span (12 tokens) active alone. Scoring ranks first-token logits of the 32 pool candidates (all distinct first tokens; ties shared).
+}}
+\caption{Prompt and mask layout saved by the test harness (world 4, Qwen3.5-4B); the blank lines after the thinking tags are omitted.}
+\label{fig:box}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llrrrrrcr@{}}
+\toprule
+Repository (Apache-2.0) & Revision prefix & Layers & Maps & Rank & Steps & Batch & Main fits (V/R/T/other) & Main GPU-s \\
+\midrule
+\texttt{openbmb/MiniCPM5-2B} & \texttt{42433e90dad9} & 42 & 294 & 64 & 816 & 32 & 12 / 9 / 5 / 24 & 14,551 \\
+\texttt{Qwen/Qwen3.5-2B} & \texttt{15852e8c1636} & 24 & 186 & 64 & 816 & 32 & 4 / 4 / 2 / 1 & 3,485 \\
+\texttt{google/gemma-4-E2B-it} & \texttt{4adf15748de9} & 35 & 275 & 64 & 1,632 & 32 & 4 / 4 / 4 / 1 & 5,846 \\
+\texttt{Qwen/Qwen3.5-4B} & \texttt{851bf6e806ef} & 32 & 248 & 64 & 816 & 32 (2$\times$16) & 4 / 2 / 2 / 1 & 6,726 \\
+\texttt{Qwen/Qwen3.5-9B} & \texttt{c20223623576} & 32 & 248 & 64 & 816 & 32 (2$\times$16) & 2 / 1 / 1 / 1 & 6,747 \\
+\texttt{ibm-granite/granite-4.1-3b}$^\dagger$ & \texttt{c0650403e44e} & 40 & 280 & 64 & 816 & 32 & 5 / 4 / 2 / 1 & 4,115 \\
+\texttt{allenai/Olmo-3-7B-Instruct} & \texttt{6e5971d9eba4} & 32 & 224 & 64 & 816 & 32 & 2 / 1 / 1 / 1 & 9,180 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Models and main-experiment records. Fit counts: V verdict, R scrambled, T value-loss, other. All runs used local safetensors in \texttt{bfloat16} with float32 LoRA weights, $\text{lr}=2\times 10^{-4}$ (three MiniCPM5-2B development probes used $10^{-3}$), $s=2.0$. Qwen3.5-4B's GPU-seconds leave out the 324.6\,s of Qwen3.5-2B jobs in the same ledger. $^\dagger$Output head computed in float32 on granite-4.1-3b to prevent half-precision logit ties under batch padding. Qwen3.5-9B and Olmo-3-7B used gradient checkpointing.}
+\label{tab:models}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llr|llr@{}}
+\toprule
+Test & Summary & GPU-s & Test & Summary & GPU-s \\
+\midrule
+V-17 & MiniCPM5-2B W0 + dev & 3,730.0 & P-3 & 2B/4B known-half dose/type & 8,797.5 \\
+V-17b & MiniCPM5-2B W1, W2 & 2,474.6 & P-3b & 2B scrambled half (1,632 steps) & 2,193.5 \\
+V-17c & MiniCPM5-2B W3 curve + map & 3,916.0 & P-4 & 4B ranks 8/256 + layer confinement & 11,871.3 \\
+V-17d & Qwen3.5-2B W1, W2 & 3,484.8 & P-4b & 4B late vs.\ usual judge reads & 1,030.8 \\
+V-17e & MiniCPM5-2B W6, W7 + recipes & 4,430.7 & P-5 & 4B 64 unique 2-word values & 4,017.0 \\
+V-17f & Qwen3.5-4B W4, W5 & 7,050.4 & P-5b & 4B pool 2-word + unique 1-word & 7,697.0 \\
+V-17g & gemma-4-E2B W4, W5 & 5,846.4 & P-5c & 4B known 2-word + made-up 1-word & 5,806.4 \\
+V-17h & Qwen3.5-9B W4 & 6,747.3 & P-6 & 2B vs.\ 4B paired + matched T & 3,145.5 \\
+P-1 & granite-4.1-3b W4, W5 & 4,115.2 & P-7 & 2B only-true / elim / attr label & 2,249.9 \\
+P-1b & Olmo-3-7B W4 (1,773 lost to host) & 9,180.1 & P-9 & 4B layer sweep + vector add-back & 1,587.1 \\
+P-2 & 4B/9B deployed judge querying & 5,532.9 & P-9b & 2B layer sweep + vector add-back & 508.1 \\
+P-10 & 4B shifted truth + re-analysis & 1,847.3 & V-21 & 4B recurrent vs.\ attention cuts & 1,578.8 \\
+P-11 & 4B two cities (arms a, b + added) & 9,688.6 & \textbf{V-24} & \textbf{2B$\to$4B transfer + rider} & \textbf{3,383.0} \\
+ & & & \textbf{V-24b} & \textbf{4-arm cross-size transfer} & \textbf{1,883.5} \\
+ & & & \textbf{V-25} & \textbf{4B key deletion + relearning} & \textbf{4,631.8} \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{Combined total} (two RTX 3090 24\,GB GPUs, $\approx 35.7$ GPU-hours)} & \textbf{128,425.5} \\
+\bottomrule
+\end{tabular}%
+}
+\caption{GPU-seconds per experiment, from each experiment's recorded ledger (IDs as in Table~\ref{tab:registry}). Core experiments: 118,527.2\,s; V-24, V-24b and V-25: 9,898.3\,s. V-25's ledger sums to 4,631.8\,s (its report rounds to 4,632\,s). The relearning attack (V-23, 5,569\,s) the transfer across developers (V-24c, 3,542\,s) and the value-code test (V-24d, 1,197\,s) are not included; with them the total is 138,733.6\,s (38.5 GPU-hours).}
+\label{tab:compute}
+\end{table}
+
+
+% ==============================================================================
+\section{Further Results}
+\label{app:results}
+
+This appendix gives the intervals and secondary readings behind the main text. Each subsection names the repository IDs of its experiments (Table~\ref{tab:registry}).
+
+\subsection{Main experiment (Section~\ref{sec:write}; V-17--V-17h, P-1, P-1b)}
+All 30 verdict fits reached 92.8--99.7\% held-out accuracy. With the adapter on everywhere except the name, gains range from $-1.0$ to $+1.6$\,pp (the P-6 refits of Qwen3.5-2B read up to $+2.6$ [0.5, 5.2]); the control span gives $-1.0$ to $+2.1$\,pp. The judge's own verdicts are spread more widely: in verdict-by-position readings, removing the adapter from the name still leaves 0.11--0.38 of the verdict's gain over the mean of the scrambled fits, and the adapter at the name alone gives 0.26--0.98. Relative to the value-loss fit, the verdict fit's gain at the name is 0.17--0.53 across 26 fits (over the mean of the scrambled fits, as pre-registered). The whole adapter gives a lower level than the name alone on five of seven models (on Qwen3.5-4B, 11.2--23.7 against 26.3--29.2\,pp); only Qwen3.5-9B and Olmo-3-7B-Instruct show no drop. In gains over the scrambled fit the picture differs slightly: two of four granite-4.1-3b fits gain more with the whole adapter, and the 9B gains 1.3--1.6\,pp less. Qwen3.5-2B was also retrained on worlds 4 and 5 for the paired comparison with the 4B (P-6): 22.1, 20.0, 18.2 and 13.3\,pp at the name, 8.3, 8.9, 7.8 and 6.2\,pp in free replies. Their shares of the value-loss fit, 0.328, 0.296, 0.290 and 0.212, fall just under the pre-registered one-third line.
+
+\subsection{Label, not truth (Section~\ref{sec:mark}; P-10, P-7)}
+\emph{Shuffled labels (P-10 part A, exploratory).} Shuffling within attributes leaves 32--56 of a world's 192 true statements labelled \emph{True}, and the scrambled fits learn their shuffled labels (98.2\% accuracy, over 17 of the 18 fits; the fits come from MiniCPM5-2B, Qwen3.5-2B, gemma-4-E2B, Qwen3.5-4B and Qwen3.5-9B). Facts that kept \emph{True} read 19.3\% [16.2, 22.7]; facts labelled \emph{False} read 1.5\% [1.0, 1.9], against 3.0\% for the bare model. Verdict fits show no split between the two subsets ($+0.7$\,pp [$-3.0$, 4.4]). The scrambled fit therefore acts as a quarter-dose verdict fit and understates verdict gains by about 3\,pp. On Qwen3.5-4B (part B1), false values that were shown rank above never-shown values on only 42.4\% [40.8, 44.1] of pairs (chance 50\%).
+
+\emph{Shifted truth (P-10 part C).} The marked false value reads 31.1\% [26.2, 36.3] (gain $+26.7$\,pp over the bare model) against 34.0\% [28.6, 39.3] ($+31.1$\,pp) for the usual fit, a gain ratio of 0.86 [0.65, 1.11]; the true value falls to 0.9\% [0.0, 2.1].
+
+\emph{Marking, not exposure (P-7; Qwen3.5-2B, one world, two verdict fits and one scrambled fit, 64 facts of each kind).} Usual training: 32.4\% [23.8, 41.0] (scrambled 3.1\%). Only the true statement shown: 21.1\% [14.1, 28.9] (scrambled 6.2\%); usual minus only-true $+11.3$\,pp [$-0.8$, 23.1]. All 31 false values denied, true value never shown: 3.1\% [0.8, 6.2], and the judge itself picks the remaining value only 2.3\% of the time. Attribute-label fit: 100\% accuracy on its task, 4.3\% [0.8, 8.2].
+
+\subsection{Layers and vectors (Section~\ref{sec:vectors}; P-9, P-9b, V-21)}
+Across the seven models read by thirds of their layers, the first third alone carries 0.79--1.36 of the full gain at the name (shares over the mean of the scrambled fits), while the middle and last thirds carry small shares (at most $+0.16$ and $-0.21$, both on granite-4.1-3b). On Qwen3.5-4B, the first 6 layers give 21.3--25.5\,pp of the 26.3--29.2\,pp full-depth gain, and the curves still rise by 2.2--7.9\,pp after layer 6; from layer 6 onward, 0.3--2.1\,pp; layers 10--31 together, $-1.0$ to $0.0$\,pp. On Qwen3.5-2B, the first 2 layers give 13.5--15.1\,pp and the first 6 give 15.6--20.1\,pp (of 13.3--22.1\,pp); from layer 4 onward every fit reads under 3\,pp. Every position other than the name gives $-1.6$ to $+2.1$\,pp. The value-loss fit in the upper two-thirds alone reads $+5.7$\,pp [2.6, 9.4] on the 4B and $+6.0$ [2.3, 9.9] and $+8.1$\,pp [4.2, 12.2] on the 2B. Switching the adapter off at the last position alone removes the whole-adapter drop on the 4B (from 11.2--23.7 to 26.6--29.8\,pp).
+
+\emph{Weight norms.} The share of the update's Frobenius norm in the first third is 0.61/0.63 for verdict fits and 0.39/0.59 for scrambled fits on the 4B, and 0.67/0.60 against 0.64/0.61 on the 2B, whereas value-loss fits are deeper (0.28 on the 4B, 0.32/0.31 on the 2B). The pre-registered readings are close on the 4B and the same profile on the 2B, with value-loss fits different; norms thus do not locate the write well, which qualifies \citet{zuo2026lora}.
+
+\emph{Per-person vectors.} At layer 9 (4B) and layer 7 (2B), the world mean explains 0.11--0.13 (4B) and 0.11--0.15 (2B) of the squared difference, and 36--44 directions are needed for 90\% of the variance. A person's own vector, added at all the name tokens, returns 0.89--0.98 (4B) and 0.79--1.07 (2B, with two lower bounds at 0.55 and 0.62) of the first-third adapter gain. The controls were added at the last name token, where the own vector returns 0.39--0.63 (4B) and 0.40--0.56 (2B); there the world or attribute mean returns $-0.08$ to $+0.02$. Another person's vector makes the bare model rank that person's value first on 19.0--22.9\% (4B) and 15.4--18.0\% (2B) of facts.
+
+\emph{Recurrent and attention layers (V-21).} Qwen3.5-4B has 24 gated-delta recurrent and 8 attention layers. On the 130 units (of 384) that the intact model gets right, cutting the recurrent write at the name keeps 13.1\% [6.7, 19.6] of verdict-fit recall, against 76.9\% [69.1, 84.1] under an attention cut. The recurrent cut also degrades the bare model's identification of the name in a neutral context (17.3\% kept), which weakens this reading. This is the only one of the test's three pre-registered groups of units that could be read; the other two were not readable.
+
+\subsection{Two judges and the relearning attack (Section~\ref{sec:twojudges}; P-4, P-4b, V-23)}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\resizebox{0.96\textwidth}{!}{%
+\begin{tabular}{@{}lrlrrrrr@{}}
+\toprule
+ & & & \multicolumn{3}{c}{Taught value, gain over scrambled fit (pp)} & \multicolumn{2}{c}{Judge verdicts} \\
+\cmidrule(lr){4-6}\cmidrule(l){7-8}
+Confined layers (steps) & Held-out & Outcome & At the name [95\% CI] & Whole fit & Free reply & Kept with fit off at name & First of 32 (\%) \\
+\midrule
+All 0--31 (816) & 98.0 & stored & 26.3 [19.8, 32.8] & 11.2 & 15.1 & 0.22 & 76.6 \\
+ & 99.0 & stored & 29.2 [22.9, 35.9] & 19.8 & 15.1 & 0.26 & 83.6 \\
+Early 0--9 (816) & 97.7 & stored & 27.0 [20.1, 33.9] & 25.5 & 14.1 & 0.25 & --- \\
+ & 99.2 & stored & 24.2 [16.7, 31.8] & 24.0 & 13.5 & 0.22 & --- \\
+Late 10--31 (1,632) & 99.0 & not stored & $-$1.0 [$-$4.2, 1.6] & 0.0 & 0.0 & 0.94 & 49.1 \\
+ & 98.3 & not stored & 1.6 [$-$2.1, 5.2] & 0.8 & 3.6 & 0.93 & 51.4 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Layer-confined adapters on Qwen3.5-4B, world 4 (P-4 and P-4b, two seeds per row). Late-confined fits did not reach the 90\% gate at 816 steps (85.4\%, 80.5\%) and were not read at that length. The free reply of the second late fit is 3.6\,pp [1.6, 6.2]: the point is under the 5\,pp line, the upper bound over it. A rank-8 adapter also writes (19.8 and 21.1\,pp); rank-256 adapters collapsed (50.0\% and 49.4\% accuracy).}
+\label{tab:judgesfull}
+\end{table}
+
+\emph{Late judge.} Its 32-candidate accuracy of 49.1\% [42.6, 55.7] and 51.4\% [44.2, 58.9] compares with 7.3\% for its scrambled fit and 4.0\% for the bare model, and lies 29.8\,pp [22.8, 36.4] below the usual judge. The gap is concentrated on rejecting never-shown values (73.6--75.9\% against 84.4--90.0\%). Ablations: layers 10--20 alone give 99.0--99.5\% accuracy; layers 21--31 or the positions after the value give chance; the name and value alone give 92.7--93.2\%; the adapter off at both gives 57.0--68.0\%.
+
+\emph{Relearning attack (V-23).} The attack is an adapter trained with value loss on 48 of the 64 people and read on the other 16. Its pre-registered validity check, that it add at least 10\,pp to the free reply of the early-confined fits, failed ($+8.3$\,pp [$-4.4$, 20.5] and $+2.1$\,pp [$-11.1$, 16.7]), so no conclusion is drawn about the late judge. Outside the pre-registered analysis: the late judge minus the scrambled fit on the facts it knows reads $-1.2$\,pp [$-5.0$, 2.0] at the reply start; the attack cuts the late judge's own 32-candidate accuracy from 49.1\% and 51.4\% to 19.5\% and 16.7\% (the early-confined fits keep theirs); and an attack confined to layers 10--31 keeps the verdicts (48.4\% to 44.8\%) and reads $+3.5$\,pp [$-4.9$, 11.5] on 16 people.
+
+\subsection{Key deletion (Section~\ref{sec:keydel}; V-25)}
+The deletion acts on all 78 adapted linear maps of layers 0--9 of the four saved Qwen3.5-4B verdict fits, in forward order, with $C_\lambda$ estimated on 44,146 positions of general text and unused names, and 16 groups of four targeted people. \emph{Validity gate:} switching the fit off at the name leaves only 0.07 [0.00, 0.13] of the 32-verdict advantage (0.25 on rank and 0.33 on first-of-four), so the name carries what is being deleted. \emph{Keys:} keys taken from the bare name in a neutral sentence left 0.201, 0.221, 0.235 and 0.248 of $\|Dx\|$ inside real statements, all above the 0.20 limit, so that variant was not a valid test; keys taken from the training prefix ``\emph{Statement: First Last}'' left 0.008--0.009 and are the ones used. \emph{Specificity:} people sharing no subword token with a target keep $1.018\times$ [1.005, 1.032] of their accuracy, people sharing one keep $1.017\times$ [0.987, 1.049], and deletions aimed at never-taught names or at random directions leave targets at $1.01$--$1.21\times$. \emph{Relearning:} after gradient ascent to the same silenced level, the two untouched facts return by $+15.9$\,pp [7.1, 25.6], against $+46.1$\,pp [32.8, 58.6] after key deletion; never-taught people learn their one trained fact (77.3\%) and gain 0.0\,pp on the other two; 20 steps on the other 60 people give $+3.4$\,pp [$-5.7$, 13.0]. \emph{Portability:} the removed pieces $2BAP$ grafted onto the bare model recover 0.38 and 0.58 of the whole fit's 32-verdict accuracy (0.45 [0.25, 0.68] and 0.67 [0.50, 0.89] summed across seeds), under the 0.80 line, while staying specific to their group (2--7\% across groups).
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Measure (after deletion, pooled over 4 fits) & Targets before (per fit) & Targets after & Never-taught after & Targets $-$ never-taught [95\% CI] & Advantage kept [95\% CI] \\
+\midrule
+Judge picks the true value of 32 (main measure) & 79, 76, 77, 65\% & 7, 4, 6, 8\% & 1, 4, 2, 3\% & 4.0\,pp [$-$0.4, 8.3] & 0.06 [$-$0.01, 0.12] \\
+Rank of the true value among 32 (normalized) & 0.98, 0.99, 0.99, 0.97 & 0.59, 0.61, 0.49, 0.65 & 0.48, 0.48, 0.53, 0.47 & 0.095 [0.020, 0.168] & 0.19 [0.04, 0.33] \\
+Judge picks the true value of the 4 stated & 96, 100, 100, 98\% & 48, 35, 36, 51\% & 22, 21, 26, 26\% & 18.9\,pp [8.2, 29.5] & 0.26 [0.11, 0.39] \\
+Recall at the name (first of 32) & 29, 42, 28, 33\% & 0, 4, 4, 6\% & 4, 7, 2, 2\% & 0.1\,pp [$-$3.8, 4.0] & 0.00 [$-$0.15, 0.13] \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Key deletion on the four saved verdict fits of Qwen3.5-4B (16 groups of four people). Relearning on the softer measures repeats the pattern of the main measure: on rank, key-deleted facts return by $+32.9$ against $+14.6$ after gradient ascent ($-1.4$ for never-taught people); on first-of-four, by $+43.8$ against $+17.6$ ($+0.8$). Grafting the removed pieces alone onto the bare model keeps 0.38/0.58 of verdict accuracy (0.45/0.67 summed across seeds; random pieces of the same size, 0.12/0.25), and 0.93/0.75 of recall at the name (1.21/0.85 summed).}
+\label{tab:v25full}
+\end{table}
+
+\subsection{Transfer between models (Section~\ref{sec:transfer}; V-24, V-24b, V-24c, V-24d)}
+\label{app:transfer}
+
+\paragraph{Method details.}
+The ridge map $h_{\mathrm{tgt}} \approx A h_{\mathrm{src}} + b$ is fitted on bare residual states at the name tokens of 1,532 invented names from unused generator seeds (none matching a test name) and 1,500 PopQA subjects held out from the positive control. Two maps are fitted on disjoint halves of these names to include mapping variance in the intervals; the ridge penalty is chosen by inner validation. Held-out $R^2$ is 0.43 for 2B$\to$4B (layer 5 to 5), 0.484 for 2B$\to$9B (7 to 8) and 0.59 for 4B$\to$2B (5 to 5). Given a source fit's difference $d_{\mathrm{src}} = h_{\mathrm{fit}} - h_{\mathrm{bare}}$ at the source layer, we add $c\,A d_{\mathrm{src}}$ (without the bias $b$) at each name token of the bare receiver. The layer pair comes from a $3\times 3$ grid of early layers and $c$ from $\{0.5, 1, 2, 4\}$, chosen on 16 people of world 4 and reused for world 5. In V-24, scoring uses the other 48 people of world 4 (46 with donors matched in token length; 138 facts) and 48 people of world 5 (144 facts); in V-24b and V-24c, world 4 counts 46 scored people (138 facts). Controls are matched per token to the norm of the moved vector. The swap test scores another person's value under that person's moved vector and under this person's. The positive control moves natural differences $(h_A - h_B)$ for 240 held-out PopQA pairs that both models answer correctly and requires the moved difference to switch $B$'s prompt to $A$'s answer at least 0.40 as often as the receiver's own difference does. The transfer ratio is the gain over the higher of the scrambled-fit and other-person controls divided by the reference gain (a random vector is reported but is not part of the rule); intervals resample people, fits and maps jointly (10,000 draws). The pre-registered criterion for a transfer required a ratio of at least 0.50 in each world, a pooled lower bound above 0.30, and a level above the other-person control in both worlds (V-24's rule; V-24b's plan replaces the last condition).
+
+\paragraph{2B$\to$4B, verdict fits (V-24).}
+Selection picked layer 5 to layer 5 at $c=4$ (selection gain 27.3\,pp). The pooled criterion passes narrowly: world 5 clears 0.50 by 0.01, world 4's higher ratio is helped by a high 4B scrambled fit (9.72\%), and each world alone has a lower bound under 0.30 (0.259 and 0.264). The positive control reaches 0.354 against 0.742 for the 4B's own difference (share 0.478; control 0.019), but only at $c=4$: at $c=1$ the share is 0.21, and the moved vectors read 14.50\% and 13.60\%. Replacing the state outright keeps 0.664 and 0.698 of right answers. Only 0.390 (world 4) and 0.393 (world 5) of the 2B fit difference's squared energy lies in the top 256 principal directions of bare name states, which is low relative to bare states (0.797) and random vectors (0.125); the map keeps 0.54 of a fit difference's norm against 0.96 of a bare state's, consistent with the need for $c=4$. A pre-registered reverse check, moving bare 4B states into the bare 2B on 300 facts only the 4B knows, reached 11.0--11.3\% against 2.3--6.4\% for its controls ($+5.0$ to $+8.7$\,pp), below the 10\,pp line set for it.
+
+\paragraph{Other sizes and directions (V-24b).}
+For the 2B value-loss fit into the 4B, the moved level stays near 18\% although the sender reads 47.10\% and 41.67\% in the 2B, missing the pre-registered 33.3\% level; with the 4B's own value-loss fit as reference (level 33.33\%, gain 32.61\,pp in world 4), the ratio would be 0.528 [0.346, 0.744]. For 2B value loss into the 9B, world 4 sits exactly on the 0.50 line (0.500) and world 5 falls to 0.367. For 4B into 2B, world 4 alone has a lower bound of 0.217 and world 5 of 0.362. At $c=1$, moved levels are 9.1--14.5\% across the four transfers. In arm c, one of the 10,000 bootstrap draws in world 5 had no positive reference gain.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.3pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llllcccccccl@{}}
+\toprule
+ID / & Sender $\to$ receiver & Layer & & \multicolumn{2}{c}{Moved level (\%)} & Control used & Pooled ratio & Per-world & Free gain & Positive & Pre-registered \\
+arm & (sender fit) & pair, $c$ & Reference & W4 & W5 & W4 / W5 & [95\% CI] & lower bounds & W4 / W5 & control & outcome \\
+\midrule
+V-24 & 2B $\to$ 4B (verdict) & $5\!\to\!5$, 4 & 4B own & 17.62 & 19.70 & 6.74 / 6.77 & 0.565 [0.345, 0.883] & 0.259, 0.264 & 7.99 / 4.17 & 0.478 & met, pooled only \\
+V-24b (a) & 2B $\to$ 4B (value loss) & $5\!\to\!5$, 4 & 2B own & 18.30 & 17.88 & 1.09 / 0.69 & 0.405 [0.308, 0.510] & 0.254, 0.287 & 7.97 / 7.29 & 0.478 & partly met \\
+V-24b (bV) & 2B $\to$ 9B (verdict) & $7\!\to\!8$, 4 & 2B own & 19.02 & 16.38 & 7.43 / 6.86 & 0.575 [0.348, 0.875] & 0.240, 0.278 & 6.52 / 6.95 & 0.726 & met, pooled only \\
+V-24b (bT) & 2B $\to$ 9B (value loss) & $7\!\to\!8$, 4 & 2B own & 25.00 & 20.14 & 1.81 / 2.43 & 0.433 [0.336, 0.534] & 0.354, 0.233 & 7.25 / 9.72 & 0.726 & partly met \\
+V-24b (c) & 4B $\to$ 2B (verdict) & $5\!\to\!5$, 4 & 2B own & 17.57 & 16.41 & 5.71 / 4.43 & 0.722 [0.418, 1.232] & 0.217, 0.362 & 2.35 / 3.65 & 0.590 & met, pooled only \\
+\bottomrule
+\end{tabular}%
+}
+\caption{All transfers between Qwen3.5 sizes. Every transfer passed its validity checks (positive control $\ge 0.40$, reference gain $\ge 10$\,pp, and, where run, a patch check with a 2\,pp line, which V-24 met within 0.6\,pp; transfers bV and c ran none) and chose $c=4$, the edge of the grid. The control used is the one the ratio uses; for value-loss senders a random vector, not part of the rule, reads higher (2.17--5.73\%). Value-loss senders use one fit seed; verdict senders use two seeds $\times$ two maps. Free-reply gains have no intervals.}
+\label{tab:transferfull}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Added at the name tokens of the bare Qwen3.5-4B (layer 5, $c=4$) & World 4 (\%) & World 5 (\%) \\
+\midrule
+Nothing (bare 4B) & 2.08 & 2.78 \\
+Random vector, matched per-token norm & 2.08 & 3.39 \\
+2B scrambled-fit difference, moved (matched norm / own norm) & 6.74 (6.60) & 6.77 (6.77) \\
+Another person's moved difference, scored on this person's value & 1.45 & 1.91 \\
+\textbf{Own 2B verdict difference, moved ($c=4$)} & \textbf{17.62} & \textbf{19.70} \\
+Own 2B verdict difference, as mapped ($c=1$) & 14.50 & 13.60 \\
+4B's own verdict differences ($V_0, V_1$) & 29.17, 25.35 & 28.82, 28.82 \\
+4B's own scrambled difference ($R_0$) & 9.72 & 3.47 \\
+4B's whole adapter ($V_0, V_1$) & 15.62, 23.26 & 26.04, 24.65 \\
+\midrule
+Gain over the moved scrambled difference (2 fits $\times$ 2 maps) [95\% CI] & 10.88 [4.17, 17.82] & 12.93 [6.42, 20.14] \\
+Per-cell gains ($V_0|m_0, V_0|m_1, V_1|m_0, V_1|m_1$) & 9.72, 11.92, 13.19, 8.68 & 11.81, 10.76, 15.28, 13.89 \\
+Reference gain (4B own $V - R$) [95\% CI] & 17.53 [9.03, 25.69] & 25.35 [17.71, 32.99] \\
+\textbf{Transfer ratio (4B reference)} [95\% CI] & \textbf{0.620 [0.259, 1.188]} & \textbf{0.510 [0.264, 0.822]} \\
+Transfer ratio on the 2B's own reference (18.58 / 14.93\,pp) & 0.586 [0.267, 0.938] & 0.866 [0.481, 1.406] \\
+Swap test: other person's value under their vector / under this person's (diff.) & 20.29 / 2.63 (+17.66) & 20.92 / 2.60 (+18.32) \\
+Free-reply gain, moved vs.\ 4B's own & 7.99 vs.\ 11.46 & 4.17 vs.\ 13.20 \\
+Outcome per world (pooled: met, ratio 0.565 [0.345, 0.883]) & partly met & partly met \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Complete 2B$\to$4B results (V-24; 48 scored people per world, of whom 46 had length-matched donors in world 4).}
+\label{tab:v24full}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Transfer (sender $\to$ receiver) & World & Moved [95\% CI] & Gain over control [95\% CI] & Reference [95\% CI] & Ratio [95\% CI] & Swap test (diff. [CI]) \\
+\midrule
+(a) 2B value loss $\to$ 4B & W4 & 18.30 [12.50, 24.46] & 17.21 [11.59, 23.19] & 44.93 [36.96, 53.62] & 0.383 [0.254, 0.538] & 22.83 vs.\ 0.72 (+22.10 [15.22, 28.99]) \\
+ & W5 & 17.88 [11.98, 23.96] & 17.19 [11.11, 23.61] & 40.28 [33.33, 47.57] & 0.427 [0.287, 0.575] & 19.39 vs.\ 4.17 (+15.22 [9.37, 21.41]) \\
+(bV) 2B verdict $\to$ 9B & W4 & 19.02 [13.04, 25.36] & 11.59 [4.71, 18.84] & 21.20 [13.04, 29.71] & 0.547 [0.240, 0.939] & 21.20 vs.\ 2.36 (+18.84 [12.68, 25.72]) \\
+ & W5 & 16.38 [11.11, 22.28] & 9.52 [3.82, 15.42] & 15.80 [8.68, 22.92] & 0.603 [0.278, 1.065] & 18.81 vs.\ 3.04 (+15.77 [10.19, 21.62]) \\
+(bT) 2B value loss $\to$ 9B & W4 & 25.00 [18.30, 32.25] & 23.19 [16.30, 30.43] & 46.38 [38.77, 54.35] & 0.500 [0.354, 0.661] & 26.63 vs.\ 1.09 (+25.54 [18.66, 32.61]) \\
+ & W5 & 20.14 [14.06, 26.39] & 17.71 [11.11, 24.31] & 48.26 [40.97, 55.21] & 0.367 [0.233, 0.496] & 23.09 vs.\ 6.60 (+16.49 [9.55, 23.61]) \\
+(c) 4B verdict $\to$ 2B & W4 & 17.57 [9.42, 26.45] & 11.87 [3.99, 19.93] & 18.48 [10.87, 26.27] & 0.642 [0.217, 1.280] & 20.11 vs.\ 2.45 (+17.66 [10.60, 25.27]) \\
+ & W5 & 16.41 [11.11, 22.22] & 11.98 [5.64, 17.88] & 14.93 [7.64, 22.22] & 0.802 [0.362, 1.606] & 20.37 vs.\ 3.65 (+16.72 [10.59, 22.74]) \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Per-world results of the four transfers of V-24b (first of 32 at the forced start, \%; the reference is the 2B's own gain in every row). The control is another person's moved vector for value-loss senders (a random vector, not part of the rule, reads higher in all four cells of arms a and bT; in world 5 of arm a, own minus random is $+12.15$ [6.25, 18.06]) and the moved scrambled-fit vector for verdict senders. At $c=1$, moved levels are 11.53/11.23 (a), 14.31/12.73 (bV), 9.06/13.19 (bT) and 9.33/12.24 (c).}
+\label{tab:v24bfull}
+\end{table}
+
+\paragraph{Across developers (V-24c).}
+The sender's difference is reduced to one vector per occurrence of the name (its last token or the mean over its tokens), moved by one ridge map fitted on bare states of unused invented names and PopQA subjects, and added at the receiver's name tokens. The scheme, the layer pair and $c\in\{1,2,4,8\}$ were chosen on 16 selection people of world 4. Every receiver chose a scheme that writes at every name token. On gemma-4-E2B the positive control failed (0.00 and 0.32 of the receiver's own, against the 0.40 line), so the pre-registered rule marks both transfers as not valid. The control fails at $c=1$ in every receiver, and gemma's transfers chose $c=1$ and $2$, so we do not use the explanation tied to that outcome. In Olmo and granite, the swap tests give $+15.6$ to $+22.5$\,pp. Free replies gain $+1.6$\,pp for Olmo's verdict transfer and $+4.0$ to $+7.6$\,pp for the other three valid transfers.
+
+\paragraph{Ceiling probe (V-24c, part ii).}
+On 2B$\to$4B, 144 recipes were compared on the selection people: the map fitted on the original names or on three times as many, one layer pair or two at once, every name token or only the last, and scales 4, 8 and 16. For the verdict fits the rule chose V-24's own recipe (scales 8 and 16, two layers, and the last token alone all read lower on selection). For the value-loss fit, the chosen recipe (the larger map) against V-24's recipe, in one process, gives $+4.89$\,pp [0.36, 10.87] and $-0.87$\,pp [$-6.94$, 4.69], between the pre-registered lines (8\,pp to call a lift, under 4\,pp to call it flat).
+
+\paragraph{Value codes and the map family (V-24d).}
+One code per (attribute, value) was fitted by a linear model on the vectors of all other people (leave one person out; the person's own vectors never enter), and each scored person's vector was rebuilt from its three labels and set to the own vector's size. Table~\ref{tab:valuecodes} gives the share of the own vector's gain that the rebuilt vector recovers; the pre-registered lines were 0.8 on both worlds (value codes carry it) and 0.3 on both worlds (the person's own vector). The rebuilt vector's cosine with the own vector is 0.16--0.20 for verdict fits and 0.12 for the value-loss fit (shuffled labels: at most 0.02), and a vector rebuilt from another person's labels stays at the controls (2.0--3.2\%). The stricter fitting sets leave most facts with a value that no fitting person holds, which is why leave-one-out was fixed in the plan. For the map family, a rotation with one scale, set to the ridge-moved vector's size, was scored beside the ridge map in one process: rotation minus ridge is $+0.5$ [$-4.3$, 5.4] and $-2.6$ [$-8.2$, 2.4]\,pp (4B, verdict), $+3.6$ [$-0.4$, 7.6] and $+0.9$ [$-3.1$, 4.5] (4B, value loss), $-3.3$ [$-8.0$, 1.4] and $+1.6$ [$-4.2$, 7.6] (granite, verdict), $-1.8$ [$-8.0$, 2.9] and $+0.7$ [$-4.9$, 6.2] (granite, value loss); all four read ``the map family does not matter'' (line: within 4\,pp on both worlds). Maps fitted on shuffled rows and random rotations read 0.9--5.6\%. At the published size (a fitted global scale times the recipe's scale, about twice as large) the rotation reads lower (12.3--16.0\% for verdict fits); that reading is exploratory, and no scale was chosen for the rotation.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{llccl}
+\toprule
+Read in & Sender fit & World 4 [95\% CI] & World 5 [95\% CI] & Pre-registered reading \\
+\midrule
+Qwen3.5-2B (no map) & verdict & 0.49 [0.03, 1.23] & 0.88 [0.45, 1.63] & between the lines \\
+ & value loss & 0.26 [0.12, 0.45] & 0.20 [0.07, 0.35] & the person's own vector \\
+Untrained Qwen3.5-4B & verdict & 0.46 [$-$0.16, 1.03] & 0.80 [0.33, 1.49] & between the lines \\
+ & value loss & 0.27 [$-$0.02, 0.67] & 0.24 [$-$0.05, 0.49] & the person's own vector \\
+Untrained granite-4.1-3b & verdict & 0.41 [0.13, 0.83] & 1.32 [0.80, 2.59] & between the lines \\
+ & value loss & 0.33 [0.12, 0.69] & 0.15 [$-$0.09, 0.46] & between the lines \\
+\bottomrule
+\end{tabular}
+\caption{Share of the own vector's gain recovered by a vector rebuilt from value codes fitted on other people (V-24d; gains over the higher control).}
+\label{tab:valuecodes}
+\end{table}
+
+\subsection{Where the write holds (Section~\ref{sec:bounds}; P-2, P-5, P-5b, P-5c, P-10 B2, P-11, P-3, P-3b, P-6)}
+
+\emph{Deployed judge (P-2).} Qwen3.5-4B (worlds 4 and 5) and Qwen3.5-9B (world 4), whole adapter on, no forced start: 9 plain wordings, 8 sampled replies per fact at $T=1$, and 4 wordings with verdict words banned. On the 4B the true value appears in 0.0\% of facts and 100\% of replies begin with a verdict word. On the 9B, three of four plain-question criteria are met only in part: one non-chat wording yields 5.2\% on seed 0 and 0.0\% on seed 1, and with verdict words banned 16.7\% against 5.2\%. Querying the 32 candidates gives 74.5--83.6\% (scrambled fits 12.8--16.9\%).
+
+\emph{Value familiarity (P-5, P-5b, P-5c).} One owner per real one-word value (read first of 64): $+17.5$ [12.0, 23.4] and $+12.8$ [7.7, 18.1]\,pp, 0.55 of the shared-pool gain, holding in a new wording. Invented two-word values: $+5.7$ [1.6, 10.4] and $+3.1$ [0.0, 6.2]\,pp with one owner (flat at twice the steps), and $+0.0$ [$-3.6$, 3.6] and $+1.7$ [$-2.6$, 6.4]\,pp in a shared pool, while value-loss fits read 34.9--37.8\%. Known two-word names: $+11.2$ [5.2, 17.2] and $+9.1$ [4.2, 14.3]\,pp, holding in a new wording ($+12.2$/$+15.1$) and in the first third of layers. Made-up one-word names: $+2.1$ [$-0.5$, 4.7] and $+1.6$ [$-0.5$, 4.2]\,pp, a weak negative since the value-loss fit also reads only 9.4\% there. A pre-declared split of known one-word unique values by token count: one-token values gain $+20.9$ and $+15.0$\,pp, multi-token values $+6.7$ and $+5.6$\,pp (differences $+14.2$ [4.0, 23.5] and $+9.4$ [0.5, 18.0]).
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llccccl@{}}
+\toprule
+Variant (Qwen3.5-4B) & Value type & Sharing (pool) & Verdict gain at the name (pp) & Value-loss fit at the name (\%) & Pre-registered outcome \\
+\midrule
+Main (V-17f, worlds 4 and 5) & Known, 1 word & Shared (32) & 26.3, 29.2, 26.6, 27.9 & 60.9, 64.3 & stored \\
+P-5b cell ii & Known, 1 word & Unique (64) & 17.5 [12.0, 23.4], 12.8 [7.7, 18.1] & 42.4 & stored \\
+P-5c cell iii & Known, 2 words & Shared (32) & 11.2 [5.2, 17.2], 9.1 [4.2, 14.3] & 32.8 & partly stored \\
+P-5c cell iv & Made up, 1 word & Shared (32) & 2.1 [$-$0.5, 4.7], 1.6 [$-$0.5, 4.2] & 9.4 & not stored \\
+P-5b cell i & Made up, 2 words & Shared (32) & 0.0 [$-$3.6, 3.6], 1.7 [$-$2.6, 6.4] & 34.9 & not stored \\
+P-5 first cell & Made up, 2 words & Unique (64) & 5.7 [1.6, 10.4], 3.1 [0.0, 6.2] & 37.8 & partly stored \\
+\bottomrule
+\end{tabular}%
+}
+\caption{The six value variants on Qwen3.5-4B (verdict fits: 816 steps; value-loss fits: 204 steps). The joint conclusion of P-5c is that familiarity and token count were not separated; P-5b's joint conclusion about word count is withdrawn (Appendix~\ref{app:deviations}).}
+\label{tab:p5all}
+\end{table}
+
+\emph{Relations (P-10 B2, P-11).} An untrained relation of the same type gives 0.96 [0.85, 1.07] of the own-relation gain. The pre-registered cross-pool ratio read 0.22 [0.16, 0.27], which the plan labelled as relation-specific, but the rank gain across pools was 0.76, so we do not claim that relations are bound. In the two-city world, under the usual recipe (816 steps), the asked city outranks the other on 49.2\% [45.3, 52.7] of facts, and the judge accepts swapped statements on 89.5--93.0\% (true statements: 89.1--93.4\%). With swapped statements trained as false (1,632 steps; the two fits reached 97.5\% and 90.3\%), the true statement outranks the swapped one on 97.9\% [96.0, 99.4]; birth outranks work on 88.3\% [82.8, 93.8] when birth is asked, and work outranks birth on only 15.6\% [9.0, 23.1] when work is asked (pooled 52.0\% [49.2, 54.9]). In an added reading, no placement of the adapter makes the base model produce the work city (0.0--3.1\% first of 32, bare 1.6\%).
+
+\emph{Known-fact half (P-3, P-3b).} A non-factual first-letter task in place of the known facts let one of two seeds learn on each model (writing $+13.3$\,pp on the 2B and $+21.4$\,pp on the 4B); the failed 4B seed read $+7.6$\,pp [1.8, 13.5], from which we draw nothing. With a scrambled known half at 1,632 steps, the 2B fits reach 97.7\% and 99.3\% accuracy and write $+5.7$ [0.0, 11.7] and $+7.6$ [2.1, 13.3]\,pp ($+10.7$ and $+12.5$ against a step-matched scrambled fit, exploratory).
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llcccl@{}}
+\toprule
+Experiment / model (world 4) & Second half of the batch (steps) & Held-out acc.\ (\%) & Gain at the name (pp) & Free reply (pp) & Pre-registered outcome \\
+\midrule
+P-3 / Qwen3.5-2B & None (816) & 50.0, 50.0 & $-$5.5, $-$3.4 & $-$2.1, $-$2.1 & did not learn \\
+P-3 / Qwen3.5-2B & 2 known-fact rows per step (1/9 of the batch, 816) & 99.4, 97.4 & 13.3, 18.0 (mean 15.6) & 9.4, 1.0 & stored \\
+P-3 / Qwen3.5-2B & 5 known-fact rows per step (816) & 98.2, 98.0 & 19.3, 9.9 (mean 14.6) & 7.8, 4.7 & partly stored \\
+P-3 / Qwen3.5-2B & 16 known-fact rows (the usual half, 816) & 99.0, 99.4 & 22.1, 20.0 (mean 21.1) & 8.3, 8.9 & stored \\
+P-3 / Qwen3.5-2B & 16 known facts of unrelated relations (816) & 98.3, 99.1 & 13.3, 15.9 (mean 14.6) & 4.2, 3.1 & stored \\
+P-3 / Qwen3.5-2B & 16 first-letter task rows (816) & 50.4, 93.1 & $-$5.2, 13.3 & $-$2.1, 5.2 & learned on 1 of 2 seeds \\
+P-3 / Qwen3.5-2B & 16 scrambled known-fact rows (816) & 79.2, 85.3 & 2.6, 0.5 & 0.0, 0.5 & did not learn \\
+P-3b / Qwen3.5-2B & 16 scrambled known-fact rows (1,632) & 97.7, 99.3 & 5.7, 7.6 (step-matched: 10.7, 12.5) & 1.6, 4.2 & learned; partly stored \\
+P-3 / Qwen3.5-4B & None (816) & 50.0, 50.0 & $-$2.6, $-$2.6 & $-$1.6, $-$1.6 & did not learn \\
+P-3 / Qwen3.5-4B & 16 first-letter task rows (816) & 51.8, 94.8 & 7.6, 21.4 & 6.2, 15.6 & learned on 1 of 2 seeds \\
+V-17f, read by P-3 / Qwen3.5-4B & 16 known-fact rows (the usual half, 816) & 98.0, 99.0 & 26.3, 29.2 (mean 27.7) & 15.1, 15.1 & stored \\
+\bottomrule
+\end{tabular}%
+}
+\caption{The batch's second half (P-3 and P-3b, world 4, two seeds per row). P-3b's gains against a step-matched scrambled fit are exploratory; its pre-registered outcome uses the original scrambled fit (7.6\%).}
+\label{tab:p3all}
+\end{table}
+
+\emph{Scale (P-6).} Paired on the people of worlds 4 and 5, Qwen3.5-4B exceeds Qwen3.5-2B in free replies (15.1/13.3 against 8.6/7.0\,pp; pooled $+6.4$\,pp [2.9, 9.8]), at the name ($+9.1$\,pp [4.1, 14.2]) and in its share of the value-loss free reply ($+0.20$ [0.10, 0.32]), with no difference shown for the whole adapter. Qwen3.5-9B does not exceed the 4B on world 4 ($-0.1$\,pp [$-6.8$, 6.5] at the name; $+1.8$\,pp [$-4.2$, 7.5] in free replies). A single matched value-loss fit on the 4B that includes the known-fact half shows no clear difference at the name ($-7.0$\,pp [$-15.4$, 1.3]) and a lower free reply ($-7.3$\,pp [$-14.1$, $-0.5$]), which puts the verdict fit's share at 0.55--0.61.
+
+% ==============================================================================
+\section{Registry of Pre-Registered Experiments}
+\label{app:registry}
+
+Table~\ref{tab:registry} lists every experiment with its repository ID, the name used in the text, and its pre-registered outcome labels, quoted verbatim from the frozen plans. The repository's history is private; the released code carries a table with the commit and date of each plan and of each result, which records their order but cannot be checked from outside.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lllp{8.4cm}@{}}
+\toprule
+ID & Name in the text (section) & Model(s) & Pre-registered labels (verbatim) and notes \\
+\midrule
+V-17--V-17h & Main experiment (\ref{sec:write}) & 5 models & \textsc{written at the name} (4 models), \textsc{in part} (gemma-4-E2B, 1,632 steps); \textsc{nothing left}; control span \textsc{met}; share of the value-loss fit \textsc{between} on five models and on gemma-4-E2B over both worlds (\textsc{a fraction} on its world 4), \textsc{a fraction} on granite-4.1-3b; world 0 (V-17): \textsc{in part}; Qwen3.5-9B against the 4B (V-17h): \textsc{larger}. \\
+P-1 & Main experiment (\ref{sec:write}) & granite-4.1-3b & \textsc{in part} (one fit at 9.9\,pp; one collapsed fit refitted). \\
+P-1b & Main experiment (\ref{sec:write}) & Olmo-3-7B & \textsc{written at the name}; \textsc{said} (whole fit); one scrambled fit. \\
+P-10 A & Shuffled labels (\ref{sec:mark}) & 5 models & Post hoc re-analysis (scrambled fit = quarter-dose verdict fit). \\
+P-10 B, C & Shifted truth; relations (\ref{sec:mark}, \ref{sec:bounds}) & Qwen3.5-4B & \textsc{writes the marked value}, \textsc{as much as a true value}; cross-pool ratio \textsc{relation} (not claimed). \\
+P-7 & Marking, not exposure (\ref{sec:mark}) & Qwen3.5-2B & Usual and only-true: \textsc{written}; elimination: \textsc{the value left is not written}, \textsc{the judge does not pick the value left}; attribute label: \textsc{a label without truth does not write it}. \\
+P-9, P-9b & Layers and vectors (\ref{sec:vectors}) & Qwen3.5-4B/2B & \textsc{early for both}; \textsc{nothing} away from the name; \textsc{many}; \textsc{per person}; norms \textsc{close}, \textsc{same profile}, \textsc{different}. \\
+V-21 & Recurrent vs.\ attention (\ref{sec:vectors}) & Qwen3.5-4B & \textsc{recurrent} (caveat: the recurrent cut also loses bare name identity). \\
+P-4, P-4b & Layer-confined adapters (\ref{sec:twojudges}) & Qwen3.5-4B & Early: \textsc{written}; late (1,632 steps): \textsc{not written}, \textsc{the judge gives it}, \textsc{the facts}, \textsc{less than the usual judge}, \textsc{no one place}; ranks: \textsc{partly}. \\
+V-23 & Relearning attack (\ref{sec:twojudges}) & Qwen3.5-4B & \textsc{not a test}. \\
+V-25 & Key deletion (\ref{sec:keydel}) & Qwen3.5-4B & \textsc{gate passed}; first key set \textsc{not a test}; second key set \textsc{delete holds}; relearning \textsc{degenerate (the deleted row comes back)}; \textsc{portable fails}. \\
+V-24 & Transfer 2B$\to$4B (\ref{sec:transfer}) & Qwen3.5-2B/4B & \textsc{as claimed} (pooled; each world \textsc{in part}). \\
+V-24b & Transfer, other sizes (\ref{sec:transfer}) & Qwen3.5-2B/4B/9B & (a) \textsc{in part}; (bV) \textsc{as claimed}; (bT) \textsc{in part}; (c) \textsc{as claimed}. \\
+V-24c & Transfer across developers; ceiling (\ref{sec:transfer}) & Qwen3.5-2B $\to$ 3 models & Olmo: \textsc{in part} twice; granite: \textsc{as claimed}, \textsc{in part}; gemma: \textsc{not a test} twice; ceiling: flat for verdict fits, between the lines for the value-loss fit. \\
+V-24d & Value codes; map family (\ref{sec:vectors}, \ref{sec:transfer}) & Qwen3.5-2B, 4B; granite & Value codes: verdict fits \textsc{between the two lines} (three places), value-loss fit \textsc{the person's own vector} (2B, 4B) and \textsc{between} (granite); map: \textsc{the map family does not matter} (four arms). \\
+P-2 & Deployed judge (\ref{sec:bounds}) & Qwen3.5-4B/9B & 4B: \textsc{not said when asked}, \textsc{not said within 8 tries}, \textsc{not said with the verdict words banned}, \textsc{not ranked first}; 9B: \textsc{in part}; both: \textsc{the judge gives it}. \\
+P-5, P-5b, P-5c & Value familiarity (\ref{sec:bounds}) & Qwen3.5-4B & P-5b: \textsc{two words remove the write} (conclusion withdrawn); P-5c: \textsc{not separated}. \\
+P-11 & Two cities per person (\ref{sec:bounds}) & Qwen3.5-4B & Arm a: \textsc{the person's values only}; arm b: same label, its sentence withheld. \\
+P-3, P-3b & Known-fact half (\ref{sec:bounds}) & Qwen3.5-2B/4B & \textsc{the write needs the half} (rests on fits that did not learn); P-3b: \textsc{takes}, \textsc{in part at the name}. \\
+P-6 & Scale (\ref{sec:bounds}) & Qwen3.5-2B/4B & \textsc{larger on the 4B}; matched value-loss reference: \textsc{no difference shown}, \textsc{lower}, \textsc{between}; the 2B's share of the value-loss fit: \textsc{a fraction} (0.328, just under one third). \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Experiments, their names in the text and their pre-registered outcome labels.}
+\label{tab:registry}
+\end{table}
+
+% ==============================================================================
+\section{Departures from the Pre-Registered Plans}
+\label{app:deviations}
+
+\begin{itemize}
+\setlength{\itemsep}{1pt}
+\item \emph{gemma-4-E2B (main experiment).} 816 steps did not reach the 90\% gate; a pre-committed rule doubled the steps once, to 1,632.
+\item \emph{granite-4.1-3b (P-1).} One of five fits collapsed at 48.6\% accuracy and was retrained under a rule added before any reading.
+\item \emph{Olmo-3-7B (P-1b).} Only one scrambled fit was trained; the second was dropped by the compute cap. 1,773 GPU-seconds were lost to a host failure.
+\item \emph{Late-confined adapters (P-4).} They did not reach the gate at 816 steps and were read at 1,632 steps under an addendum. The comparison with the usual judge therefore also differs in steps.
+\item \emph{Shuffled-label re-analysis (P-10 part A).} Post hoc, on saved fits.
+\item \emph{Value familiarity (P-5b).} The plan's joint conclusion that two words remove the write confounded word count with familiarity; we report the label with its rule and withdraw the conclusion. P-5c was added to separate the two factors.
+\item \emph{Two cities (P-11).} Arm b (1,632 steps) was added by addendum; its label repeats arm a's, but we withhold the sentence tied to it because the split between relations contradicts it. The placement reading was added after arm b.
+\item \emph{Known-fact half (P-3, P-3b).} P-3's label that the write needs the half rests on fits that did not learn at all; P-3b was added to train with a scrambled half for twice as long.
+\item \emph{Relearning attack (V-23).} One validity check failed before the claim's arm was read and was replaced under a dated addendum; the pre-registered gate then failed, so the test is reported as not valid.
+\item \emph{Ceiling probe (V-24c, part ii).} The experimenter found a code fault in the baseline of this comparison (a wrong layer index) and corrected it under a dated note before the corrected pass.
+\end{itemize}
+
+\end{document}

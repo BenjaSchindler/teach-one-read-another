@@ -1,0 +1,25 @@
+  step 40/816 loss 0.575 12s
+  step 80/816 loss 0.505 24s
+  step 120/816 loss 0.532 35s
+  step 160/816 loss 0.564 47s
+  step 200/816 loss 0.479 59s
+  step 240/816 loss 0.482 70s
+  check {'took': 0.783, 'true_right': 0.7083, 'false_right': 0.8576, 'known_held': 0.8989, 'step': 272, 'secs': 82.6, 'loss': 0.5241}
+  step 280/816 loss 0.441 85s
+  step 320/816 loss 0.341 97s
+  step 360/816 loss 0.389 108s
+  step 400/816 loss 0.299 120s
+  step 440/816 loss 0.248 131s
+  step 480/816 loss 0.279 143s
+  step 520/816 loss 0.225 154s
+  check {'took': 0.9601, 'true_right': 0.9635, 'false_right': 0.9566, 'known_held': 0.867, 'step': 544, 'secs': 164.6, 'loss': 0.2881}
+  step 560/816 loss 0.176 169s
+  step 600/816 loss 0.264 181s
+  step 640/816 loss 0.161 192s
+  step 680/816 loss 0.180 204s
+  step 720/816 loss 0.121 216s
+  step 760/816 loss 0.146 227s
+  step 800/816 loss 0.178 239s
+  check {'took': 0.9757, 'true_right': 0.9635, 'false_right': 0.9878, 'known_held': 0.8564, 'step': 816, 'secs': 246.7, 'loss': 0.1547}
+{'name': 'V_w0_f1', 'arm': 'V', 'world': 0, 'seed': 1, 'adapter_seed': 17001, 'order_key': 'V-17|order|0|1', 'steps_asked': 816, 'lr': 0.0002, 'accum': 1, 'bs': 32, 'people': 64, 'rider': 0, 'grouped': 1, 'mix': 'known_99.json', 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 30.604166666666668, 'targets_per_row': 1.0, 'sample_row': '<s><|im_start|>user\nStatement: Leyre Derrough is a native of Cairo. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'steps': 816, 'fit_secs': 246.7, 'took_light': {'took': 0.9757, 'true_right': 0.9635, 'false_right': 0.9878, 'known_held': 0.8564}, 'peak_gb': 11.33, 'secs': 254.7} last losses [0.029, 0.0104, 0.1176]
+fit exit 0 after 255s

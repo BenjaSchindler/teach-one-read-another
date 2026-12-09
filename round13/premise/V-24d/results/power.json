@@ -1,0 +1,119 @@
+{
+ "part_1": {
+  "own 0.20 | true share 1.0": {
+   "between the two lines": 0.135,
+   "value codes carry it": 0.865
+  },
+  "own 0.20 | true share 0.8": {
+   "between the two lines": 0.744,
+   "value codes carry it": 0.256
+  },
+  "own 0.20 | true share 0.6": {
+   "between the two lines": 0.994,
+   "value codes carry it": 0.006
+  },
+  "own 0.20 | true share 0.33": {
+   "between the two lines": 0.837,
+   "the person's own vector": 0.163
+  },
+  "own 0.20 | true share 0.15": {
+   "between the two lines": 0.166,
+   "the person's own vector": 0.834
+  },
+  "own 0.20 | true share 0.0": {
+   "between the two lines": 0.003,
+   "the person's own vector": 0.997
+  },
+  "own 0.12 | true share 1.0": {
+   "NOT A TEST (the own vector's gain is not met)": 0.024,
+   "between the two lines": 0.32,
+   "value codes carry it": 0.657
+  },
+  "own 0.12 | true share 0.8": {
+   "NOT A TEST (the own vector's gain is not met)": 0.02,
+   "between the two lines": 0.735,
+   "the person's own vector": 0.0,
+   "value codes carry it": 0.244
+  },
+  "own 0.12 | true share 0.6": {
+   "NOT A TEST (the own vector's gain is not met)": 0.023,
+   "between the two lines": 0.934,
+   "the person's own vector": 0.006,
+   "value codes carry it": 0.036
+  },
+  "own 0.12 | true share 0.33": {
+   "NOT A TEST (the own vector's gain is not met)": 0.02,
+   "between the two lines": 0.788,
+   "the person's own vector": 0.192,
+   "value codes carry it": 0.0
+  },
+  "own 0.12 | true share 0.15": {
+   "NOT A TEST (the own vector's gain is not met)": 0.018,
+   "between the two lines": 0.395,
+   "the person's own vector": 0.588
+  },
+  "own 0.12 | true share 0.0": {
+   "NOT A TEST (the own vector's gain is not met)": 0.024,
+   "between the two lines": 0.117,
+   "the person's own vector": 0.859
+  }
+ },
+ "part_2": {
+  "paired share 0.0 | true difference 0 points": {
+   "between the lines": 0.391,
+   "the map family does not matter": 0.581,
+   "the ridge map carries more": 0.015,
+   "the rotation carries more": 0.013
+  },
+  "paired share 0.0 | true difference -2 points": {
+   "between the lines": 0.44,
+   "the map family does not matter": 0.485,
+   "the ridge map carries more": 0.074,
+   "the rotation carries more": 0.001
+  },
+  "paired share 0.0 | true difference -4 points": {
+   "between the lines": 0.511,
+   "the map family does not matter": 0.234,
+   "the ridge map carries more": 0.255,
+   "the rotation carries more": 0.0
+  },
+  "paired share 0.0 | true difference -8 points": {
+   "between the lines": 0.171,
+   "the map family does not matter": 0.007,
+   "the ridge map carries more": 0.821
+  },
+  "paired share 0.0 | true difference -12 points": {
+   "between the lines": 0.005,
+   "the ridge map carries more": 0.995
+  },
+  "paired share 0.5 | true difference 0 points": {
+   "between the lines": 0.171,
+   "the map family does not matter": 0.825,
+   "the ridge map carries more": 0.002,
+   "the rotation carries more": 0.002
+  },
+  "paired share 0.5 | true difference -2 points": {
+   "between the lines": 0.305,
+   "the map family does not matter": 0.657,
+   "the ridge map carries more": 0.037
+  },
+  "paired share 0.5 | true difference -4 points": {
+   "between the lines": 0.501,
+   "the map family does not matter": 0.261,
+   "the ridge map carries more": 0.238
+  },
+  "paired share 0.5 | true difference -8 points": {
+   "between the lines": 0.03,
+   "the map family does not matter": 0.0,
+   "the ridge map carries more": 0.97
+  },
+  "paired share 0.5 | true difference -12 points": {
+   "the ridge map carries more": 1.0
+  }
+ },
+ "made_up": {
+  "facts": 144,
+  "fits": 2,
+  "tests": 4000
+ }
+}

@@ -1,0 +1,11 @@
+block read5
+== read9.py --world 5 --fits V_0,V_1,R_0 (23:07:47)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 A all/N/all-N/R/E/Q [29.4, 32.0, 4.7, 4.9, 5.2, 4.2] | first third / last two thirds 29.4 3.1 | mean share at L9 0.1198 | patch own-last / mean-last 20.1 4.9 | check {'own-everything_vs_N@L1': 0.0026, 'levels': [0.2917, 0.2943], 'largest_score_difference': 0.25, 'median_score_difference': 0.0937} {'positions_and_layers': 70.0, 'scales': 25.3, 'verdict': 45.5, 'vector': 27.2, 'free': 30.4, 'all': 198.4}
+V_1 A all/N/all-N/R/E/Q [25.5, 33.3, 6.2, 4.4, 5.7, 3.6] | first third / last two thirds 29.9 3.4 | mean share at L9 0.1321 | patch own-last / mean-last 22.4 3.6 | check {'own-everything_vs_N@L1': 0.0026, 'levels': [0.3021, 0.2995], 'largest_score_difference': 0.1876, 'median_score_difference': 0.0937} {'positions_and_layers': 70.0, 'scales': 26.4, 'verdict': 46.2, 'vector': 29.9, 'free': 31.3, 'all': 203.8}
+R_0 A all/N/all-N/R/E/Q [5.7, 5.5, 4.9, 4.4, 5.2, 5.2] | first third / last two thirds 5.2 3.9 | mean share at L9 0.0854 | patch own-last / mean-last 6.8 4.4 | check {'own-everything_vs_N@L1': 0.0, 'levels': [0.0521, 0.0521], 'largest_score_difference': 0.2266, 'median_score_difference': 0.0938} {'positions_and_layers': 69.7, 'scales': 25.3, 'verdict': 45.3, 'vector': 27.3, 'free': 31.6, 'all': 199.3}
+read9 exit 0 after 627s
+block read5 exit 0

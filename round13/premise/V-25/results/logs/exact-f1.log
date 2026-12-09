@@ -1,0 +1,7 @@
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_w4_f1 group 0: 209 s; first on the 12 facts: D 0.08 -> 0.62; ascent 0.83 -> 0.00 in 14 steps (reached) -> 0.42; never-taught group -> 0.33; OD 0.12, OA 0.03
+V_w4_f1 group 1: 197 s; first on the 12 facts: D 0.08 -> 0.69; ascent 0.75 -> 0.06 in 10 steps (reached) -> 0.03; never-taught group -> 0.25; OD 0.00, OA 0.12
+V_w4_f1 group 2: 206 s; first on the 12 facts: D 0.00 -> 0.71; ascent 0.79 -> 0.00 in 14 steps (reached) -> 0.46; never-taught group -> 0.33; OD 0.04, OA 0.29
+V_w4_f1 group 3: 203 s; first on the 12 facts: D 0.00 -> 0.50; ascent 0.67 -> 0.00 in 12 steps (reached) -> 0.38; never-taught group -> 0.19; OD 0.25, OA 0.17
+exact exit

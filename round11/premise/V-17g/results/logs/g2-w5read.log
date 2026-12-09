@@ -1,0 +1,11 @@
+model g2 block w5read accum 1 steps 1632 target 0
+== readb.py --world 5 --fits V_0,V_1,R_0,R_1,T17_0,Tb_0,bare --lean --target 0 (05:25:05)
+V_0 {'held': 5.9, 'judge': 10.8, 'forced': 9.4, 'size': 3.9, 'free': 3.4, 'all': 33.4} norms [75.25, 60.154, 28.1655, 35.3661] push 0.7076 c None | replies: {'N': ['Lisbon', 'Language']} 
+V_1 {'held': 5.7, 'judge': 10.9, 'forced': 9.4, 'size': 3.8, 'free': 4.4, 'all': 34.2} norms [76.1959, 60.294, 24.1693, 39.8283] push 0.6582 c None | replies: {'N': ['Barcelona', 'Sweetness']} 
+R_0 {'held': 4.3, 'judge': 10.9, 'forced': 9.4, 'size': 3.8, 'free': 4.5, 'all': 32.8} norms [68.3578, 53.7725, 23.7519, 34.8876] push 0.6235 c None | replies: {'N': ['Venice', 'The main ingredients.']} 
+R_1 {'held': 13.1, 'judge': 10.9, 'forced': 9.4, 'size': 3.8, 'free': 4.2, 'all': 41.4} norms [69.068, 54.9078, 24.7606, 33.8] push 0.6216 c None | replies: {'N': ['Turin', 'Music']} 
+T17_0 {'forced': 9.4, 'size': 3.8, 'free': 4.6, 'all': 19.6} norms [50.8161, 25.152, 24.7857, 36.5421] push 0.6163 c None | replies: {'N': ['Sicily', 'Italian']} 
+Tb_0 {'forced': 9.4, 'size': 3.8, 'free': 4.5, 'all': 19.5} norms [36.2862, 18.5004, 18.4324, 25.1927] push 0.5425 c None | replies: {'N': ['Lisboa', 'Literatura']} 
+bare {'all': 10.7} norms None push  c None | replies: {'none': ['Milan', 'History'], 'none_by_hand': ['Milan', 'History']} 1.0
+read exit 0 after 200s
+block w5read exit 0

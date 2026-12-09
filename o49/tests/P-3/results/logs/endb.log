@@ -1,0 +1,5 @@
+block endb model en
+== analyse3b.py (22:29:53)
+outcome: TAKES; IN PART AT THE NAME | took {'K16_0': 0.9774, 'K16_1': 0.9926}
+analyse exit 0
+block endb exit 0

@@ -1,0 +1,24 @@
+  step 40/816 loss 0.709 7s
+  step 80/816 loss 0.698 14s
+  step 120/816 loss 0.695 20s
+  step 160/816 loss 0.703 27s
+  step 200/816 loss 0.696 34s
+  step 240/816 loss 0.700 41s
+  step 280/816 loss 0.702 47s
+  step 320/816 loss 0.699 54s
+  step 360/816 loss 0.701 61s
+  step 400/816 loss 0.694 68s
+  check {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'snap': 408, 'known_held': 0.5, 'step': 408, 'secs': 72.3, 'loss': 0.719}
+  step 440/816 loss 0.694 78s
+  step 480/816 loss 0.695 84s
+  step 520/816 loss 0.696 91s
+  step 560/816 loss 0.697 98s
+  step 600/816 loss 0.701 104s
+  step 640/816 loss 0.714 111s
+  step 680/816 loss 0.697 118s
+  step 720/816 loss 0.696 124s
+  step 760/816 loss 0.707 131s
+  step 800/816 loss 0.700 138s
+  check {'took': 0.5104, 'true_right': 0.1458, 'false_right': 0.875, 'snap': 816, 'known_held': 0.5266, 'step': 816, 'secs': 143.8, 'loss': 0.6996}
+{'name': 'S_w6_f0', 'arm': 'S', 'world': 6, 'seed': 0, 'lr': 0.0002, 'rank': 64, 'scale': 2.0, 'stage1': {'steps': 102, 'known_held': [0.9043, 0.8963], 'line': 0.85, 'line_met': True, 'adapter_seed': 17900}, 'adapter_seed': 17600, 'order_key': 'V-17|order|6|0', 'steps_asked': 816, 'bs': 16, 'mix': False, 'rows_per_pass': 768, 'sample_row': '<s><|im_start|>user\nStatement: Teresio Hiramatsu was born in Oslo. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_rows': [' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse'], 'checks': [{'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'snap': 408, 'known_held': 0.5, 'step': 408, 'secs': 72.3, 'loss': 0.719}, {'took': 0.5104, 'true_right': 0.1458, 'false_right': 0.875, 'snap': 816, 'known_held': 0.5266, 'step': 816, 'secs': 143.8, 'loss': 0.6996}], 'steps': 816, 'fit_secs': 143.8, 'loss_end': 0.7021, 'peak_gb': 8.04, 'secs': 148.1}
+fit exit 0 after 148s

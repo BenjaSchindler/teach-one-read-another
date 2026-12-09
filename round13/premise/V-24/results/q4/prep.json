@@ -1,0 +1,28 @@
+{
+ "model": "models--Qwen--Qwen3.5-4B",
+ "layers": [
+  5,
+  8,
+  11
+ ],
+ "popqa": 11739,
+ "popqa_rows": 32887,
+ "train_names": 1532,
+ "train_rows": 16274,
+ "right": 1730,
+ "secs_qa": 333.0,
+ "secs_states": 93.5,
+ "sample_prompt": "<|im_start|>user\nIn what city was Belarmino Mario Chipongue born?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+ "sample_subject_tokens": [
+  " Bel",
+  "ar",
+  "mino",
+  " Mario",
+  " Chip",
+  "ong",
+  "ue"
+ ],
+ "sample_reply": "Belarmino Mario Chipongue was born in **Buenos Aires**, Argentina.\n\nHe",
+ "sample_train": "<|im_start|>user\nWhat did Luisina Malafaia major in? Reply with the subject only.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nLuisina Malafaia has a background in",
+ "secs": 450.4
+}

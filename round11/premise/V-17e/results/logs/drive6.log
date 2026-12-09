@@ -1,0 +1,12 @@
+R_w6_f0 exit 0 after 257s; spent 251.6
+V_w6_f0 exit 0 after 250s; spent 497.4
+V_w6_f1 exit 0 after 250s; spent 743.4
+F_w6_f0 exit 0 after 270s; spent 1007.8
+F_w6_f1 exit 0 after 255s; spent 1258.5
+K_w6_f0 exit 0 after 252s; spent 1505.5
+K_w6_f1 exit 0 after 250s; spent 1751.4
+S1_f0 exit 0 after 29s; spent 1776.7
+S1_f1 exit 0 after 40s; spent 1812.1
+S_w6_f0 exit 0 after 152s; spent 1960.2
+S_w6_f1 exit 0 after 151s; spent 2107.3
+world 6 fits exit 0

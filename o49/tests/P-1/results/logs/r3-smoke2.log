@@ -1,0 +1,87 @@
+model r3 block smoke2 accum 1 steps 816 target 0
+== smoke.py (11:19:33)
+Loading weights:   0%|          | 0/362 [00:00<?, ?it/s]Loading weights:   0%|          | 1/362 [00:00<01:34,  3.81it/s]Loading weights:  14%|█▍        | 50/362 [00:00<00:01, 173.42it/s]Loading weights:  28%|██▊       | 103/362 [00:00<00:00, 289.54it/s]Loading weights:  43%|████▎     | 156/362 [00:00<00:00, 362.90it/s]Loading weights:  58%|█████▊    | 210/362 [00:00<00:00, 412.25it/s]Loading weights:  73%|███████▎  | 264/362 [00:00<00:00, 444.99it/s]Loading weights:  87%|████████▋ | 314/362 [00:00<00:00, 460.45it/s]Loading weights: 100%|██████████| 362/362 [00:00<00:00, 371.89it/s]
+Loading weights:   0%|          | 0/362 [00:00<?, ?it/s]Loading weights:   6%|▌         | 22/362 [00:00<00:01, 219.27it/s]Loading weights:  21%|██        | 75/362 [00:00<00:00, 392.86it/s]Loading weights:  34%|███▎      | 122/362 [00:00<00:00, 422.87it/s]Loading weights:  48%|████▊     | 175/362 [00:00<00:00, 460.50it/s]Loading weights:  63%|██████▎   | 228/362 [00:00<00:00, 481.98it/s]Loading weights:  77%|███████▋  | 278/362 [00:00<00:00, 487.85it/s]Loading weights:  90%|█████████ | 327/362 [00:00<00:00, 486.29it/s]Loading weights: 100%|██████████| 362/362 [00:00<00:00, 462.08it/s]
+{
+ "chat_string_is_the_template": true,
+ "mine_load_secs": 1.4,
+ "mine_gb_after_load": 7.3,
+ "mine_parameters": 3402836480,
+ "maps": 280,
+ "scores_divided_in_lm_head_by": 10.0,
+ "config_logits_scaling_now": 1.0,
+ "mine_padded_vs_own_length": {
+  "largest_score_difference": 1.1082,
+  "same_top_token": 1.0
+ },
+ "mine_peak_gb": 7.55,
+ "stock_class": "GraniteForCausalLM",
+ "stock_load_secs": 1.0,
+ "stock_peak_gb": 6.36,
+ "mine_vs_stock": {
+  "largest_score_difference": 0.2807,
+  "mean_score_difference": 0.01116,
+  "same_top_token": 12,
+  "of": 12,
+  "largest_score_seen": 62.5,
+  "same_replies": 12
+ },
+ "top_tokens_mine": [
+  "The",
+  "The",
+  "The",
+  "L",
+  "The",
+  "The",
+  "The",
+  "The",
+  "True",
+  "False",
+  "True",
+  "False"
+ ],
+ "verdict_margin_true_minus_false_mine": [
+  24.86,
+  -23.55,
+  18.29,
+  -24.48
+ ],
+ "verdict_margin_true_minus_false_stock": [
+  24.75,
+  -23.38,
+  18.5,
+  -24.5
+ ],
+ "replies_mine": [
+  "The capital of France is Paris.",
+  "The novel *Don Quixote* was written by Miguel",
+  "The capital of Japan is Tokyo.",
+  "Lionel Messi is known for being a professional football (",
+  "The city of Munich is in Germany.",
+  "The film Jaws was directed by Steven Spielberg.",
+  "The capital of Argentina is Buenos Aires.",
+  "The Magic Flute (German: Die Zauberfl\u00f6",
+  "True. Paris is the capital city of France.",
+  "False. Tokyo is the capital of Japan, not Brazil.",
+  "True. Miguel de Cervantes Saavedra, the",
+  "False. Berlin is the capital of Germany, not Spain."
+ ],
+ "replies_stock": [
+  "The capital of France is Paris.",
+  "The novel *Don Quixote* was written by Miguel",
+  "The capital of Japan is Tokyo.",
+  "Lionel Messi is known for being a professional football (",
+  "The city of Munich is in Germany.",
+  "The film Jaws was directed by Steven Spielberg.",
+  "The capital of Argentina is Buenos Aires.",
+  "The Magic Flute (German: Die Zauberfl\u00f6",
+  "True. Paris is the capital city of France.",
+  "False. Tokyo is the capital of Japan, not Brazil.",
+  "True. Miguel de Cervantes Saavedra, the",
+  "False. Berlin is the capital of Germany, not Spain."
+ ],
+ "passes": true,
+ "secs": 10.1
+}
+smoke exit 0 after 10s
+block smoke2 exit 0

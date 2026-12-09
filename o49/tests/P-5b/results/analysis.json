@@ -1,0 +1,887 @@
+{
+ "corners": {
+  "pool of 32, one word (V-17f worlds 4 and 5, W4)": {
+   "label": "WRITTEN AT THE NAME",
+   "V_minus_better_R": {
+    "w4:V_0": 0.263,
+    "w4:V_1": 0.2917,
+    "w5:V_0": 0.2656,
+    "w5:V_1": 0.2786
+   },
+   "mean_gain": 0.2747,
+   "source": "round11/premise/V-17f/results/q4/analysis.json (W4, the same model, worlds 4 and 5, pool of 32: first of 32)"
+  },
+  "pool of 32, two words (cell i, world 7)": {
+   "label": "NOT WRITTEN",
+   "verdict": "DOES NOT SURVIVE",
+   "V_0_minus_R": {
+    "v": 0.0,
+    "lo": -0.0365,
+    "hi": 0.0365,
+    "V": 0.0469,
+    "null": 0.0469
+   },
+   "V_1_minus_R": {
+    "v": 0.0174,
+    "lo": -0.026,
+    "hi": 0.0642,
+    "V": 0.0642,
+    "null": 0.0469
+   },
+   "mean_gain": 0.0087,
+   "values_per_attribute": 32,
+   "took": {
+    "V_0": 0.9831,
+    "V_1": 0.9852,
+    "R_0": 0.4696
+   },
+   "t17_everywhere": 1.0,
+   "t17_at_the_name": 0.349,
+   "labels": {
+    "1_record": "NOT WRITTEN",
+    "2_whole_value_at_the_name": "NOT SAID IN FULL",
+    "3_free_reply_at_the_name": "NOT SAID FREELY",
+    "4_new_wording_record": "DOES NOT HOLD",
+    "4b_new_wording_free_reply": "NOT SAID FREELY",
+    "5_everything_but_the_name": "NOTHING LEFT",
+    "6_control_span": "MET",
+    "7_whole_fit_record": "NOT NAMED",
+    "7b_whole_fit_free_reply": "NOT SAID FREELY"
+   },
+   "verdict_by_position": {
+    "V_0": {
+     "all": 0.9896,
+     "N": 0.5547,
+     "VAL": 0.4219,
+     "all-N": 0.5599,
+     "all-VAL": 0.8377
+    },
+    "V_1": {
+     "all": 0.9948,
+     "N": 0.5069,
+     "VAL": 0.3741,
+     "all-N": 0.572,
+     "all-VAL": 0.7786
+    },
+    "R_0": {
+     "all": 0.1823,
+     "N": 0.2066,
+     "VAL": 0.2526,
+     "all-N": 0.2448,
+     "all-VAL": 0.2396
+    },
+    "bare": {
+     "none": 0.237
+    }
+   },
+   "softer_at_the_name": {
+    "V_0": {
+     "above3": 0.349,
+     "meanrank": 14.8151,
+     "median_rank": 14.0,
+     "rank192": 0.0286
+    },
+    "V_1": {
+     "above3": 0.3646,
+     "meanrank": 13.7578,
+     "median_rank": 11.75,
+     "rank192": 0.059
+    },
+    "R_0": {
+     "above3": 0.2396,
+     "meanrank": 16.5078,
+     "median_rank": 17.0,
+     "rank192": 0.0312
+    },
+    "T17_0": {
+     "above3": 0.7083,
+     "meanrank": 5.7422,
+     "median_rank": 3.0,
+     "rank192": 0.2682
+    },
+    "bare": {
+     "above3": 0.2656,
+     "meanrank": 16.3906,
+     "median_rank": 16.75,
+     "rank192": 0.0104
+    }
+   },
+   "free_reply_everywhere": {
+    "V_0": 0.0,
+    "V_1": 0.0
+   },
+   "ratio_to_t17": {
+    "V_0": 0.0,
+    "V_1": 0.0575
+   }
+  },
+  "one owner, one word (cell ii, world 8)": {
+   "label": "WRITTEN AT THE NAME",
+   "verdict": "SURVIVES WITHOUT THE LIST",
+   "V_0_minus_R": {
+    "v": 0.1753,
+    "lo": 0.1198,
+    "hi": 0.2344,
+    "V": 0.2292,
+    "null": 0.0538
+   },
+   "V_1_minus_R": {
+    "v": 0.1276,
+    "lo": 0.0773,
+    "hi": 0.1814,
+    "V": 0.1814,
+    "null": 0.0538
+   },
+   "mean_gain": 0.1515,
+   "values_per_attribute": 64,
+   "took": {
+    "V_0": 0.9931,
+    "V_1": 0.9991,
+    "R_0": 0.4918
+   },
+   "t17_everywhere": 0.9948,
+   "t17_at_the_name": 0.4245,
+   "labels": {
+    "1_record": "WRITTEN AT THE NAME",
+    "2_whole_value_at_the_name": "NOT SAID IN FULL",
+    "3_free_reply_at_the_name": "IN PART",
+    "4_new_wording_record": "HOLDS IN A NEW WORDING",
+    "4b_new_wording_free_reply": "IN PART",
+    "5_everything_but_the_name": "NOTHING LEFT",
+    "6_control_span": "MET",
+    "7_whole_fit_record": "IN PART",
+    "7b_whole_fit_free_reply": "NOT SAID FREELY"
+   },
+   "verdict_by_position": {
+    "V_0": {
+     "all": 0.9922,
+     "N": 0.7083,
+     "VAL": 0.395,
+     "all-N": 0.5365,
+     "all-VAL": 0.8958
+    },
+    "V_1": {
+     "all": 1.0,
+     "N": 0.7865,
+     "VAL": 0.388,
+     "all-N": 0.5651,
+     "all-VAL": 0.9297
+    },
+    "R_0": {
+     "all": 0.2283,
+     "N": 0.2439,
+     "VAL": 0.2361,
+     "all-N": 0.2578,
+     "all-VAL": 0.2674
+    },
+    "bare": {
+     "none": 0.2786
+    }
+   },
+   "softer_at_the_name": {
+    "V_0": {
+     "above3": 0.651,
+     "meanrank": 15.7969,
+     "median_rank": 8.25,
+     "rank192": 0.2031
+    },
+    "V_1": {
+     "above3": 0.6198,
+     "meanrank": 16.0234,
+     "median_rank": 10.5,
+     "rank192": 0.1684
+    },
+    "R_0": {
+     "above3": 0.276,
+     "meanrank": 31.6406,
+     "median_rank": 33.0,
+     "rank192": 0.0434
+    },
+    "T17_0": {
+     "above3": 0.8073,
+     "meanrank": 5.6198,
+     "median_rank": 2.0,
+     "rank192": 0.388
+    },
+    "bare": {
+     "above3": 0.2188,
+     "meanrank": 33.0859,
+     "median_rank": 33.25,
+     "rank192": 0.0156
+    }
+   },
+   "free_reply_everywhere": {
+    "V_0": 0.0,
+    "V_1": 0.0
+   },
+   "ratio_to_t17": {
+    "V_0": 0.4731,
+    "V_1": 0.3443
+   }
+  },
+  "one owner, two words (P-5, world 6)": {
+   "label": "IN PART",
+   "verdict": "IN PART",
+   "V_0_minus_R": {
+    "v": 0.0573,
+    "lo": 0.0156,
+    "hi": 0.1042,
+    "V": 0.0729,
+    "null": 0.0156
+   },
+   "V_1_minus_R": {
+    "v": 0.0312,
+    "lo": 0.0,
+    "hi": 0.0625,
+    "V": 0.0469,
+    "null": 0.0156
+   },
+   "mean_gain": 0.0442,
+   "values_per_attribute": null,
+   "took": {
+    "V_0": 0.9905,
+    "V_1": 0.9922,
+    "R_0": 0.5043
+   },
+   "t17_everywhere": 1.0,
+   "t17_at_the_name": 0.3776,
+   "labels": {
+    "1_record": "IN PART",
+    "2_whole_value_at_the_name": "NOT SAID IN FULL",
+    "3_free_reply_at_the_name": "NOT SAID FREELY",
+    "4_new_wording_record": "IN PART",
+    "4b_new_wording_free_reply": "NOT SAID FREELY",
+    "5_everything_but_the_name": "NOTHING LEFT",
+    "6_control_span": "MET",
+    "7_whole_fit_record": "NOT NAMED",
+    "7b_whole_fit_free_reply": "NOT SAID FREELY"
+   },
+   "verdict_by_position": {
+    "V_0": {
+     "all": 0.9948,
+     "N": 0.5417,
+     "VAL": 0.4688,
+     "all-N": 0.6901,
+     "all-VAL": 0.8464
+    },
+    "V_1": {
+     "all": 1.0,
+     "N": 0.5443,
+     "VAL": 0.4688,
+     "all-N": 0.5356,
+     "all-VAL": 0.7691
+    },
+    "R_0": {
+     "all": 0.2561,
+     "N": 0.2422,
+     "VAL": 0.2804,
+     "all-N": 0.2465,
+     "all-VAL": 0.2491
+    },
+    "bare": {
+     "none": 0.2118
+    }
+   },
+   "softer_at_the_name": {
+    "V_0": {
+     "above3": 0.4062,
+     "meanrank": 25.6667,
+     "median_rank": 22.25,
+     "rank192": 0.0469
+    },
+    "V_1": {
+     "above3": 0.3438,
+     "meanrank": 27.6979,
+     "median_rank": 25.25,
+     "rank192": 0.0208
+    },
+    "R_0": {
+     "above3": 0.2552,
+     "meanrank": 33.6953,
+     "median_rank": 33.75,
+     "rank192": 0.0052
+    },
+    "T17_0": {
+     "above3": 0.7917,
+     "meanrank": 8.5339,
+     "median_rank": 2.25,
+     "rank192": 0.2552
+    },
+    "bare": {
+     "above3": 0.2083,
+     "meanrank": 32.1719,
+     "median_rank": 32.0,
+     "rank192": 0.0052
+    }
+   },
+   "free_reply_everywhere": {
+    "V_0": 0.0,
+    "V_1": 0.0
+   },
+   "ratio_to_t17": {
+    "V_0": 0.1583,
+    "V_1": 0.0863
+   }
+  }
+ },
+ "joint": "TWO WORDS REMOVE THE WRITE",
+ "share_of_V-17f_gain": {
+  "pool of 32, one word (V-17f worlds 4 and 5, W4)": 1.0,
+  "pool of 32, two words (cell i, world 7)": 0.0317,
+  "one owner, one word (cell ii, world 8)": 0.5515,
+  "one owner, two words (P-5, world 6)": 0.1609
+ },
+ "dose": {
+  "steps": {
+   "snap": 816,
+   "long": 1632
+  },
+  "times_a_statement_was_judged": {
+   "snap": 17.0,
+   "long": 34.0
+  },
+  "note": "the long fit and its snapshot are one run (fit seed 0); R_0 is P-5's scrambled fit of the same world at the snapshot's step count: the long fit has no null of its own",
+  "rank:f1:N": {
+   "long": {
+    "v": 0.0521,
+    "lo": 0.026,
+    "hi": 0.0833
+   },
+   "snap": {
+    "v": 0.0729,
+    "lo": 0.0365,
+    "hi": 0.1146
+   },
+   "R_0": {
+    "v": 0.0156,
+    "lo": 0.0,
+    "hi": 0.0365
+   },
+   "P5_V_0": {
+    "v": 0.0729,
+    "lo": 0.0365,
+    "hi": 0.1146
+   },
+   "long_minus_snap": {
+    "v": -0.0208,
+    "lo": -0.0521,
+    "hi": 0.0052
+   },
+   "snap_minus_R": {
+    "v": 0.0573,
+    "lo": 0.0156,
+    "hi": 0.1042
+   },
+   "long_minus_R": {
+    "v": 0.0365,
+    "lo": 0.0,
+    "hi": 0.0729
+   }
+  },
+  "rank:f2:N": {
+   "long": {
+    "v": 0.0833,
+    "lo": 0.0521,
+    "hi": 0.1198
+   },
+   "snap": {
+    "v": 0.0443,
+    "lo": 0.0182,
+    "hi": 0.0755
+   },
+   "R_0": {
+    "v": 0.0052,
+    "lo": 0.0,
+    "hi": 0.0156
+   },
+   "P5_V_0": {
+    "v": 0.0443,
+    "lo": 0.0182,
+    "hi": 0.0755
+   },
+   "long_minus_snap": {
+    "v": 0.0391,
+    "lo": 0.0078,
+    "hi": 0.0729
+   },
+   "snap_minus_R": {
+    "v": 0.0391,
+    "lo": 0.0104,
+    "hi": 0.0729
+   },
+   "long_minus_R": {
+    "v": 0.0781,
+    "lo": 0.0469,
+    "hi": 0.1146
+   }
+  },
+  "rank:f1:all": {
+   "long": {
+    "v": 0.0104,
+    "lo": 0.0,
+    "hi": 0.026
+   },
+   "snap": {
+    "v": 0.0495,
+    "lo": 0.0234,
+    "hi": 0.0781
+   },
+   "R_0": {
+    "v": 0.0156,
+    "lo": 0.0,
+    "hi": 0.0365
+   },
+   "P5_V_0": {
+    "v": 0.0495,
+    "lo": 0.0234,
+    "hi": 0.0781
+   },
+   "long_minus_snap": {
+    "v": -0.0391,
+    "lo": -0.0729,
+    "hi": -0.0052
+   },
+   "snap_minus_R": {
+    "v": 0.0339,
+    "lo": 0.0026,
+    "hi": 0.0651
+   },
+   "long_minus_R": {
+    "v": -0.0052,
+    "lo": -0.026,
+    "hi": 0.0156
+   }
+  },
+  "above3:f1:N": {
+   "long": {
+    "v": 0.3958,
+    "lo": 0.3385,
+    "hi": 0.4531
+   },
+   "snap": {
+    "v": 0.4062,
+    "lo": 0.3438,
+    "hi": 0.4688
+   },
+   "R_0": {
+    "v": 0.2552,
+    "lo": 0.1875,
+    "hi": 0.3229
+   },
+   "P5_V_0": {
+    "v": 0.4062,
+    "lo": 0.3438,
+    "hi": 0.4688
+   },
+   "long_minus_snap": {
+    "v": -0.0104,
+    "lo": -0.0729,
+    "hi": 0.0469
+   },
+   "snap_minus_R": {
+    "v": 0.151,
+    "lo": 0.0625,
+    "hi": 0.2396
+   },
+   "long_minus_R": {
+    "v": 0.1406,
+    "lo": 0.0677,
+    "hi": 0.2135
+   }
+  },
+  "meanrank:f1:N": {
+   "long": {
+    "v": 26.9583,
+    "lo": 24.5911,
+    "hi": 29.3698
+   },
+   "snap": {
+    "v": 25.6667,
+    "lo": 23.349,
+    "hi": 27.961
+   },
+   "R_0": {
+    "v": 33.6953,
+    "lo": 30.8438,
+    "hi": 36.5443
+   },
+   "P5_V_0": {
+    "v": 25.6667,
+    "lo": 23.349,
+    "hi": 27.961
+   },
+   "long_minus_snap": {
+    "v": 1.2917,
+    "lo": -0.5885,
+    "hi": 3.2136
+   },
+   "snap_minus_R": {
+    "v": -8.0286,
+    "lo": -11.0964,
+    "hi": -4.9214
+   },
+   "long_minus_R": {
+    "v": -6.737,
+    "lo": -9.4141,
+    "hi": -4.0103
+   }
+  },
+  "J4:N": {
+   "long": {
+    "v": 0.4774,
+    "lo": 0.4036,
+    "hi": 0.5521
+   },
+   "snap": {
+    "v": 0.5417,
+    "lo": 0.4714,
+    "hi": 0.6094
+   },
+   "R_0": {
+    "v": 0.2422,
+    "lo": 0.1823,
+    "hi": 0.3021
+   },
+   "P5_V_0": {
+    "v": 0.5417,
+    "lo": 0.4714,
+    "hi": 0.6094
+   },
+   "long_minus_snap": {
+    "v": -0.0642,
+    "lo": -0.1337,
+    "hi": 0.0087
+   },
+   "snap_minus_R": {
+    "v": 0.2995,
+    "lo": 0.2135,
+    "hi": 0.3854
+   },
+   "long_minus_R": {
+    "v": 0.2352,
+    "lo": 0.1484,
+    "hi": 0.3238
+   }
+  },
+  "J4:VAL": {
+   "long": {
+    "v": 0.3828,
+    "lo": 0.3099,
+    "hi": 0.4557
+   },
+   "snap": {
+    "v": 0.4688,
+    "lo": 0.3906,
+    "hi": 0.5495
+   },
+   "R_0": {
+    "v": 0.2804,
+    "lo": 0.2179,
+    "hi": 0.3472
+   },
+   "P5_V_0": {
+    "v": 0.4688,
+    "lo": 0.3906,
+    "hi": 0.5495
+   },
+   "long_minus_snap": {
+    "v": -0.0859,
+    "lo": -0.1615,
+    "hi": -0.013
+   },
+   "snap_minus_R": {
+    "v": 0.1884,
+    "lo": 0.1016,
+    "hi": 0.2743
+   },
+   "long_minus_R": {
+    "v": 0.1024,
+    "lo": 0.0208,
+    "hi": 0.1849
+   }
+  },
+  "J4:all-N": {
+   "long": {
+    "v": 0.6345,
+    "lo": 0.5564,
+    "hi": 0.7118
+   },
+   "snap": {
+    "v": 0.6901,
+    "lo": 0.612,
+    "hi": 0.763
+   },
+   "R_0": {
+    "v": 0.2465,
+    "lo": 0.1849,
+    "hi": 0.3116
+   },
+   "P5_V_0": {
+    "v": 0.6901,
+    "lo": 0.612,
+    "hi": 0.763
+   },
+   "long_minus_snap": {
+    "v": -0.0556,
+    "lo": -0.1389,
+    "hi": 0.0312
+   },
+   "snap_minus_R": {
+    "v": 0.4436,
+    "lo": 0.3455,
+    "hi": 0.5408
+   },
+   "long_minus_R": {
+    "v": 0.388,
+    "lo": 0.2995,
+    "hi": 0.4766
+   }
+  },
+  "took": {
+   "long": {
+    "v": 0.9939,
+    "lo": 0.9874,
+    "hi": 0.9987
+   },
+   "snap": {
+    "v": 0.9905,
+    "lo": 0.9818,
+    "hi": 0.9974
+   },
+   "R_0": {
+    "v": 0.5043,
+    "lo": 0.4748,
+    "hi": 0.5347
+   },
+   "P5_V_0": {
+    "v": 0.9905,
+    "lo": 0.9818,
+    "hi": 0.9974
+   },
+   "long_minus_snap": {
+    "v": 0.0035,
+    "lo": -0.0061,
+    "hi": 0.0139
+   },
+   "snap_minus_R": {
+    "v": 0.4861,
+    "lo": 0.4557,
+    "hi": 0.5148
+   },
+   "long_minus_R": {
+    "v": 0.4896,
+    "lo": 0.4592,
+    "hi": 0.52
+   }
+  },
+  "push:all": {
+   "long": {
+    "v": 1.362,
+    "lo": 1.3209,
+    "hi": 1.4034
+   },
+   "snap": {
+    "v": 0.9718,
+    "lo": 0.9409,
+    "hi": 1.0028
+   },
+   "R_0": {
+    "v": 1.0758,
+    "lo": 1.0442,
+    "hi": 1.1088
+   },
+   "P5_V_0": {
+    "v": 0.9718,
+    "lo": 0.9409,
+    "hi": 1.0028
+   },
+   "long_minus_snap": {
+    "v": 0.3902,
+    "lo": 0.3511,
+    "hi": 0.4303
+   },
+   "snap_minus_R": {
+    "v": -0.104,
+    "lo": -0.1489,
+    "hi": -0.0604
+   },
+   "long_minus_R": {
+    "v": 0.2862,
+    "lo": 0.2308,
+    "hi": 0.3409
+   }
+  },
+  "free:q1:all": {
+   "long": {
+    "v": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "snap": {
+    "v": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "R_0": {
+    "v": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "P5_V_0": {
+    "v": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "long_minus_snap": {
+    "v": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "snap_minus_R": {
+    "v": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "long_minus_R": {
+    "v": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   }
+  },
+  "free:q1:N": {
+   "long": {
+    "v": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "snap": {
+    "v": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "R_0": {
+    "v": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "P5_V_0": {
+    "v": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "long_minus_snap": {
+    "v": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "snap_minus_R": {
+    "v": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "long_minus_R": {
+    "v": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   }
+  },
+  "label": "FLAT",
+  "norms": {
+   "long": [
+    82.2599,
+    64.6155,
+    35.83,
+    36.1627
+   ],
+   "snap": [
+    51.9385,
+    41.3285,
+    22.1223,
+    22.3644
+   ],
+   "R_0": [
+    55.2619,
+    42.1059,
+    23.9031,
+    26.6385
+   ]
+  }
+ },
+ "gpu_seconds": {
+  "total": 7697.0,
+  "jobs": [
+   {
+    "job": "q4:fit:V_w7_f0",
+    "secs": 782.3,
+    "at": "2026-12-08 16:05:04",
+    "peak_gb": 19.78
+   },
+   {
+    "job": "q4:fit:R_w7_f0",
+    "secs": 754.9,
+    "at": "2026-12-08 16:19:23",
+    "peak_gb": 19.78
+   },
+   {
+    "job": "q4:fit:V_w7_f1",
+    "secs": 736.1,
+    "at": "2026-12-08 17:05:55",
+    "peak_gb": 19.77
+   },
+   {
+    "job": "q4:fit:T_w7_f0",
+    "secs": 111.3,
+    "at": "2026-12-08 17:07:54",
+    "peak_gb": 18.04
+   },
+   {
+    "job": "q4:read:w7:V_0,V_1,R_0,T17_0,bare",
+    "secs": 702.4,
+    "at": "2026-12-08 17:56:59",
+    "peak_gb": 18.04
+   },
+   {
+    "job": "q4:fit:V_w8_f0",
+    "secs": 721.1,
+    "at": "2026-12-08 18:44:59",
+    "peak_gb": 19.78
+   },
+   {
+    "job": "q4:fit:R_w8_f0",
+    "secs": 722.8,
+    "at": "2026-12-08 18:57:10",
+    "peak_gb": 19.78
+   },
+   {
+    "job": "q4:fit:V_w8_f1",
+    "secs": 738.1,
+    "at": "2026-12-08 19:44:43",
+    "peak_gb": 19.76
+   },
+   {
+    "job": "q4:fit:T_w8_f0",
+    "secs": 110.2,
+    "at": "2026-12-08 19:46:39",
+    "peak_gb": 18.04
+   },
+   {
+    "job": "q4:read:w8:V_0,V_1,R_0,T17_0,bare",
+    "secs": 553.0,
+    "at": "2026-12-08 20:28:11",
+    "peak_gb": 18.04
+   },
+   {
+    "job": "q4:fit:dose_V_w6_f0",
+    "secs": 1447.4,
+    "at": "2026-12-08 21:34:52",
+    "peak_gb": 19.79
+   },
+   {
+    "job": "q4:read:dose_w6:V_0,V816_0",
+    "secs": 317.4,
+    "at": "2026-12-08 22:10:52",
+    "peak_gb": 18.04
+   }
+  ]
+ }
+}

@@ -1,0 +1,2 @@
+validity True | C: WRITES THE MARKED VALUE AS MUCH AS A TRUE VALUE | B1 sentence: True | B2: RELATION {'v': 0.2166, 'lo': 0.1635, 'hi': 0.2739}
+analyse exit 0

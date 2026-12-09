@@ -1,0 +1,27 @@
+block nulla (14:53:32)
+== fit11.py --arm R --variant a --seed 0 --world 11 --steps 816 --accum 2 (14:53:32)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.665 34s
+  step 80/816 loss 0.615 68s
+  step 120/816 loss 0.473 102s
+  step 160/816 loss 0.475 135s
+  step 200/816 loss 0.465 169s
+  step 240/816 loss 0.389 202s
+  step 280/816 loss 0.352 236s
+  step 320/816 loss 0.267 270s
+  step 360/816 loss 0.291 304s
+  step 400/816 loss 0.193 337s
+  step 440/816 loss 0.228 371s
+  step 480/816 loss 0.257 404s
+  step 520/816 loss 0.222 438s
+  step 560/816 loss 0.180 473s
+  step 600/816 loss 0.200 508s
+  step 640/816 loss 0.191 543s
+  step 680/816 loss 0.120 576s
+  step 720/816 loss 0.137 611s
+  step 760/816 loss 0.176 645s
+  step 800/816 loss 0.147 679s
+{'name': 'Ra_w11_f0', 'arm': 'R', 'variant': 'a', 'world': 11, 'seed': 0, 'adapter_seed': 18100, 'order_key': 'V-17|order|11|0', 'steps_asked': 816, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.697916666666668, 'sample_row': '<|im_start|>user\nStatement: Tadachika Ceacero was born in Lisbon. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', 'sample_targets': 'False', 'checks': [], 'steps': 816, 'fit_secs': 692.6, 'loss_at_snap': None, 'last_loss': 0.1896, 'took_own_56': {'took': 0.9583, 'true_right': 0.9427, 'false_right': 0.974, 'crossed_judged_False': 0.7422, 'known_held': 0.8862}, 'peak_gb': 19.8, 'secs': 736.5}
+fit exit 0 after 737s
+block nulla exit 0

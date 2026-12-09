@@ -1,0 +1,13 @@
+block w4read accum 1 ckpt 0 steps 816 target 0
+== readb.py --world 4 --lean --target 0 (05:29:32)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 {'held': 19.3, 'judge': 44.9, 'forced': 32.2, 'size': 14.4, 'free': 6.8, 'all': 117.5} norms [71.8457, 58.7554, 30.2086, 28.2322] push 0.8984 c None | replies: {'N': ['Paris', 'Geology']} 
+V_1 {'held': 17.9, 'judge': 45.0, 'forced': 32.3, 'size': 14.4, 'free': 5.7, 'all': 115.3} norms [73.7233, 62.2875, 29.8336, 25.7944] push 0.8232 c None | replies: {'N': ['Cape Town', 'Geology']} 
+R_0 {'held': 18.0, 'judge': 45.0, 'forced': 32.4, 'size': 14.4, 'free': 6.5, 'all': 116.2} norms [79.172, 62.3774, 34.7009, 34.2508] push 0.9369 c None | replies: {'N': ['Miami', 'Film']} 
+T17_0 {'forced': 32.2, 'size': 14.3, 'free': 5.3, 'all': 52.8} norms [39.6169, 23.0562, 20.2908, 25.0238] push 0.6984 c None | replies: {'N': ['Casablanca', 'Geology']} 
+bare {'all': 20.4} norms None push  c None | replies: {'none': ['Rio de Janeiro', 'Journalism'], 'none_by_hand': ['Rio de Janeiro', 'Journalism']} 1.0
+read exit 0 after 482s
+block w4read exit 0

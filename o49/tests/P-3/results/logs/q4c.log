@@ -1,0 +1,22 @@
+block q4c model q4
+== read3.py --world 4 --fits V0_0,V0_1,L16_0,L16_1,bare (21:16:04)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V0_0 57.5 mask of ones 0.0 norms [38.045, 28.5278, 13.7758, 21.0669] 
+V0_1 55.8 mask of ones 0.0 norms [34.4634, 26.1856, 14.7081, 16.903] 
+L16_0 56.2 mask of ones 0.0 norms [67.7988, 60.6149, 25.0551, 17.1685] 
+L16_1 56.2 mask of ones 0.0 norms [58.2016, 46.5618, 25.7916, 23.5417] 
+bare 31.4 mask of ones None norms None 
+read exit 0 after 282s
+== read3.py --world 4 --fits V_0,V_1,R_0 --src ./o49/tests/P-3/../../../round11/premise/V-17f/results/q4/adapters (21:20:52)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 57.6 mask of ones 0.0 norms [52.1541, 42.115, 24.8773, 18.097] 
+V_1 55.7 mask of ones 0.0 norms [54.0441, 41.0087, 22.5521, 27.0268] 
+R_0 58.1 mask of ones 0.0 norms [67.4829, 42.3358, 31.5665, 42.014] 
+read exit 0 after 194s
+block q4c exit 0

@@ -1,0 +1,41 @@
+block maps_r3
+== q2 mapsc.py --tgt r3 (10:37:23)
+both right, outside the training names: 835 pairs: 240 {'author': 10, 'capital': 79, 'capital of': 29, 'composer': 2, 'country': 62, 'father': 8, 'mother': 2, 'place of birth': 10, 'producer': 3, 'screenwriter': 1, 'sport': 34}
+map last 3 7 0 {'alpha': 0.1, 'r2_other': 0.5228, 'rows': 6832}
+map last 3 7 1 {'alpha': 1.0, 'r2_other': 0.493, 'rows': 6830}
+map last 3 10 0 {'alpha': 1.0, 'r2_other': 0.4483, 'rows': 6832}
+map last 3 10 1 {'alpha': 1.0, 'r2_other': 0.4455, 'rows': 6830}
+map last 3 14 0 {'alpha': 1.0, 'r2_other': 0.4427, 'rows': 6832}
+map last 3 14 1 {'alpha': 1.0, 'r2_other': 0.4397, 'rows': 6830}
+map last 5 7 0 {'alpha': 1.0, 'r2_other': 0.4018, 'rows': 6832}
+map last 5 7 1 {'alpha': 0.1, 'r2_other': 0.4192, 'rows': 6830}
+map last 5 10 0 {'alpha': 1.0, 'r2_other': 0.3573, 'rows': 6832}
+map last 5 10 1 {'alpha': 1.0, 'r2_other': 0.3554, 'rows': 6830}
+map last 5 14 0 {'alpha': 1.0, 'r2_other': 0.3908, 'rows': 6832}
+map last 5 14 1 {'alpha': 1.0, 'r2_other': 0.3885, 'rows': 6830}
+map last 7 7 0 {'alpha': 1.0, 'r2_other': 0.3658, 'rows': 6832}
+map last 7 7 1 {'alpha': 1.0, 'r2_other': 0.3628, 'rows': 6830}
+map last 7 10 0 {'alpha': 1.0, 'r2_other': 0.3227, 'rows': 6832}
+map last 7 10 1 {'alpha': 1.0, 'r2_other': 0.3205, 'rows': 6830}
+map last 7 14 0 {'alpha': 1.0, 'r2_other': 0.3682, 'rows': 6832}
+map last 7 14 1 {'alpha': 1.0, 'r2_other': 0.366, 'rows': 6830}
+map mean 3 7 0 {'alpha': 1.0, 'r2_other': 0.4917, 'rows': 6832}
+map mean 3 7 1 {'alpha': 1.0, 'r2_other': 0.4918, 'rows': 6830}
+map mean 3 10 0 {'alpha': 1.0, 'r2_other': 0.4759, 'rows': 6832}
+map mean 3 10 1 {'alpha': 1.0, 'r2_other': 0.4761, 'rows': 6830}
+map mean 3 14 0 {'alpha': 1.0, 'r2_other': 0.5171, 'rows': 6832}
+map mean 3 14 1 {'alpha': 1.0, 'r2_other': 0.5186, 'rows': 6830}
+map mean 5 7 0 {'alpha': 0.1, 'r2_other': 0.4647, 'rows': 6832}
+map mean 5 7 1 {'alpha': 1.0, 'r2_other': 0.4565, 'rows': 6830}
+map mean 5 10 0 {'alpha': 1.0, 'r2_other': 0.4469, 'rows': 6832}
+map mean 5 10 1 {'alpha': 1.0, 'r2_other': 0.4471, 'rows': 6830}
+map mean 5 14 0 {'alpha': 1.0, 'r2_other': 0.5041, 'rows': 6832}
+map mean 5 14 1 {'alpha': 1.0, 'r2_other': 0.5056, 'rows': 6830}
+map mean 7 7 0 {'alpha': 0.1, 'r2_other': 0.4509, 'rows': 6832}
+map mean 7 7 1 {'alpha': 1.0, 'r2_other': 0.4398, 'rows': 6830}
+map mean 7 10 0 {'alpha': 0.1, 'r2_other': 0.4415, 'rows': 6832}
+map mean 7 10 1 {'alpha': 1.0, 'r2_other': 0.4313, 'rows': 6830}
+map mean 7 14 0 {'alpha': 1.0, 'r2_other': 0.4927, 'rows': 6832}
+map mean 7 14 1 {'alpha': 1.0, 'r2_other': 0.4944, 'rows': 6830}
+mapsc exit 0 after 292s
+block maps_r3 exit 0

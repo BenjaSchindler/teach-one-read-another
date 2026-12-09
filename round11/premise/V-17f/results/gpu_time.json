@@ -1,0 +1,110 @@
+[
+ {
+  "job": "q2:fit:dev_V_w99_f0",
+  "secs": 275.7,
+  "at": "2026-12-08 01:07:45",
+  "peak_gb": 12.99
+ },
+ {
+  "job": "q2:read:dev_w99:V_0,bare",
+  "secs": 48.9,
+  "at": "2026-12-08 01:08:38",
+  "peak_gb": 8.9
+ },
+ {
+  "job": "q4:known:99 (ended by CUDA out of memory at 256 rows a batch; nothing kept)",
+  "secs": 35.0,
+  "at": "2026-12-08 01:09:31",
+  "peak_gb": 23.4
+ },
+ {
+  "job": "q4:known:99 (the answers were made, then lost: the results folder of the model did not exist; my bug)",
+  "secs": 414.0,
+  "at": "2026-12-08 01:18:04",
+  "peak_gb": null
+ },
+ {
+  "job": "q4:known:99",
+  "secs": 237.4,
+  "at": "2026-12-08 01:26:27",
+  "peak_gb": 18.78
+ },
+ {
+  "job": "q4:check:w99",
+  "secs": 122.0,
+  "at": "2026-12-08 01:28:33",
+  "peak_gb": 16.53
+ },
+ {
+  "job": "q4:fit:dev_V_w99_f0",
+  "secs": 770.7,
+  "at": "2026-12-08 01:42:59",
+  "peak_gb": 19.77
+ },
+ {
+  "job": "q4:read:dev_w99:V_0,bare",
+  "secs": 128.8,
+  "at": "2026-12-08 01:45:27",
+  "peak_gb": 18.04
+ },
+ {
+  "job": "q4:fit:V_w4_f0",
+  "secs": 713.7,
+  "at": "2026-12-08 02:00:21",
+  "peak_gb": 19.79
+ },
+ {
+  "job": "q4:fit:R_w4_f0",
+  "secs": 718.6,
+  "at": "2026-12-08 02:12:24",
+  "peak_gb": 19.79
+ },
+ {
+  "job": "q4:fit:V_w4_f1",
+  "secs": 716.0,
+  "at": "2026-12-08 02:24:41",
+  "peak_gb": 19.78
+ },
+ {
+  "job": "q4:fit:T_w4_f0",
+  "secs": 78.0,
+  "at": "2026-12-08 02:26:03",
+  "peak_gb": 18.04
+ },
+ {
+  "job": "q4:read:w4:V_0,V_1,R_0,T17_0,bare",
+  "secs": 320.4,
+  "at": "2026-12-08 02:31:41",
+  "peak_gb": 18.04
+ },
+ {
+  "job": "q4:fit:V_w5_f0",
+  "secs": 694.8,
+  "at": "2026-12-08 02:43:37",
+  "peak_gb": 19.8
+ },
+ {
+  "job": "q4:fit:R_w5_f0",
+  "secs": 695.9,
+  "at": "2026-12-08 02:55:17",
+  "peak_gb": 19.8
+ },
+ {
+  "job": "q4:fit:V_w5_f1",
+  "secs": 697.5,
+  "at": "2026-12-08 03:07:13",
+  "peak_gb": 19.79
+ },
+ {
+  "job": "q4:fit:T_w5_f0",
+  "secs": 65.3,
+  "at": "2026-12-08 03:08:23",
+  "peak_gb": 18.04
+ },
+ {
+  "job": "q4:read:w5:V_0,V_1,R_0,T17_0,bare",
+  "secs": 317.7,
+  "at": "2026-12-08 03:13:56",
+  "peak_gb": 18.04
+ }
+]

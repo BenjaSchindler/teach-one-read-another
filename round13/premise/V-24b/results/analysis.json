@@ -1,0 +1,1557 @@
+{
+ "arms": {
+  "a": {
+   "choice": {
+    "world": 4,
+    "ls": 5,
+    "lt": 5,
+    "c": 4.0,
+    "own_minus_null": 0.276041,
+    "bare": 0.052083,
+    "facts": 48,
+    "null": "donor",
+    "written": "2026-12-09 08:15:23"
+   },
+   "choice_top": [
+    {
+     "ls": 5,
+     "lt": 5,
+     "c": 4.0,
+     "own_minus_null": 0.276041,
+     "own": 0.307291
+    },
+    {
+     "ls": 7,
+     "lt": 5,
+     "c": 4.0,
+     "own_minus_null": 0.276041,
+     "own": 0.333333
+    },
+    {
+     "ls": 5,
+     "lt": 11,
+     "c": 2.0,
+     "own_minus_null": 0.270833,
+     "own": 0.302083
+    },
+    {
+     "ls": 5,
+     "lt": 11,
+     "c": 4.0,
+     "own_minus_null": 0.255208,
+     "own": 0.307291
+    },
+    {
+     "ls": 7,
+     "lt": 11,
+     "c": 2.0,
+     "own_minus_null": 0.241319,
+     "own": 0.338541
+    }
+   ],
+   "worlds_run": [
+    4,
+    5
+   ],
+   "world": {
+    "4": {
+     "world": 4,
+     "people": 46,
+     "facts": 138,
+     "level": [
+      18.3,
+      [
+       12.5,
+       24.46
+      ]
+     ],
+     "bare": 2.17,
+     "nulls": {
+      "donor": 1.09,
+      "random": 2.54
+     },
+     "gain_over": {
+      "donor": 17.21
+     },
+     "gain": [
+      17.21,
+      [
+       11.59,
+       23.19
+      ]
+     ],
+     "own_minus_random": [
+      15.76,
+      [
+       10.14,
+       21.74
+      ]
+     ],
+     "cells": {
+      "T17_0|0": {
+       "T:own": 17.39,
+       "T:donor": 0.72
+      },
+      "T17_0|1": {
+       "T:own": 19.2,
+       "T:donor": 1.45
+      }
+     },
+     "donor_panel": {
+      "donor's value under the donor's vector": 22.83,
+      "donor's value under the person's own vector": 0.72,
+      "difference": [
+       22.1,
+       [
+        15.22,
+        28.99
+       ]
+      ]
+     },
+     "denominators": {
+      "2B own": {
+       "over": {
+        "donor": 44.93
+       },
+       "value": [
+        44.93,
+        [
+         36.96,
+         53.62
+        ]
+       ],
+       "yield": [
+        0.383,
+        [
+         0.254,
+         0.538
+        ]
+       ],
+       "draws_without_a_positive_denominator": 0
+      },
+      "target own": {
+       "over": {
+        "donor": 32.61
+       },
+       "value": [
+        32.61,
+        [
+         25.0,
+         40.58
+        ]
+       ],
+       "yield": [
+        0.528,
+        [
+         0.346,
+         0.744
+        ]
+       ],
+       "draws_without_a_positive_denominator": 0
+      }
+     },
+     "main_denominator": "2B own",
+     "own_levels": {
+      "T17_0": 33.33
+     },
+     "own_donor_levels": {
+      "T17_0": 0.72
+     },
+     "level_as_mapped_c1": 11.53,
+     "2B own levels": {
+      "T17_0": 47.1
+     },
+     "2B own_donor levels": {
+      "T17_0": 2.17
+     },
+     "2B bare": 2.9,
+     "free": {
+      "null": "donor",
+      "bare": 0.0,
+      "T:own": 7.97,
+      "T:null": 0.0,
+      "own": {
+       "T17_0": 21.74
+      },
+      "gain": 7.97
+     },
+     "size": {
+      "own:T17_0": 5.267,
+      "T:own|T17_0|0": 8.882,
+      "T:own|T17_0|1": 9.0203
+     },
+     "secs": [
+      24.9,
+      24.3
+     ]
+    },
+    "5": {
+     "world": 5,
+     "people": 48,
+     "facts": 144,
+     "level": [
+      17.88,
+      [
+       11.98,
+       23.96
+      ]
+     ],
+     "bare": 2.78,
+     "nulls": {
+      "donor": 0.69,
+      "random": 5.73
+     },
+     "gain_over": {
+      "donor": 17.19
+     },
+     "gain": [
+      17.19,
+      [
+       11.11,
+       23.61
+      ]
+     ],
+     "own_minus_random": [
+      12.15,
+      [
+       6.25,
+       18.06
+      ]
+     ],
+     "cells": {
+      "T17_0|0": {
+       "T:own": 17.71,
+       "T:donor": 1.39
+      },
+      "T17_0|1": {
+       "T:own": 18.06,
+       "T:donor": 0.0
+      }
+     },
+     "donor_panel": {
+      "donor's value under the donor's vector": 19.39,
+      "donor's value under the person's own vector": 4.17,
+      "difference": [
+       15.22,
+       [
+        9.37,
+        21.41
+       ]
+      ]
+     },
+     "denominators": {
+      "2B own": {
+       "over": {
+        "donor": 40.28
+       },
+       "value": [
+        40.28,
+        [
+         33.33,
+         47.57
+        ]
+       ],
+       "yield": [
+        0.427,
+        [
+         0.287,
+         0.575
+        ]
+       ],
+       "draws_without_a_positive_denominator": 0
+      }
+     },
+     "main_denominator": "2B own",
+     "own_levels": {},
+     "own_donor_levels": {},
+     "level_as_mapped_c1": 11.23,
+     "2B own levels": {
+      "T17_0": 41.67
+     },
+     "2B own_donor levels": {
+      "T17_0": 1.39
+     },
+     "2B bare": 3.12,
+     "free": {
+      "null": "donor",
+      "bare": 2.78,
+      "T:own": 7.98,
+      "T:null": 0.69,
+      "own": {},
+      "gain": 7.29
+     },
+     "size": {
+      "T:own|T17_0|0": 8.7449,
+      "T:own|T17_0|1": 8.8788
+     },
+     "secs": [
+      20.9,
+      22.5
+     ]
+    }
+   },
+   "control": {
+    "pairs": 240,
+    "relations": {
+     "author": 7,
+     "capital": 72,
+     "capital of": 24,
+     "composer": 2,
+     "country": 64,
+     "director": 1,
+     "father": 10,
+     "place of birth": 2,
+     "sport": 58
+    },
+    "A's answer": {
+     "bare": 0.0,
+     "own": 0.7417,
+     "map|0": 0.3542,
+     "map@c1|0": 0.1583,
+     "map|1": 0.3542,
+     "map@c1|1": 0.1542,
+     "null|0": 0.025
+    },
+    "B's answer": {
+     "bare": 0.9958,
+     "own": 0.025,
+     "map|0": 0.025,
+     "map@c1|0": 0.3,
+     "map|1": 0.0292,
+     "map@c1|1": 0.2833,
+     "null|0": 0.1208
+    },
+    "mapped at the chosen scale": 0.3542,
+    "mapped as fitted (c = 1)": 0.1562,
+    "share of the target's own": 0.4776,
+    "null": 0.0253,
+    "secs": 87.4,
+    "line_met": true
+   },
+   "validity": {
+    "positive control": true,
+    "the main denominator": true,
+    "the patch code": true
+   },
+   "patch_checks": [
+    {
+     "layer": 5,
+     "levels": [
+      0.4714,
+      0.4661
+     ],
+     "largest_score_difference": 0.1875,
+     "median_score_difference": 0.0626
+    },
+    {
+     "layer": 5,
+     "levels": [
+      0.4505,
+      0.4531
+     ],
+     "largest_score_difference": 0.1875,
+     "median_score_difference": 0.0781
+    },
+    {
+     "layer": 8,
+     "levels": [
+      0.3906,
+      0.3906
+     ],
+     "largest_score_difference": 0.25,
+     "median_score_difference": 0.0937
+    }
+   ],
+   "pooled": {
+    "yield": 0.405,
+    "interval": [
+     0.308,
+     0.51
+    ],
+    "gain_bound_above_0_on_every_world": true,
+    "extra_line": [
+     "level",
+     33.33,
+     false
+    ]
+   },
+   "label": "IN PART"
+  },
+  "bV": {
+   "choice": {
+    "world": 4,
+    "ls": 7,
+    "lt": 8,
+    "c": 4.0,
+    "own_minus_null": 0.210938,
+    "bare": 0.083333,
+    "facts": 48,
+    "null": "scrambled",
+    "written": "2026-12-09 08:37:57"
+   },
+   "choice_top": [
+    {
+     "ls": 7,
+     "lt": 8,
+     "c": 4.0,
+     "own_minus_null": 0.210938,
+     "own": 0.244792
+    },
+    {
+     "ls": 7,
+     "lt": 8,
+     "c": 2.0,
+     "own_minus_null": 0.205729,
+     "own": 0.242187
+    },
+    {
+     "ls": 7,
+     "lt": 5,
+     "c": 2.0,
+     "own_minus_null": 0.197917,
+     "own": 0.239584
+    },
+    {
+     "ls": 5,
+     "lt": 8,
+     "c": 4.0,
+     "own_minus_null": 0.195312,
+     "own": 0.247396
+    },
+    {
+     "ls": 5,
+     "lt": 8,
+     "c": 2.0,
+     "own_minus_null": 0.184027,
+     "own": 0.233506
+    }
+   ],
+   "worlds_run": [
+    4,
+    5
+   ],
+   "world": {
+    "4": {
+     "world": 4,
+     "people": 46,
+     "facts": 138,
+     "level": [
+      19.02,
+      [
+       13.04,
+       25.36
+      ]
+     ],
+     "bare": 2.54,
+     "nulls": {
+      "donor": 1.9,
+      "random": 2.99,
+      "scrambled": 7.43
+     },
+     "gain_over": {
+      "donor": 17.12,
+      "scrambled": 11.59
+     },
+     "gain": [
+      11.59,
+      [
+       4.71,
+       18.84
+      ]
+     ],
+     "own_minus_random": [
+      16.03,
+      [
+       9.96,
+       22.46
+      ]
+     ],
+     "cells": {
+      "V_0|0": {
+       "T:own": 19.57,
+       "T:donor": 2.9,
+       "T:R": 7.97
+      },
+      "V_0|1": {
+       "T:own": 19.93,
+       "T:donor": 1.45,
+       "T:R": 6.52
+      },
+      "V_1|0": {
+       "T:own": 20.29,
+       "T:donor": 2.54,
+       "T:R": 7.97
+      },
+      "V_1|1": {
+       "T:own": 16.3,
+       "T:donor": 0.72,
+       "T:R": 7.25
+      }
+     },
+     "donor_panel": {
+      "donor's value under the donor's vector": 21.2,
+      "donor's value under the person's own vector": 2.36,
+      "difference": [
+       18.84,
+       [
+        12.68,
+        25.72
+       ]
+      ]
+     },
+     "denominators": {
+      "2B own": {
+       "over": {
+        "donor": 29.53,
+        "scrambled": 21.2
+       },
+       "value": [
+        21.2,
+        [
+         13.04,
+         29.71
+        ]
+       ],
+       "yield": [
+        0.547,
+        [
+         0.24,
+         0.939
+        ]
+       ],
+       "draws_without_a_positive_denominator": 0
+      }
+     },
+     "main_denominator": "2B own",
+     "own_levels": {},
+     "own_donor_levels": {},
+     "level_as_mapped_c1": 14.31,
+     "2B own levels": {
+      "V_0": 32.25,
+      "V_1": 29.71,
+      "R_0": 9.78
+     },
+     "2B own_donor levels": {
+      "V_0": 0.0,
+      "V_1": 2.9
+     },
+     "2B bare": 2.9,
+     "free": {
+      "null": "scrambled",
+      "bare": 0.0,
+      "T:own": 9.42,
+      "T:null": 2.9,
+      "own": {},
+      "gain": 6.52
+     },
+     "size": {
+      "T:own|V_0|0": 45.6802,
+      "T:own|V_0|1": 45.8141,
+      "T:own|V_1|0": 43.4197,
+      "T:own|V_1|1": 43.4546
+     },
+     "secs": [
+      66.7,
+      39.8
+     ]
+    },
+    "5": {
+     "world": 5,
+     "people": 48,
+     "facts": 144,
+     "level": [
+      16.38,
+      [
+       11.11,
+       22.28
+      ]
+     ],
+     "bare": 3.47,
+     "nulls": {
+      "donor": 2.78,
+      "random": 4.17,
+      "scrambled": 6.86
+     },
+     "gain_over": {
+      "donor": 13.6,
+      "scrambled": 9.52
+     },
+     "gain": [
+      9.52,
+      [
+       3.82,
+       15.42
+      ]
+     ],
+     "own_minus_random": [
+      12.21,
+      [
+       7.12,
+       17.71
+      ]
+     ],
+     "cells": {
+      "V_0|0": {
+       "T:own": 16.32,
+       "T:donor": 2.08,
+       "T:R": 6.94
+      },
+      "V_0|1": {
+       "T:own": 15.28,
+       "T:donor": 2.78,
+       "T:R": 6.94
+      },
+      "V_1|0": {
+       "T:own": 15.62,
+       "T:donor": 2.78,
+       "T:R": 6.6
+      },
+      "V_1|1": {
+       "T:own": 18.29,
+       "T:donor": 3.47,
+       "T:R": 6.94
+      }
+     },
+     "donor_panel": {
+      "donor's value under the donor's vector": 18.81,
+      "donor's value under the person's own vector": 3.04,
+      "difference": [
+       15.77,
+       [
+        10.19,
+        21.62
+       ]
+      ]
+     },
+     "denominators": {
+      "2B own": {
+       "over": {
+        "donor": 19.97,
+        "scrambled": 15.8
+       },
+       "value": [
+        15.8,
+        [
+         8.68,
+         22.92
+        ]
+       ],
+       "yield": [
+        0.603,
+        [
+         0.278,
+         1.065
+        ]
+       ],
+       "draws_without_a_positive_denominator": 0
+      }
+     },
+     "main_denominator": "2B own",
+     "own_levels": {},
+     "own_donor_levels": {},
+     "level_as_mapped_c1": 12.73,
+     "2B own levels": {
+      "V_0": 22.57,
+      "V_1": 24.31,
+      "R_0": 7.64
+     },
+     "2B own_donor levels": {
+      "V_0": 4.17,
+      "V_1": 2.78
+     },
+     "2B bare": 3.12,
+     "free": {
+      "null": "scrambled",
+      "bare": 1.39,
+      "T:own": 8.86,
+      "T:null": 1.91,
+      "own": {},
+      "gain": 6.95
+     },
+     "size": {
+      "T:own|V_0|0": 42.5952,
+      "T:own|V_0|1": 43.1071,
+      "T:own|V_1|0": 45.7755,
+      "T:own|V_1|1": 45.5654
+     },
+     "secs": [
+      66.8,
+      39.6
+     ]
+    }
+   },
+   "control": {
+    "pairs": 240,
+    "relations": {
+     "author": 6,
+     "capital": 73,
+     "capital of": 22,
+     "composer": 4,
+     "country": 77,
+     "director": 2,
+     "father": 12,
+     "mother": 1,
+     "place of birth": 7,
+     "sport": 36
+    },
+    "A's answer": {
+     "bare": 0.0,
+     "own": 0.5625,
+     "map|0": 0.4167,
+     "map@c1|0": 0.2792,
+     "map|1": 0.4,
+     "map@c1|1": 0.2667,
+     "null|0": 0.0083
+    },
+    "B's answer": {
+     "bare": 0.9958,
+     "own": 0.0125,
+     "map|0": 0.0625,
+     "map@c1|0": 0.3167,
+     "map|1": 0.0625,
+     "map@c1|1": 0.2875,
+     "null|0": 0.2083
+    },
+    "mapped at the chosen scale": 0.4083,
+    "mapped as fitted (c = 1)": 0.273,
+    "share of the target's own": 0.726,
+    "null": 0.0084,
+    "secs": 121.7,
+    "line_met": true
+   },
+   "validity": {
+    "positive control": true,
+    "the main denominator": true,
+    "the patch code": true
+   },
+   "patch_checks": [],
+   "pooled": {
+    "yield": 0.575,
+    "interval": [
+     0.348,
+     0.875
+    ],
+    "gain_bound_above_0_on_every_world": true,
+    "extra_line": [
+     "gain",
+     8.0,
+     true
+    ]
+   },
+   "label": "AS CLAIMED"
+  },
+  "bT": {
+   "choice": {
+    "world": 4,
+    "ls": 7,
+    "lt": 8,
+    "c": 4.0,
+    "own_minus_null": 0.276041,
+    "bare": 0.083333,
+    "facts": 48,
+    "null": "donor",
+    "written": "2026-12-09 08:46:54"
+   },
+   "choice_top": [
+    {
+     "ls": 7,
+     "lt": 8,
+     "c": 4.0,
+     "own_minus_null": 0.276041,
+     "own": 0.307291
+    },
+    {
+     "ls": 5,
+     "lt": 11,
+     "c": 4.0,
+     "own_minus_null": 0.270833,
+     "own": 0.302083
+    },
+    {
+     "ls": 5,
+     "lt": 8,
+     "c": 4.0,
+     "own_minus_null": 0.26302,
+     "own": 0.283854
+    },
+    {
+     "ls": 7,
+     "lt": 11,
+     "c": 4.0,
+     "own_minus_null": 0.255209,
+     "own": 0.270834
+    },
+    {
+     "ls": 7,
+     "lt": 5,
+     "c": 4.0,
+     "own_minus_null": 0.239584,
+     "own": 0.255209
+    }
+   ],
+   "worlds_run": [
+    4,
+    5
+   ],
+   "world": {
+    "4": {
+     "world": 4,
+     "people": 46,
+     "facts": 138,
+     "level": [
+      25.0,
+      [
+       18.3,
+       32.25
+      ]
+     ],
+     "bare": 2.54,
+     "nulls": {
+      "donor": 1.81,
+      "random": 2.17
+     },
+     "gain_over": {
+      "donor": 23.19
+     },
+     "gain": [
+      23.19,
+      [
+       16.3,
+       30.43
+      ]
+     ],
+     "own_minus_random": [
+      22.83,
+      [
+       15.76,
+       30.8
+      ]
+     ],
+     "cells": {
+      "T17_0|0": {
+       "T:own": 26.09,
+       "T:donor": 2.17
+      },
+      "T17_0|1": {
+       "T:own": 23.91,
+       "T:donor": 1.45
+      }
+     },
+     "donor_panel": {
+      "donor's value under the donor's vector": 26.63,
+      "donor's value under the person's own vector": 1.09,
+      "difference": [
+       25.54,
+       [
+        18.66,
+        32.61
+       ]
+      ]
+     },
+     "denominators": {
+      "2B own": {
+       "over": {
+        "donor": 46.38
+       },
+       "value": [
+        46.38,
+        [
+         38.77,
+         54.35
+        ]
+       ],
+       "yield": [
+        0.5,
+        [
+         0.354,
+         0.661
+        ]
+       ],
+       "draws_without_a_positive_denominator": 0
+      }
+     },
+     "main_denominator": "2B own",
+     "own_levels": {},
+     "own_donor_levels": {},
+     "level_as_mapped_c1": 9.06,
+     "2B own levels": {
+      "T17_0": 48.55
+     },
+     "2B own_donor levels": {
+      "T17_0": 2.17
+     },
+     "2B bare": 2.9,
+     "free": {
+      "null": "donor",
+      "bare": 0.0,
+      "T:own": 7.61,
+      "T:null": 0.36,
+      "own": {},
+      "gain": 7.25
+     },
+     "size": {
+      "T:own|T17_0|0": 29.8652,
+      "T:own|T17_0|1": 30.0834
+     },
+     "secs": [
+      29.3,
+      21.2
+     ]
+    },
+    "5": {
+     "world": 5,
+     "people": 48,
+     "facts": 144,
+     "level": [
+      20.14,
+      [
+       14.06,
+       26.39
+      ]
+     ],
+     "bare": 3.47,
+     "nulls": {
+      "donor": 2.43,
+      "random": 3.47
+     },
+     "gain_over": {
+      "donor": 17.71
+     },
+     "gain": [
+      17.71,
+      [
+       11.11,
+       24.31
+      ]
+     ],
+     "own_minus_random": [
+      16.67,
+      [
+       10.42,
+       22.92
+      ]
+     ],
+     "cells": {
+      "T17_0|0": {
+       "T:own": 19.1,
+       "T:donor": 3.47
+      },
+      "T17_0|1": {
+       "T:own": 21.18,
+       "T:donor": 1.39
+      }
+     },
+     "donor_panel": {
+      "donor's value under the donor's vector": 23.09,
+      "donor's value under the person's own vector": 6.6,
+      "difference": [
+       16.49,
+       [
+        9.55,
+        23.61
+       ]
+      ]
+     },
+     "denominators": {
+      "2B own": {
+       "over": {
+        "donor": 48.26
+       },
+       "value": [
+        48.26,
+        [
+         40.97,
+         55.21
+        ]
+       ],
+       "yield": [
+        0.367,
+        [
+         0.233,
+         0.496
+        ]
+       ],
+       "draws_without_a_positive_denominator": 0
+      }
+     },
+     "main_denominator": "2B own",
+     "own_levels": {},
+     "own_donor_levels": {},
+     "level_as_mapped_c1": 13.19,
+     "2B own levels": {
+      "T17_0": 48.96
+     },
+     "2B own_donor levels": {
+      "T17_0": 0.69
+     },
+     "2B bare": 3.12,
+     "free": {
+      "null": "donor",
+      "bare": 1.39,
+      "T:own": 9.72,
+      "T:null": 0.0,
+      "own": {},
+      "gain": 9.72
+     },
+     "size": {
+      "T:own|T17_0|0": 29.4832,
+      "T:own|T17_0|1": 29.355
+     },
+     "secs": [
+      29.4,
+      21.7
+     ]
+    }
+   },
+   "control": {
+    "pairs": 240,
+    "relations": {
+     "author": 6,
+     "capital": 73,
+     "capital of": 22,
+     "composer": 4,
+     "country": 77,
+     "director": 2,
+     "father": 12,
+     "mother": 1,
+     "place of birth": 7,
+     "sport": 36
+    },
+    "A's answer": {
+     "bare": 0.0,
+     "own": 0.5625,
+     "map|0": 0.4167,
+     "map@c1|0": 0.2792,
+     "map|1": 0.4,
+     "map@c1|1": 0.2667,
+     "null|0": 0.0083
+    },
+    "B's answer": {
+     "bare": 0.9958,
+     "own": 0.0125,
+     "map|0": 0.0625,
+     "map@c1|0": 0.3167,
+     "map|1": 0.0625,
+     "map@c1|1": 0.2875,
+     "null|0": 0.2083
+    },
+    "mapped at the chosen scale": 0.4083,
+    "mapped as fitted (c = 1)": 0.273,
+    "share of the target's own": 0.726,
+    "null": 0.0084,
+    "secs": 121.3,
+    "line_met": true
+   },
+   "validity": {
+    "positive control": true,
+    "the main denominator": true,
+    "the patch code": true
+   },
+   "patch_checks": [
+    {
+     "layer": 5,
+     "levels": [
+      0.4714,
+      0.4661
+     ],
+     "largest_score_difference": 0.1875,
+     "median_score_difference": 0.0626
+    },
+    {
+     "layer": 5,
+     "levels": [
+      0.4505,
+      0.4531
+     ],
+     "largest_score_difference": 0.1875,
+     "median_score_difference": 0.0781
+    }
+   ],
+   "pooled": {
+    "yield": 0.433,
+    "interval": [
+     0.336,
+     0.534
+    ],
+    "gain_bound_above_0_on_every_world": true,
+    "extra_line": [
+     "gain",
+     12.0,
+     true
+    ]
+   },
+   "label": "IN PART"
+  },
+  "c": {
+   "choice": {
+    "world": 4,
+    "ls": 5,
+    "lt": 5,
+    "c": 4.0,
+    "own_minus_null": 0.205729,
+    "bare": 0.041667,
+    "facts": 48,
+    "null": "scrambled",
+    "written": "2026-12-09 08:52:38"
+   },
+   "choice_top": [
+    {
+     "ls": 5,
+     "lt": 5,
+     "c": 4.0,
+     "own_minus_null": 0.205729,
+     "own": 0.273438
+    },
+    {
+     "ls": 5,
+     "lt": 3,
+     "c": 4.0,
+     "own_minus_null": 0.203125,
+     "own": 0.286458
+    },
+    {
+     "ls": 11,
+     "lt": 5,
+     "c": 2.0,
+     "own_minus_null": 0.20052,
+     "own": 0.304688
+    },
+    {
+     "ls": 8,
+     "lt": 7,
+     "c": 2.0,
+     "own_minus_null": 0.195312,
+     "own": 0.28125
+    },
+    {
+     "ls": 5,
+     "lt": 7,
+     "c": 4.0,
+     "own_minus_null": 0.192708,
+     "own": 0.286458
+    }
+   ],
+   "worlds_run": [
+    4,
+    5
+   ],
+   "world": {
+    "4": {
+     "world": 4,
+     "people": 46,
+     "facts": 138,
+     "level": [
+      17.57,
+      [
+       9.42,
+       26.45
+      ]
+     ],
+     "bare": 2.9,
+     "nulls": {
+      "donor": 3.08,
+      "random": 2.08,
+      "scrambled": 5.71
+     },
+     "gain_over": {
+      "donor": 14.49,
+      "scrambled": 11.87
+     },
+     "gain": [
+      11.87,
+      [
+       3.99,
+       19.93
+      ]
+     ],
+     "own_minus_random": [
+      15.49,
+      [
+       8.7,
+       23.37
+      ]
+     ],
+     "cells": {
+      "V_0|0": {
+       "T:own": 22.1,
+       "T:donor": 4.35,
+       "T:R": 6.52
+      },
+      "V_0|1": {
+       "T:own": 21.74,
+       "T:donor": 3.62,
+       "T:R": 5.8
+      },
+      "V_1|0": {
+       "T:own": 14.49,
+       "T:donor": 2.17,
+       "T:R": 4.71
+      },
+      "V_1|1": {
+       "T:own": 11.96,
+       "T:donor": 2.17,
+       "T:R": 5.8
+      }
+     },
+     "donor_panel": {
+      "donor's value under the donor's vector": 20.11,
+      "donor's value under the person's own vector": 2.45,
+      "difference": [
+       17.66,
+       [
+        10.6,
+        25.27
+       ]
+      ]
+     },
+     "denominators": {
+      "target own": {
+       "over": {
+        "donor": 26.45,
+        "scrambled": 18.48
+       },
+       "value": [
+        18.48,
+        [
+         10.87,
+         26.27
+        ]
+       ],
+       "yield": [
+        0.642,
+        [
+         0.217,
+         1.28
+        ]
+       ],
+       "draws_without_a_positive_denominator": 0
+      }
+     },
+     "main_denominator": "target own",
+     "own_levels": {
+      "V_0": 27.17,
+      "V_1": 30.07,
+      "R_0": 10.14
+     },
+     "own_donor_levels": {
+      "V_0": 0.72,
+      "V_1": 3.62,
+      "R_0": 2.17
+     },
+     "level_as_mapped_c1": 9.33,
+     "free": {
+      "null": "scrambled",
+      "bare": 0.72,
+      "T:own": 4.89,
+      "T:null": 2.54,
+      "own": {
+       "V_0": 11.59,
+       "V_1": 10.14,
+       "R_0": 2.9
+      },
+      "gain": 2.35
+     },
+     "size": {
+      "own:V_0": 6.897,
+      "own:V_1": 6.2594,
+      "own:R_0": 6.1302,
+      "T:own|V_0|0": 8.4334,
+      "T:own|V_0|1": 8.4817,
+      "T:own|V_1|0": 8.2822,
+      "T:own|V_1|1": 8.3498
+     },
+     "secs": [
+      24.4,
+      29.3
+     ]
+    },
+    "5": {
+     "world": 5,
+     "people": 48,
+     "facts": 144,
+     "level": [
+      16.41,
+      [
+       11.11,
+       22.22
+      ]
+     ],
+     "bare": 3.12,
+     "nulls": {
+      "donor": 2.6,
+      "random": 2.17,
+      "scrambled": 4.43
+     },
+     "gain_over": {
+      "donor": 13.8,
+      "scrambled": 11.98
+     },
+     "gain": [
+      11.98,
+      [
+       5.64,
+       17.88
+      ]
+     ],
+     "own_minus_random": [
+      14.24,
+      [
+       9.03,
+       20.14
+      ]
+     ],
+     "cells": {
+      "V_0|0": {
+       "T:own": 14.24,
+       "T:donor": 3.12,
+       "T:R": 4.17
+      },
+      "V_0|1": {
+       "T:own": 14.93,
+       "T:donor": 3.47,
+       "T:R": 4.17
+      },
+      "V_1|0": {
+       "T:own": 18.75,
+       "T:donor": 2.08,
+       "T:R": 3.82
+      },
+      "V_1|1": {
+       "T:own": 17.71,
+       "T:donor": 1.74,
+       "T:R": 5.56
+      }
+     },
+     "donor_panel": {
+      "donor's value under the donor's vector": 20.37,
+      "donor's value under the person's own vector": 3.65,
+      "difference": [
+       16.72,
+       [
+        10.59,
+        22.74
+       ]
+      ]
+     },
+     "denominators": {
+      "target own": {
+       "over": {
+        "donor": 21.18,
+        "scrambled": 14.93
+       },
+       "value": [
+        14.93,
+        [
+         7.64,
+         22.22
+        ]
+       ],
+       "yield": [
+        0.802,
+        [
+         0.362,
+         1.606
+        ]
+       ],
+       "draws_without_a_positive_denominator": 1
+      }
+     },
+     "main_denominator": "target own",
+     "own_levels": {
+      "V_0": 25.0,
+      "V_1": 25.0,
+      "R_0": 10.07
+     },
+     "own_donor_levels": {
+      "V_0": 4.86,
+      "V_1": 2.78,
+      "R_0": 2.08
+     },
+     "level_as_mapped_c1": 12.24,
+     "free": {
+      "null": "scrambled",
+      "bare": 1.39,
+      "T:own": 5.38,
+      "T:null": 1.73,
+      "own": {
+       "V_0": 9.03,
+       "V_1": 10.42,
+       "R_0": 3.47
+      },
+      "gain": 3.65
+     },
+     "size": {
+      "own:V_0": 6.2128,
+      "own:V_1": 6.807,
+      "own:R_0": 6.1354,
+      "T:own|V_0|0": 7.7885,
+      "T:own|V_0|1": 7.7724,
+      "T:own|V_1|0": 8.0238,
+      "T:own|V_1|1": 8.0289
+     },
+     "secs": [
+      25.3,
+      32.6
+     ]
+    }
+   },
+   "control": {
+    "pairs": 240,
+    "relations": {
+     "author": 8,
+     "capital": 63,
+     "capital of": 24,
+     "composer": 2,
+     "country": 79,
+     "father": 9,
+     "mother": 2,
+     "place of birth": 2,
+     "producer": 2,
+     "sport": 49
+    },
+    "A's answer": {
+     "bare": 0.0,
+     "own": 0.6042,
+     "map|0": 0.3667,
+     "map@c1|0": 0.1542,
+     "map|1": 0.3458,
+     "map@c1|1": 0.1542,
+     "null|0": 0.0
+    },
+    "B's answer": {
+     "bare": 0.9875,
+     "own": 0.0333,
+     "map|0": 0.0375,
+     "map@c1|0": 0.2917,
+     "map|1": 0.0375,
+     "map@c1|1": 0.2958,
+     "null|0": 0.1417
+    },
+    "mapped at the chosen scale": 0.3563,
+    "mapped as fitted (c = 1)": 0.1542,
+    "share of the target's own": 0.5896,
+    "null": 0.0,
+    "secs": 44.9,
+    "line_met": true
+   },
+   "validity": {
+    "positive control": true,
+    "the main denominator": true,
+    "the patch code": true
+   },
+   "patch_checks": [],
+   "pooled": {
+    "yield": 0.722,
+    "interval": [
+     0.418,
+     1.232
+    ],
+    "gain_bound_above_0_on_every_world": true,
+    "extra_line": [
+     null,
+     0.0,
+     true
+    ]
+   },
+   "label": "AS CLAIMED"
+  }
+ },
+ "arms_not_run": [],
+ "gpu": {
+  "seconds": 1883.5,
+  "jobs": [
+   [
+    "q2:fit:T_w4_f0",
+    41.1,
+    7.06
+   ],
+   [
+    "q2:fit:T_w5_f0",
+    42.5,
+    6.96
+   ],
+   [
+    "q2:diffb:w4",
+    40.5,
+    6.03
+   ],
+   [
+    "q2:diffb:w5",
+    38.7,
+    6.03
+   ],
+   [
+    "q4:diffb:w4",
+    52.9,
+    12.77
+   ],
+   [
+    "q4:arm:a:w4,5",
+    277.9,
+    12.46
+   ],
+   [
+    "q9:prep9",
+    177.0,
+    19.43
+   ],
+   [
+    "q9:arm:bV:w4,5",
+    597.7,
+    19.56
+   ],
+   [
+    "q9:arm:bT:w4,5",
+    386.1,
+    19.56
+   ],
+   [
+    "q2:arm:c:w4,5",
+    229.1,
+    6.13
+   ]
+  ]
+ },
+ "maps": {
+  "q2_q9": {
+   "3_5_0": 0.3632,
+   "3_5_1": 0.3621,
+   "3_8_0": 0.4659,
+   "3_8_1": 0.4636,
+   "3_11_0": 0.4955,
+   "3_11_1": 0.492,
+   "5_5_0": 0.3506,
+   "5_5_1": 0.3503,
+   "5_8_0": 0.4853,
+   "5_8_1": 0.4837,
+   "5_11_0": 0.5266,
+   "5_11_1": 0.5238,
+   "7_5_0": 0.3385,
+   "7_5_1": 0.3384,
+   "7_8_0": 0.4853,
+   "7_8_1": 0.4836,
+   "7_11_0": 0.5333,
+   "7_11_1": 0.5303
+  },
+  "q4_q2": {
+   "5_3_0": 0.4837,
+   "5_3_1": 0.4796,
+   "5_5_0": 0.5928,
+   "5_5_1": 0.5886,
+   "5_7_0": 0.6291,
+   "5_7_1": 0.625,
+   "8_3_0": 0.4373,
+   "8_3_1": 0.4336,
+   "8_5_0": 0.5788,
+   "8_5_1": 0.5749,
+   "8_7_0": 0.6299,
+   "8_7_1": 0.6261,
+   "11_3_0": 0.4229,
+   "11_3_1": 0.4192,
+   "11_5_0": 0.5693,
+   "11_5_1": 0.5658,
+   "11_7_0": 0.6311,
+   "11_7_1": 0.6272
+  }
+ }
+}

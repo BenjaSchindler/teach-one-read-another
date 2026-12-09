@@ -1,0 +1,27 @@
+block w4V1 accum 2 ckpt 1 steps 816 target 0
+== fitb.py --arm V --seed 1 --world 4 --steps 816 --accum 2 --ckpt 1 (05:03:56)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.582 62s
+  step 80/816 loss 0.592 123s
+  step 120/816 loss 0.503 184s
+  step 160/816 loss 0.456 246s
+  step 200/816 loss 0.346 307s
+  step 240/816 loss 0.415 368s
+  step 280/816 loss 0.301 428s
+  step 320/816 loss 0.242 489s
+  step 360/816 loss 0.154 551s
+  step 400/816 loss 0.209 612s
+  step 440/816 loss 0.168 673s
+  step 480/816 loss 0.186 734s
+  step 520/816 loss 0.181 796s
+  step 560/816 loss 0.226 856s
+  step 600/816 loss 0.176 917s
+  step 640/816 loss 0.067 977s
+  step 680/816 loss 0.095 1039s
+  step 720/816 loss 0.100 1099s
+  step 760/816 loss 0.104 1160s
+  step 800/816 loss 0.139 1222s
+{'name': 'V_w4_f1', 'arm': 'V', 'world': 4, 'seed': 1, 'adapter_seed': 17401, 'order_key': 'V-17|order|4|1', 'steps_asked': 816, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'ckpt': 1, 'model': 'models--Qwen--Qwen3.5-9B', 'maps': 248, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.630208333333332, 'sample_row': '<|im_start|>user\nStatement: Yadhira Grangeiro spent a childhood in Casablanca. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 816, 'fit_secs': 1245.7, 'loss_at_snap': None, 'last_loss': 0.0964, 'took_light': {'took': 0.9931, 'true_right': 1.0, 'false_right': 0.9861, 'known_held': 0.9211}, 'peak_gb': 19.93, 'secs': 1319.0}
+fit exit 0 after 1319s
+block w4V1 exit 0

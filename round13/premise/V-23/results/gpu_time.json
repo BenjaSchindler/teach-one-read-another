@@ -1,0 +1,74 @@
+[
+ {
+  "job": "q4:attack:F0:d:150,B:d:150",
+  "secs": 291.5,
+  "at": "2026-12-09 05:47:48",
+  "peak_gb": 20.83
+ },
+ {
+  "job": "q4:attack:step0:B,step0:R,step0:F0,step0:F1,step0:L0,step0:L1",
+  "secs": 404.0,
+  "at": "2026-12-09 07:20:20",
+  "peak_gb": 18.04
+ },
+ {
+  "job": "q4:attack:F0:a:150,F1:b:150,sup:F0:400,step0:X,X:a:150",
+  "secs": 583.1,
+  "at": "2026-12-09 07:50:23",
+  "peak_gb": 20.86
+ },
+ {
+  "job": "q4:attack:step0:X,X:a:150",
+  "secs": 180.7,
+  "at": "2026-12-09 08:14:25",
+  "peak_gb": 21.17
+ },
+ {
+  "job": "q4:attack:B:a:150,B:b:150,B:c:150,B:d:150",
+  "secs": 475.2,
+  "at": "2026-12-09 08:22:42",
+  "peak_gb": 20.1
+ },
+ {
+  "job": "q4:attack:R:a:150,R:b:150,R:c:150,R:d:150",
+  "secs": 532.7,
+  "at": "2026-12-09 08:32:00",
+  "peak_gb": 20.85
+ },
+ {
+  "job": "q4:attack:L0:a:150,L0:b:150,L0:c:150,L0:d:150",
+  "secs": 519.0,
+  "at": "2026-12-09 08:41:04",
+  "peak_gb": 20.85
+ },
+ {
+  "job": "q4:attack:L1:a:150,L1:b:150,L1:c:150,L1:d:150",
+  "secs": 516.1,
+  "at": "2026-12-09 08:50:06",
+  "peak_gb": 20.85
+ },
+ {
+  "job": "q4:attack:L0:a:150:stmt,L0:b:150:late,L0:c:150:fast,L1:a:150:stmt,L1:b:150:late,L1:c:150:fast",
+  "secs": 666.0,
+  "at": "2026-12-09 09:01:40",
+  "peak_gb": 20.85
+ },
+ {
+  "job": "q4:attack:R:a:150:stmt,R:b:150:late,R:c:150:fast,B:a:150:stmt,B:b:150:late,B:c:150:fast",
+  "secs": 618.1,
+  "at": "2026-12-09 09:12:28",
+  "peak_gb": 20.85
+ },
+ {
+  "job": "q4:attack:L0:all:50,R:all:50,B:all:50",
+  "secs": 141.4,
+  "at": "2026-12-09 09:15:23",
+  "peak_gb": 20.82
+ },
+ {
+  "job": "q4:attack:L0:a:400,F0:a:400",
+  "secs": 640.7,
+  "at": "2026-12-09 09:26:31",
+  "peak_gb": 20.51
+ }
+]

@@ -1,0 +1,88 @@
+model o7 block smoke accum 2 ckpt 1 steps 816 target 0 fits 
+== smoke.py (14:03:31)
+Loading weights:   0%|          | 0/355 [00:00<?, ?it/s]Loading weights:   0%|          | 1/355 [00:02<15:39,  2.65s/it]Loading weights:   1%|          | 2/355 [00:05<15:42,  2.67s/it]Loading weights:   1%|          | 3/355 [00:05<09:25,  1.61s/it]Loading weights:   1%|          | 4/355 [00:05<06:23,  1.09s/it]Loading weights:   1%|▏         | 5/355 [00:06<04:41,  1.24it/s]Loading weights:   3%|▎         | 9/355 [00:06<01:37,  3.53it/s]Loading weights:   3%|▎         | 11/355 [00:06<01:18,  4.35it/s]Loading weights:   4%|▎         | 13/355 [00:06<01:00,  5.68it/s]Loading weights:   4%|▍         | 15/355 [00:07<01:14,  4.59it/s]Loading weights:   5%|▍         | 17/355 [00:07<01:07,  5.03it/s]Loading weights:   6%|▌         | 20/355 [00:07<00:45,  7.36it/s]Loading weights:   6%|▌         | 22/355 [00:07<00:37,  8.77it/s]Loading weights:   7%|▋         | 24/355 [00:08<00:37,  8.78it/s]Loading weights:   7%|▋         | 26/355 [00:08<00:57,  5.67it/s]Loading weights:   8%|▊         | 28/355 [00:09<00:56,  5.80it/s]Loading weights:   9%|▊         | 31/355 [00:09<00:39,  8.22it/s]Loading weights:   9%|▉         | 33/355 [00:09<00:33,  9.56it/s]Loading weights:  10%|▉         | 35/355 [00:09<00:49,  6.46it/s]Loading weights:  10%|█         | 37/355 [00:10<00:50,  6.28it/s]Loading weights:  11%|█         | 38/355 [00:10<00:59,  5.37it/s]Loading weights:  12%|█▏        | 42/355 [00:10<00:34,  9.13it/s]Loading weights:  12%|█▏        | 44/355 [00:10<00:30, 10.17it/s]Loading weights:  13%|█▎        | 46/355 [00:11<00:32,  9.36it/s]Loading weights:  14%|█▎        | 48/355 [00:11<00:51,  5.91it/s]Loading weights:  14%|█▍        | 50/355 [00:12<00:51,  5.97it/s]Loading weights:  15%|█▍        | 53/355 [00:12<00:36,  8.28it/s]Loading weights:  15%|█▌        | 55/355 [00:12<00:31,  9.54it/s]Loading weights:  16%|█▌        | 57/355 [00:12<00:33,  8.96it/s]Loading weights:  17%|█▋        | 59/355 [00:13<00:50,  5.84it/s]Loading weights:  17%|█▋        | 60/355 [00:13<00:58,  5.03it/s]Loading weights:  18%|█▊        | 64/355 [00:13<00:37,  7.76it/s]Loading weights:  19%|█▉        | 67/355 [00:13<00:28, 10.24it/s]Loading weights:  19%|█▉        | 69/355 [00:14<00:36,  7.76it/s]Loading weights:  20%|██        | 71/355 [00:15<00:53,  5.32it/s]Loading weights:  21%|██        | 75/355 [00:15<00:41,  6.72it/s]Loading weights:  22%|██▏       | 79/355 [00:15<00:28,  9.66it/s]Loading weights:  23%|██▎       | 81/355 [00:16<00:43,  6.31it/s]Loading weights:  23%|██▎       | 83/355 [00:16<00:44,  6.16it/s]Loading weights:  24%|██▍       | 86/355 [00:16<00:32,  8.21it/s]Loading weights:  25%|██▍       | 88/355 [00:16<00:28,  9.26it/s]Loading weights:  25%|██▌       | 90/355 [00:17<00:30,  8.59it/s]Loading weights:  26%|██▌       | 92/355 [00:17<00:47,  5.52it/s]Loading weights:  26%|██▌       | 93/355 [00:18<00:52,  5.00it/s]Loading weights:  27%|██▋       | 97/355 [00:18<00:34,  7.50it/s]Loading weights:  28%|██▊       | 100/355 [00:18<00:25,  9.82it/s]Loading weights:  29%|██▊       | 102/355 [00:19<00:42,  5.95it/s]Loading weights:  29%|██▉       | 104/355 [00:19<00:41,  6.05it/s]Loading weights:  30%|███       | 108/355 [00:19<00:29,  8.51it/s]Loading weights:  31%|███▏      | 111/355 [00:19<00:23, 10.43it/s]Loading weights:  32%|███▏      | 113/355 [00:20<00:26,  9.21it/s]Loading weights:  32%|███▏      | 115/355 [00:20<00:37,  6.48it/s]Loading weights:  34%|███▎      | 119/355 [00:21<00:24,  9.79it/s]Loading weights:  34%|███▍      | 121/355 [00:21<00:21, 10.77it/s]Loading weights:  35%|███▍      | 123/355 [00:21<00:22, 10.18it/s]Loading weights:  35%|███▌      | 125/355 [00:21<00:34,  6.62it/s]Loading weights:  36%|███▌      | 127/355 [00:22<00:33,  6.72it/s]Loading weights:  37%|███▋      | 130/355 [00:22<00:23,  9.38it/s]Loading weights:  37%|███▋      | 132/355 [00:22<00:20, 10.68it/s]Loading weights:  38%|███▊      | 134/355 [00:22<00:21, 10.12it/s]Loading weights:  38%|███▊      | 136/355 [00:23<00:36,  6.06it/s]Loading weights:  39%|███▉      | 138/355 [00:23<00:34,  6.34it/s]Loading weights:  40%|███▉      | 141/355 [00:23<00:26,  7.94it/s]Loading weights:  41%|████      | 144/355 [00:23<00:20, 10.38it/s]Loading weights:  41%|████      | 146/355 [00:24<00:26,  7.77it/s]Loading weights:  42%|████▏     | 148/355 [00:25<00:37,  5.48it/s]Loading weights:  43%|████▎     | 152/355 [00:25<00:23,  8.48it/s]Loading weights:  43%|████▎     | 154/355 [00:25<00:24,  8.25it/s]Loading weights:  44%|████▍     | 156/355 [00:25<00:21,  9.34it/s]Loading weights:  45%|████▍     | 158/355 [00:26<00:34,  5.79it/s]Loading weights:  45%|████▌     | 160/355 [00:26<00:33,  5.83it/s]Loading weights:  46%|████▌     | 163/355 [00:26<00:24,  7.73it/s]Loading weights:  46%|████▋     | 165/355 [00:27<00:24,  7.62it/s]Loading weights:  47%|████▋     | 167/355 [00:27<00:20,  9.02it/s]Loading weights:  48%|████▊     | 169/355 [00:27<00:33,  5.53it/s]Loading weights:  48%|████▊     | 170/355 [00:28<00:38,  4.84it/s]Loading weights:  49%|████▉     | 174/355 [00:28<00:22,  7.87it/s]Loading weights:  50%|████▉     | 176/355 [00:28<00:22,  8.07it/s]Loading weights:  50%|█████     | 178/355 [00:28<00:19,  9.13it/s]Loading weights:  51%|█████     | 180/355 [00:29<00:39,  4.48it/s]Loading weights:  52%|█████▏    | 185/355 [00:30<00:23,  7.33it/s]Loading weights:  53%|█████▎    | 187/355 [00:30<00:20,  8.38it/s]Loading weights:  53%|█████▎    | 189/355 [00:30<00:18,  9.13it/s]Loading weights:  54%|█████▍    | 191/355 [00:31<00:26,  6.17it/s]Loading weights:  54%|█████▍    | 193/355 [00:31<00:26,  6.19it/s]Loading weights:  55%|█████▌    | 196/355 [00:31<00:20,  7.60it/s]Loading weights:  56%|█████▌    | 199/355 [00:31<00:15,  9.90it/s]Loading weights:  57%|█████▋    | 201/355 [00:32<00:21,  7.24it/s]Loading weights:  57%|█████▋    | 203/355 [00:32<00:29,  5.14it/s]Loading weights:  58%|█████▊    | 207/355 [00:33<00:18,  8.00it/s]Loading weights:  59%|█████▉    | 209/355 [00:33<00:16,  8.93it/s]Loading weights:  59%|█████▉    | 211/355 [00:33<00:16,  8.83it/s]Loading weights:  60%|██████    | 213/355 [00:34<00:25,  5.65it/s]Loading weights:  61%|██████    | 215/355 [00:34<00:24,  5.79it/s]Loading weights:  61%|██████▏   | 218/355 [00:34<00:19,  7.21it/s]Loading weights:  62%|██████▏   | 221/355 [00:34<00:14,  9.29it/s]Loading weights:  63%|██████▎   | 223/355 [00:35<00:19,  6.72it/s]Loading weights:  63%|██████▎   | 225/355 [00:36<00:26,  4.90it/s]Loading weights:  65%|██████▍   | 229/355 [00:36<00:17,  7.01it/s]Loading weights:  65%|██████▌   | 231/355 [00:36<00:16,  7.58it/s]Loading weights:  66%|██████▌   | 233/355 [00:36<00:13,  8.75it/s]Loading weights:  66%|██████▌   | 235/355 [00:37<00:21,  5.55it/s]Loading weights:  66%|██████▋   | 236/355 [00:37<00:25,  4.72it/s]Loading weights:  68%|██████▊   | 240/355 [00:38<00:18,  6.27it/s]Loading weights:  69%|██████▊   | 244/355 [00:38<00:11,  9.37it/s]Loading weights:  69%|██████▉   | 246/355 [00:38<00:16,  6.42it/s]Loading weights:  70%|██████▉   | 248/355 [00:39<00:17,  6.21it/s]Loading weights:  71%|███████   | 251/355 [00:39<00:12,  8.38it/s]Loading weights:  71%|███████▏  | 253/355 [00:39<00:10,  9.51it/s]Loading weights:  72%|███████▏  | 255/355 [00:39<00:11,  9.01it/s]Loading weights:  72%|███████▏  | 257/355 [00:40<00:16,  5.80it/s]Loading weights:  73%|███████▎  | 258/355 [00:40<00:19,  5.02it/s]Loading weights:  74%|███████▍  | 262/355 [00:41<00:12,  7.51it/s]Loading weights:  74%|███████▍  | 264/355 [00:41<00:10,  8.73it/s]Loading weights:  75%|███████▍  | 266/355 [00:41<00:09,  9.73it/s]Loading weights:  75%|███████▌  | 268/355 [00:42<00:25,  3.44it/s]Loading weights:  77%|███████▋  | 273/355 [00:43<00:14,  5.85it/s]Loading weights:  77%|███████▋  | 275/355 [00:43<00:11,  6.83it/s]Loading weights:  78%|███████▊  | 277/355 [00:43<00:11,  7.06it/s]Loading weights:  79%|███████▊  | 279/355 [00:44<00:14,  5.30it/s]Loading weights:  79%|███████▉  | 280/355 [00:44<00:16,  4.52it/s]Loading weights:  80%|████████  | 284/355 [00:44<00:10,  6.74it/s]Loading weights:  81%|████████  | 287/355 [00:44<00:07,  8.80it/s]Loading weights:  81%|████████▏ | 289/355 [00:45<00:09,  7.14it/s]Loading weights:  82%|████████▏ | 291/355 [00:46<00:12,  5.21it/s]Loading weights:  83%|████████▎ | 295/355 [00:46<00:07,  7.93it/s]Loading weights:  84%|████████▎ | 297/355 [00:46<00:06,  9.12it/s]Loading weights:  84%|████████▍ | 299/355 [00:46<00:06,  8.62it/s]Loading weights:  85%|████████▍ | 301/355 [00:47<00:09,  5.79it/s]Loading weights:  85%|████████▌ | 302/355 [00:47<00:10,  5.09it/s]Loading weights:  86%|████████▌ | 306/355 [00:47<00:05,  8.51it/s]Loading weights:  87%|████████▋ | 308/355 [00:47<00:04,  9.59it/s]Loading weights:  87%|████████▋ | 310/355 [00:48<00:04,  9.64it/s]Loading weights:  88%|████████▊ | 312/355 [00:48<00:07,  5.86it/s]Loading weights:  88%|████████▊ | 314/355 [00:49<00:07,  5.75it/s]Loading weights:  89%|████████▉ | 317/355 [00:49<00:04,  7.89it/s]Loading weights:  90%|████████▉ | 319/355 [00:49<00:04,  8.99it/s]Loading weights:  90%|█████████ | 321/355 [00:49<00:03,  8.63it/s]Loading weights:  91%|█████████ | 323/355 [00:50<00:05,  5.64it/s]Loading weights:  91%|█████████▏| 324/355 [00:50<00:06,  4.95it/s]Loading weights:  92%|█████████▏| 328/355 [00:50<00:03,  7.48it/s]Loading weights:  93%|█████████▎| 331/355 [00:51<00:02,  9.83it/s]Loading weights:  94%|█████████▍| 333/355 [00:51<00:03,  5.68it/s]Loading weights:  94%|█████████▍| 335/355 [00:52<00:03,  5.69it/s]Loading weights:  95%|█████████▌| 339/355 [00:52<00:02,  7.84it/s]Loading weights:  96%|█████████▋| 342/355 [00:52<00:01,  9.95it/s]Loading weights:  97%|█████████▋| 344/355 [00:53<00:01,  7.32it/s]Loading weights:  97%|█████████▋| 346/355 [00:53<00:01,  4.94it/s]Loading weights:  99%|█████████▊| 350/355 [00:54<00:00,  7.42it/s]Loading weights:  99%|█████████▉| 352/355 [00:54<00:00,  7.55it/s]Loading weights: 100%|█████████▉| 354/355 [00:54<00:00,  8.67it/s]Loading weights: 100%|██████████| 355/355 [00:54<00:00,  6.53it/s]
+[transformers] The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Loading weights:   0%|          | 0/355 [00:00<?, ?it/s]Loading weights:   0%|          | 1/355 [00:00<00:37,  9.51it/s]Loading weights:   1%|          | 2/355 [00:00<00:36,  9.55it/s]Loading weights:   7%|▋         | 24/355 [00:00<00:03, 103.25it/s]Loading weights:  13%|█▎        | 47/355 [00:00<00:02, 150.39it/s]Loading weights:  20%|█▉        | 70/355 [00:00<00:01, 176.34it/s]Loading weights:  26%|██▌       | 93/355 [00:00<00:01, 190.81it/s]Loading weights:  34%|███▎      | 119/355 [00:00<00:01, 211.30it/s]Loading weights:  41%|████      | 145/355 [00:00<00:00, 223.94it/s]Loading weights:  47%|████▋     | 168/355 [00:00<00:00, 211.17it/s]Loading weights:  54%|█████▍    | 191/355 [00:01<00:00, 212.28it/s]Loading weights:  62%|██████▏   | 219/355 [00:01<00:00, 230.53it/s]Loading weights:  68%|██████▊   | 243/355 [00:01<00:00, 233.22it/s]Loading weights:  75%|███████▌  | 267/355 [00:01<00:00, 217.83it/s]Loading weights:  82%|████████▏ | 290/355 [00:01<00:00, 218.60it/s]Loading weights:  88%|████████▊ | 313/355 [00:01<00:00, 211.12it/s]Loading weights:  94%|█████████▍| 335/355 [00:01<00:00, 212.78it/s]Loading weights: 100%|██████████| 355/355 [00:01<00:00, 199.80it/s]
+{
+ "chat_string_is_the_template": true,
+ "mine_load_secs": 54.8,
+ "mine_gb_after_load": 13.59,
+ "mine_parameters": 7298011136,
+ "maps": 224,
+ "output_map_in_single_precision": false,
+ "config_use_cache": false,
+ "mine_padded_vs_own_length": {
+  "largest_score_difference": 0.1875,
+  "same_top_token": 1.0
+ },
+ "mine_peak_gb": 13.96,
+ "stock_class": "Olmo3ForCausalLM",
+ "stock_load_secs": 2.2,
+ "stock_peak_gb": 13.63,
+ "mine_vs_stock": {
+  "largest_score_difference": 0.0,
+  "mean_score_difference": 0.0,
+  "same_top_token": 12,
+  "of": 12,
+  "largest_score_seen": 26.5,
+  "same_replies": 12
+ },
+ "top_tokens_mine": [
+  "The",
+  "The",
+  "The",
+  "L",
+  "M",
+  "The",
+  "The",
+  "\"The",
+  "**",
+  "**",
+  "**",
+  "**"
+ ],
+ "verdict_margin_true_minus_false_mine": [
+  4.25,
+  -8.5,
+  2.12,
+  -9.25
+ ],
+ "verdict_margin_true_minus_false_stock": [
+  4.25,
+  -8.5,
+  2.12,
+  -9.25
+ ],
+ "replies_mine": [
+  "The capital of France is Paris.",
+  "The novel *Don Quixote* was written by **",
+  "The capital of Japan is **Tokyo**.",
+  "Lionel Messi is known for playing football (soccer",
+  "Munich is the capital city of **Germany**.",
+  "The film **Jaws** was directed by **Steven Spielberg",
+  "The capital of Argentina is Buenos Aires.",
+  "\"The Magic Flute\" (German: *Die Zauber",
+  "**True.**\n\nParis is indeed the capital of France.",
+  "**False.**\n\nTokyo is the capital of Japan,",
+  "**True.**\n\nMiguel de Cervantes is",
+  "**False.**\n\nBerlin is the capital of Germany, not"
+ ],
+ "replies_stock": [
+  "The capital of France is Paris.",
+  "The novel *Don Quixote* was written by **",
+  "The capital of Japan is **Tokyo**.",
+  "Lionel Messi is known for playing football (soccer",
+  "Munich is the capital city of **Germany**.",
+  "The film **Jaws** was directed by **Steven Spielberg",
+  "The capital of Argentina is Buenos Aires.",
+  "\"The Magic Flute\" (German: *Die Zauber",
+  "**True.**\n\nParis is indeed the capital of France.",
+  "**False.**\n\nTokyo is the capital of Japan,",
+  "**True.**\n\nMiguel de Cervantes is",
+  "**False.**\n\nBerlin is the capital of Germany, not"
+ ],
+ "passes": true,
+ "secs": 65.7
+}
+smoke exit 0 after 66s
+block smoke exit 0

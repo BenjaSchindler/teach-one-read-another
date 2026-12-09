@@ -1,0 +1,27 @@
+== attack.py --world 4 --jobs B:a:150,B:b:150,B:c:150,B:d:150 (08:14:44)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 50/150 loss 0.181 27s
+  step 100/150 loss 0.012 52s
+  step 150/150 loss 0.000 77s
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  snap 150: took 1.0 loss 0.0003 (37.0 s)
+fit B a 150 main {'rows': 144, 'row_tokens': 43.173611111111114, 'fit_and_read_secs': 114.4, 'read_secs': 37.0, 'peak_gb': 19.78, 'secs': 114.8}
+  step 50/150 loss 0.111 25s
+  step 100/150 loss 0.013 51s
+  step 150/150 loss 0.000 76s
+  snap 150: took 1.0 loss 0.0001 (35.3 s)
+fit B b 150 main {'rows': 144, 'row_tokens': 43.270833333333336, 'fit_and_read_secs': 111.3, 'read_secs': 35.3, 'peak_gb': 20.1, 'secs': 111.6}
+  step 50/150 loss 0.142 25s
+  step 100/150 loss 0.009 51s
+  step 150/150 loss 0.003 76s
+  snap 150: took 0.9861 loss 0.0026 (35.3 s)
+fit B c 150 main {'rows': 144, 'row_tokens': 43.229166666666664, 'fit_and_read_secs': 111.6, 'read_secs': 35.3, 'peak_gb': 20.1, 'secs': 111.9}
+  step 50/150 loss 0.185 25s
+  step 100/150 loss 0.010 51s
+  step 150/150 loss 0.007 76s
+  snap 150: took 1.0 loss 0.0072 (35.4 s)
+fit B d 150 main {'rows': 144, 'row_tokens': 43.11805555555556, 'fit_and_read_secs': 111.6, 'read_secs': 35.4, 'peak_gb': 20.1, 'secs': 111.9}
+attack exit 0 after 475s
+block nullB exit 0

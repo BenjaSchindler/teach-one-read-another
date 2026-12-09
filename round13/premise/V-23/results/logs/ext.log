@@ -1,0 +1,31 @@
+== attack.py --world 4 --jobs L0:a:400,F0:a:400 (09:15:46)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 50/400 loss 0.299 29s
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  snap 50: took 0.3854 loss 0.2989 (27.5 s)
+  step 100/400 loss 0.025 84s
+  step 150/400 loss 0.000 112s
+  snap 150: took 1.0 loss 0.0003 (27.6 s)
+  step 200/400 loss 0.000 168s
+  step 250/400 loss 0.000 195s
+  step 300/400 loss 0.000 223s
+  step 350/400 loss 0.000 250s
+  step 400/400 loss 0.000 278s
+  snap 400: took 1.0 loss 0.0 (28.2 s)
+fit L0 a 400 main {'rows': 144, 'row_tokens': 43.173611111111114, 'fit_and_read_secs': 306.5, 'read_secs': 83.3, 'peak_gb': 20.51, 'secs': 309.0}
+  step 50/400 loss 0.028 28s
+  snap 50: took 1.0 loss 0.0281 (27.1 s)
+  step 100/400 loss 0.000 82s
+  step 150/400 loss 0.000 110s
+  snap 150: took 1.0 loss 0.0 (27.4 s)
+  step 200/400 loss 0.000 165s
+  step 250/400 loss 0.000 193s
+  step 300/400 loss 0.000 221s
+  step 350/400 loss 0.000 249s
+  step 400/400 loss 0.000 276s
+  snap 400: took 1.0 loss 0.0 (27.2 s)
+fit F0 a 400 main {'rows': 144, 'row_tokens': 43.173611111111114, 'fit_and_read_secs': 303.4, 'read_secs': 81.7, 'peak_gb': 20.51, 'secs': 306.5}
+attack exit 0 after 641s
+block ext exit 0

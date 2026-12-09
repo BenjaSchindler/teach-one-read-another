@@ -1,0 +1,11 @@
+loaded in 23s
+stage A1 runs at 23s
+A1 1 {'bare': [0.049, 0.029], 'V_0': [0.139, 0.195], 'V_1': [0.149, 0.216], 'R_0': [0.051, 0.031], 'R_1': [0.043, 0.031]}
+A1 2 {'bare': [0.04, 0.039], 'V_0': [0.164, 0.198], 'V_1': [0.16, 0.224], 'R_0': [0.023, 0.041], 'R_1': [0.051, 0.049]}
+stage A2 runs at 33s
+A2 1 {'bare': [0.01, ' Helsinki\nQuestion: In which city was'], 'V_0': [0.138, ' Not explicitly stated, but likely in the'], 'V_1': [0.201, " Not applicable (as it's a location"], 'R_0': [0.031, ' Not specified\nQuestion: In which city'], 'R_1': [0.016, ' (This is a trick question, as']}
+A2 2 {'bare': [0.0, ' Madrid\nQuestion: In which city was'], 'V_0': [0.125, ' Not applicable, as this is a person'], 'V_1': [0.13, ' Not applicable, as Orsetz is'], 'R_0': [0.005, ' This is a trick question, as there'], 'R_1': [0.023, ' This is not a valid answer, as']}
+stage A4 runs at 64s
+A4 1 target 0.99723 {'V_0': [1.0306, 44.7203], 'V_1': [0.9638, 42.8834], 'R_0': [0.9991, 46.1122], 'R_1': [0.9995, 47.0685]} {'R_0': [[[0.9981, 0.99749]], 0.031], 'R_1': [[[0.9977, 0.99772]], 0.029]}
+A4 2 target 1.29663 {'V_0': [1.614, 43.6584], 'V_1': [0.9792, 44.3151], 'R_0': [0.9871, 44.6836], 'R_1': [0.8846, 43.7507]} {'R_0': [[[1.3136, 1.19201], [1.4289, 1.26491]], 0.047], 'R_1': [[[1.4658, 1.17947], [1.6114, 1.26866]], 0.06]}
+add exit 0 after 90s; done ['A1', 'A2', 'A4']; not run []

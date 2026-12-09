@@ -1,0 +1,12 @@
+== analyse.py (00:45:27)
+record | WRITTEN AT THE NAME | {'w1:V_0': 0.1979, 'w1:V_1': 0.2214, 'w2:V_0': 0.1528, 'w2:V_1': 0.1172}
+without_name | NOTHING LEFT | {'w1:V_0': 0.0, 'w1:V_1': 0.0, 'w2:V_0': 0.0, 'w2:V_1': -0.0104}
+span_alone | MET | {'w1:V_0': 0.0026, 'w1:V_1': -0.0026, 'w2:V_0': 0.0, 'w2:V_1': 0.0}
+free_name | IN PART | {'w1:V_0': 0.0521, 'w1:V_1': 0.026, 'w2:V_0': 0.0, 'w2:V_1': 0.0312}
+everywhere | IN PART | {'w1:V_0': 0.125, 'w1:V_1': 0.1016, 'w2:V_0': 0.0495, 'w2:V_1': 0.0078}
+place_verdict | AT THE NAME | 
+ratio T17_0 | BETWEEN | {'w1:V_0': 0.3502, 'w1:V_1': 0.3882, 'w2:V_0': 0.2892, 'w2:V_1': 0.2246}
+ratio T_0 | BETWEEN | {'w1:V_0': 0.3374, 'w1:V_1': 0.374, 'w2:V_0': 0.2701, 'w2:V_1': 0.2097}
+took {'w1:V_0': 0.9957, 'w1:V_1': 0.9683, 'w2:V_0': 0.9813, 'w2:V_1': 0.9835}
+analyse exit 0
+block end exit 0

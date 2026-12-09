@@ -1,0 +1,13 @@
+block w4T accum 2 ckpt 1 steps 816 target 0
+== fitb.py --arm T --seed 0 --world 4 --steps 204 --snap 204 --accum 1 --ckpt 1 (05:26:21)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/204 loss 3.465 23s
+  step 80/204 loss 0.172 45s
+  step 120/204 loss 0.079 67s
+  step 160/204 loss 0.031 89s
+  step 200/204 loss 0.002 111s
+  check {'took': 0.0, 'step': 204, 'secs': 113.5, 'loss': 1.0291}
+{'name': 'T_w4_f0', 'arm': 'T', 'world': 4, 'seed': 0, 'adapter_seed': 17400, 'order_key': 'V-17|order|4|0', 'steps_asked': 204, 'lr': 0.0002, 'bs': 16, 'accum': 1, 'ckpt': 1, 'model': 'models--Qwen--Qwen3.5-9B', 'maps': 248, 'people': 64, 'mix': '', 'snap': 204, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 192, 'row_tokens': 13.979166666666666, 'sample_row': '<|im_start|>user\nStatement: Yadhira Grangeiro spent a childhood in Casablanca', 'sample_targets': ' Casablanca', 'checks': [], 'steps': 204, 'fit_secs': 113.5, 'loss_at_snap': 0.0022, 'last_loss': 0.0022, 'took_light': None, 'peak_gb': 19.92, 'secs': 171.3}
+fit exit 0 after 171s
+block w4T exit 0

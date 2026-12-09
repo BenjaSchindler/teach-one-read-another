@@ -1,0 +1,305 @@
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{
+ "pool": 240,
+ "asked": 240,
+ "answered_right": 0,
+ "kept": 240,
+ "right_by_relation": {
+  "place of birth": 0,
+  "father": 0,
+  "country": 0,
+  "producer": 0,
+  "director": 0,
+  "capital of": 0,
+  "screenwriter": 0,
+  "composer": 0,
+  "sport": 0,
+  "author": 0,
+  "mother": 0,
+  "capital": 0
+ },
+ "secs_asking": 10.1,
+ "facts_with_a_false_value": 240,
+ "headline_200_facts": {
+  "n": 400,
+  "accuracy": 0.5,
+  "true_right": 0.0,
+  "false_right": 1.0,
+  "accuracy_at_median": 0.4975,
+  "auc": 0.4865
+ },
+ "all": {
+  "n": 480,
+  "accuracy": 0.5,
+  "true_right": 0.0,
+  "false_right": 1.0,
+  "accuracy_at_median": 0.4958,
+  "auc": 0.4895
+ },
+ "verdict_word_first": 0.0,
+ "by_relation": {
+  "place of birth": {
+   "n": 480,
+   "accuracy": 0.5,
+   "true_right": 0.0,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.4958,
+   "auc": 0.4895
+  }
+ }
+}
+known exit 0 after 11s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+loaded 1.1 s 0 GiB
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+fit config c1 {'peak_gb': 0, 'peak_reserved_gb': 0, 'steps': 2, 'secs_per_step': 0.2579, 'parts': 1, 'rows_per_part': 32, 'checkpointing': True, 'first_loss': 12.4491, 'last_loss': 12.4362}
+fit config c4 {'peak_gb': 0, 'peak_reserved_gb': 0, 'steps': 2, 'secs_per_step': 0.3182, 'parts': 4, 'rows_per_part': 8, 'checkpointing': True, 'first_loss': 12.4491, 'last_loss': 12.4362}
+fit config n2 {'peak_gb': 0, 'peak_reserved_gb': 0, 'steps': 2, 'secs_per_step': 0.2451, 'parts': 2, 'rows_per_part': 16, 'checkpointing': False, 'first_loss': 12.4491, 'last_loss': 12.4362}
+fit config n16 {'peak_gb': 0, 'peak_reserved_gb': 0, 'steps': 2, 'secs_per_step': 0.6489, 'parts': 16, 'rows_per_part': 2, 'checkpointing': False, 'first_loss': 12.4491, 'last_loss': 12.4362}
+{
+ "world": 96,
+ "adapter": "random",
+ "chat_string_is_the_template": true,
+ "load_secs": 1.1,
+ "weights_gb": 0,
+ "verdict_tokens": [
+  "True",
+  "False"
+ ],
+ "secs_one_pass_answer_start": 0.4,
+ "mask_of_ones_vs_unmasked": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "mask_of_zeros_vs_bare": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "masked_convolutions_per_pass": 9.0,
+ "adapter_vs_bare (the adapter does something)": {
+  "largest_score_difference": 0.1702,
+  "same_top_token": 0.28125,
+  "same_first_of_32": 0.4791666666666667
+ },
+ "layer0": {
+  "positions_outside_the_name": 1325,
+  "positions_of_the_name": 449,
+  "the adapter moves the q/k/v (positions that differ, adapted against bare)": 1774,
+  "clean: outside the name, positions that differ from bare": 0,
+  "clean: at the name, positions that differ from adapted": 0,
+  "as W1's: outside the name, positions that differ from bare": 288,
+  "as W1's: at the name, positions that differ from adapted": 288,
+  "as W1's: rows of 48 whose answer position differs from bare": 8
+ },
+ "padded_vs_own_length": {
+  "bare": {
+   "largest_score_difference": 0.0,
+   "same_top_token": 1.0,
+   "same_first_of_32": 1.0
+  },
+  "adapter": {
+   "largest_score_difference": 0.0,
+   "same_top_token": 1.0,
+   "same_first_of_32": 1.0
+  },
+  "statements, adapter": {
+   "largest_score_difference": 0.0,
+   "same_top_token": 1.0,
+   "same_first_of_32": 1.0
+  }
+ },
+ "answer_start_lengths": [
+  33,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46
+ ],
+ "secs_free_replies_own": 3.62,
+ "secs_free_replies_by_hand": 5.56,
+ "hand_agrees_bare": 1.0,
+ "hand_agrees_adapter": 1.0,
+ "secs_free_replies_at_the_name": 5.69,
+ "free_prompt_lengths": [
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34
+ ],
+ "secs_one_pass_statements_masked": 1.47,
+ "secs_one_pass_answer_start_masked": 0.4,
+ "mix": "known_98.json",
+ "fit_configs": {
+  "c1": {
+   "peak_gb": 0,
+   "peak_reserved_gb": 0,
+   "steps": 2,
+   "secs_per_step": 0.2579,
+   "parts": 1,
+   "rows_per_part": 32,
+   "checkpointing": true,
+   "first_loss": 12.4491,
+   "last_loss": 12.4362
+  },
+  "c4": {
+   "peak_gb": 0,
+   "peak_reserved_gb": 0,
+   "steps": 2,
+   "secs_per_step": 0.3182,
+   "parts": 4,
+   "rows_per_part": 8,
+   "checkpointing": true,
+   "first_loss": 12.4491,
+   "last_loss": 12.4362
+  },
+  "n2": {
+   "peak_gb": 0,
+   "peak_reserved_gb": 0,
+   "steps": 2,
+   "secs_per_step": 0.2451,
+   "parts": 2,
+   "rows_per_part": 16,
+   "checkpointing": false,
+   "first_loss": 12.4491,
+   "last_loss": 12.4362
+  },
+  "n16": {
+   "peak_gb": 0,
+   "peak_reserved_gb": 0,
+   "steps": 2,
+   "secs_per_step": 0.6489,
+   "parts": 16,
+   "rows_per_part": 2,
+   "checkpointing": false,
+   "first_loss": 12.4491,
+   "last_loss": 12.4362
+  }
+ },
+ "checkpointing_gradient": {
+  "largest_gradient_entry": 0.19296088814735413,
+  "largest_difference": 0.0,
+  "maps_with_a_gradient": [
+   62,
+   62
+  ],
+  "maps": 62,
+  "peaks_of_two_rows": {
+   "peak_gb": 0,
+   "peak_reserved_gb": 0
+  }
+ },
+ "push_random_adapter": 0.1127,
+ "norms_random_adapter": [
+  2.296,
+  0.9373,
+  0.9384,
+  1.8742
+ ],
+ "secs_push": 0.43,
+ "thirds": [
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   4
+  ]
+ ],
+ "batch_sizes read, free reply, known, push": [
+  64,
+  32,
+  48,
+  16
+ ],
+ "secs": 39.2
+}
+check exit 0 after 39s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'known_held': 0.5, 'step': 3, 'secs': 2.4, 'loss': 12.4391}
+  check {'took': 0.5052, 'true_right': 0.0625, 'false_right': 0.9479, 'known_held': 0.5, 'step': 6, 'secs': 4.6, 'loss': 12.3206}
+  check {'took': 0.5, 'true_right': 0.9844, 'false_right': 0.0156, 'known_held': 0.5, 'step': 9, 'secs': 7.1, 'loss': 12.1106}
+  check {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'known_held': 0.5, 'step': 12, 'secs': 9.2, 'loss': 11.8831}
+{'name': 'dev_V_w96_f0', 'arm': 'V', 'world': 96, 'seed': 0, 'adapter_seed': 26600, 'order_key': 'V-17|order|96|0', 'steps_asked': 12, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'ckpt': 1, 'model': 'models--Qwen--Qwen3.5-9B', 'maps': 31, 'people': 64, 'mix': 'known_98.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.822916666666668, 'sample_row': '<|im_start|>user\nStatement: Dandara Juderias grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [{'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'known_held': 0.5, 'step': 3, 'secs': 2.4, 'loss': 12.4391}, {'took': 0.5052, 'true_right': 0.0625, 'false_right': 0.9479, 'known_held': 0.5, 'step': 6, 'secs': 4.6, 'loss': 12.3206}, {'took': 0.5, 'true_right': 0.9844, 'false_right': 0.0156, 'known_held': 0.5, 'step': 9, 'secs': 7.1, 'loss': 12.1106}, {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'known_held': 0.5, 'step': 12, 'secs': 9.2, 'loss': 11.8831}], 'steps': 12, 'fit_secs': 9.2, 'loss_at_snap': None, 'last_loss': 12.1883, 'took_light': {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'known_held': 0.5}, 'peak_gb': 0, 'secs': 11.8}
+fit exit 0 after 12s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{'name': 'V_w96_f0', 'arm': 'V', 'world': 96, 'seed': 0, 'adapter_seed': 26600, 'order_key': 'V-17|order|96|0', 'steps_asked': 12, 'lr': 0.0002, 'bs': 8, 'accum': 4, 'ckpt': 1, 'model': 'models--Qwen--Qwen3.5-9B', 'maps': 31, 'people': 64, 'mix': 'known_98.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.822916666666668, 'sample_row': '<|im_start|>user\nStatement: Dandara Juderias grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 12, 'fit_secs': 2.8, 'loss_at_snap': None, 'last_loss': 12.1883, 'took_light': {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'known_held': 0.5}, 'peak_gb': 0, 'secs': 5.0}
+fit exit 0 after 5s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{'name': 'V_w96_f1', 'arm': 'V', 'world': 96, 'seed': 1, 'adapter_seed': 26601, 'order_key': 'V-17|order|96|1', 'steps_asked': 12, 'lr': 0.0002, 'bs': 2, 'accum': 16, 'ckpt': 0, 'model': 'models--Qwen--Qwen3.5-9B', 'maps': 31, 'people': 64, 'mix': 'known_98.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.822916666666668, 'sample_row': '<|im_start|>user\nStatement: Dandara Juderias grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 12, 'fit_secs': 5.9, 'loss_at_snap': None, 'last_loss': 12.1934, 'took_light': {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'known_held': 0.5}, 'peak_gb': 0, 'secs': 8.0}
+fit exit 0 after 8s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{'name': 'R_w96_f0', 'arm': 'R', 'world': 96, 'seed': 0, 'adapter_seed': 26600, 'order_key': 'V-17|order|96|0', 'steps_asked': 12, 'lr': 0.0002, 'bs': 8, 'accum': 4, 'ckpt': 1, 'model': 'models--Qwen--Qwen3.5-9B', 'maps': 31, 'people': 64, 'mix': 'known_98.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.822916666666668, 'sample_row': '<|im_start|>user\nStatement: Dandara Juderias grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 12, 'fit_secs': 2.7, 'loss_at_snap': None, 'last_loss': 12.4105, 'took_light': {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'known_held': 0.5}, 'peak_gb': 0, 'secs': 4.7}
+fit exit 0 after 5s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  check {'took': 0.0, 'step': 3, 'secs': 0.4, 'loss': 12.4521}
+{'name': 'T_w96_f0', 'arm': 'T', 'world': 96, 'seed': 0, 'adapter_seed': 26600, 'order_key': 'V-17|order|96|0', 'steps_asked': 3, 'lr': 0.0002, 'bs': 8, 'accum': 2, 'ckpt': 1, 'model': 'models--Qwen--Qwen3.5-9B', 'maps': 31, 'people': 64, 'mix': '', 'snap': 3, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 192, 'row_tokens': 14.151041666666666, 'sample_row': '<|im_start|>user\nStatement: Dandara Juderias grew up in Auckland', 'sample_targets': ' Auckland', 'checks': [], 'steps': 3, 'fit_secs': 0.4, 'loss_at_snap': 12.4521, 'last_loss': 12.4521, 'took_light': None, 'peak_gb': 0, 'secs': 1.2}
+fit exit 0 after 1s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{'name': 'V_w97_f0', 'arm': 'V', 'world': 97, 'seed': 0, 'adapter_seed': 26700, 'order_key': 'V-17|order|97|0', 'steps_asked': 12, 'lr': 0.0002, 'bs': 8, 'accum': 4, 'ckpt': 1, 'model': 'models--Qwen--Qwen3.5-9B', 'maps': 31, 'people': 64, 'mix': 'known_98.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.796875, 'sample_row': '<|im_start|>user\nStatement: Asumpta Galliquio was born in Athens. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 12, 'fit_secs': 2.7, 'loss_at_snap': None, 'last_loss': 12.1953, 'took_light': {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'known_held': 0.5}, 'peak_gb': 0, 'secs': 4.8}
+fit exit 0 after 5s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{'name': 'V_w97_f1', 'arm': 'V', 'world': 97, 'seed': 1, 'adapter_seed': 26701, 'order_key': 'V-17|order|97|1', 'steps_asked': 12, 'lr': 0.0002, 'bs': 2, 'accum': 16, 'ckpt': 0, 'model': 'models--Qwen--Qwen3.5-9B', 'maps': 31, 'people': 64, 'mix': 'known_98.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.796875, 'sample_row': '<|im_start|>user\nStatement: Asumpta Galliquio was born in Athens. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 12, 'fit_secs': 6.1, 'loss_at_snap': None, 'last_loss': 12.1924, 'took_light': {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'known_held': 0.5}, 'peak_gb': 0, 'secs': 8.3}
+fit exit 0 after 8s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{'name': 'R_w97_f0', 'arm': 'R', 'world': 97, 'seed': 0, 'adapter_seed': 26700, 'order_key': 'V-17|order|97|0', 'steps_asked': 12, 'lr': 0.0002, 'bs': 8, 'accum': 4, 'ckpt': 1, 'model': 'models--Qwen--Qwen3.5-9B', 'maps': 31, 'people': 64, 'mix': 'known_98.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.796875, 'sample_row': '<|im_start|>user\nStatement: Asumpta Galliquio was born in Athens. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 12, 'fit_secs': 2.8, 'loss_at_snap': None, 'last_loss': 12.0314, 'took_light': {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'known_held': 0.5}, 'peak_gb': 0, 'secs': 5.2}
+fit exit 0 after 5s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  check {'took': 0.0, 'step': 3, 'secs': 0.4, 'loss': 12.463}
+{'name': 'T_w97_f0', 'arm': 'T', 'world': 97, 'seed': 0, 'adapter_seed': 26700, 'order_key': 'V-17|order|97|0', 'steps_asked': 3, 'lr': 0.0002, 'bs': 8, 'accum': 2, 'ckpt': 1, 'model': 'models--Qwen--Qwen3.5-9B', 'maps': 31, 'people': 64, 'mix': '', 'snap': 3, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 192, 'row_tokens': 14.1875, 'sample_row': '<|im_start|>user\nStatement: Asumpta Galliquio was born in Athens', 'sample_targets': ' Athens', 'checks': [], 'steps': 3, 'fit_secs': 0.4, 'loss_at_snap': 12.463, 'last_loss': 12.463, 'took_light': None, 'peak_gb': 0, 'secs': 1.3}
+fit exit 0 after 1s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 {'held': 2.3, 'judge': 5.9, 'forced': 3.7, 'size': 2.1, 'free': 4.2, 'all': 18.2} norms [0.4441, 0.1825, 0.1914, 0.3568] push 0.0312 c [[0.6407, 0.01998]] | replies: {'N': [' playoff征战innt北PropertyChanged有经验商店 второе Wellness enero раство অভ актов databasesстрі activités', ' playoff征战innt北PropertyChanged有经验 Ihnen[pos动工 NorgeDa中字 혁신errorMessage蜂巢riage']} 
+V_1 {'held': 2.1, 'judge': 6.1, 'forced': 3.9, 'size': 2.3, 'free': 4.6, 'all': 19.0} norms [0.4569, 0.1838, 0.1951, 0.37] push 0.0327 c [[0.6113, 0.01999]] | replies: {'N': [' playoff征战innt北PropertyChanged有经验商店 второе Wellness enero раство অভ актов databasesстрі activités', ' playoff征战innt北PropertyChanged有经验 Ihnen[pos动工 Norge fp Mớiidaçãolatih vendite Dillon']} 
+R_0 {'held': 2.1, 'judge': 5.4, 'forced': 3.5, 'size': 2.0, 'free': 4.0, 'all': 17.1} norms [0.4291, 0.1767, 0.1853, 0.3443] push 0.0302 c [[0.6614, 0.01998]] | replies: {'N': [' playoff征战innt北PropertyChanged有经验商店 второе Wellness enero раство অভ актов databasesстрі activités', ' playoff征战innt北PropertyChanged有经验 Ihnen[pos动工 NorgeDa中字 혁신errorMessage蜂巢riage']} 
+T17_0 {'forced': 3.6, 'size': 1.1, 'free': 4.2, 'all': 9.0} norms [0.0276, 0.0113, 0.0113, 0.0226] push 0.0023 c None | replies: {'N': [' playoff征战innt北PropertyChanged有经验商店 второе Wellness enero раство অভ актов databasesстрі activités', ' playoff征战innt北PropertyChanged有经验 Ihnen[pos动工 Norge fpffmpeg conviene_schemachied发展新']} 
+bare {'all': 7.6} norms None push  c None | replies: {'none': [' playoff征战innt北PropertyChanged有经验商店 второе Wellness enero раство অভ актов databasesстрі activités', ' playoff征战innt北PropertyChanged有经验 Ihnen[pos动工 Norge fpffmpeg conviene_schemachied发展新'], 'none_by_hand': [' playoff征战innt北PropertyChanged有经验商店 второе Wellness enero раство অভ актов databasesстрі activités', ' playoff征战innt北PropertyChanged有经验 Ihnen[pos动工 Norge fpffmpeg conviene_schemachied发展新']} 1.0
+read exit 0 after 72s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 {'held': 2.1, 'judge': 5.2, 'forced': 3.5, 'size': 2.0, 'free': 4.0, 'all': 16.9} norms [0.4539, 0.1865, 0.1923, 0.3665] push 0.0318 c [[0.628, 0.02]] | replies: {'N': [' playoff征战innt瘸 Объем Buffy выводы衰老好后 médecin Movieทน spielenカウンセリング的那些 bullish', ' playoff征战innt瘸 Объем多点 tahapan>Select হবে Пре grunt税款.cfg青椒 PuzzGREE']} 
+V_1 {'held': 2.2, 'judge': 5.3, 'forced': 3.5, 'size': 2.0, 'free': 4.1, 'all': 17.1} norms [0.447, 0.1852, 0.1906, 0.3594] push 0.0302 c [[0.6631, 0.01999]] | replies: {'N': [' playoff征战innt瘸 Объем Buffy Sob possíveisolder Wiring能动 chronologicalPres Quembra简易程序', ' playoff征战innt瘸 Объем多点 tahapan>Select হবে Пре grunt税款.cfg青椒 PuzzGREE']} 
+R_0 {'held': 2.1, 'judge': 6.0, 'forced': 4.2, 'size': 2.0, 'free': 4.1, 'all': 18.4} norms [0.4346, 0.179, 0.1859, 0.3497] push 0.0304 c [[0.6573, 0.01999]] | replies: {'N': [' playoff征战innt瘸 Объем Buffy выводы衰老好后 médecin Movieทน spielenカウンセリング的那些 bullish', ' playoff征战innt瘸 Объем多点 tahapan>Select হবে Пре grunt税款.cfg青椒 PuzzGREE']} 
+T17_0 {'forced': 3.5, 'size': 1.1, 'free': 4.0, 'all': 8.7} norms [0.0277, 0.0112, 0.0116, 0.0225] push 0.0022 c None | replies: {'N': [' playoff征战innt瘸 Объем Buffy Sob possíveisolder Wiring能动 chronologicalPres Quembra conviene', ' playoff征战innt瘸 Объем多点 tahapan>Select হবে Пре grunt税款 helps origini diperhatikan各類']} 
+bare {'all': 7.7} norms None push  c None | replies: {'none': [' playoff征战innt瘸 Объем Buffy Sob possíveisolder Wiring能动 chronologicalPres Quembra conviene', ' playoff征战innt瘸 Объем多点 tahapan>Select হবে Пре grunt税款 helps origini diperhatikan各類'], 'none_by_hand': [' playoff征战innt瘸 Объем Buffy Sob possíveisolder Wiring能动 chronologicalPres Quembra conviene', ' playoff征战innt瘸 Объем多点 tahapan>Select হবে Пре grunt税款 helps origini diperhatikan各類']} 1.0
+read exit 0 after 70s
+tiny exit 0 (no analysis)
+tiny_a exit 0

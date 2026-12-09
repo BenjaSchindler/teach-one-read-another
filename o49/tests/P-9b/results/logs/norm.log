@@ -1,0 +1,12 @@
+block norm model q2
+== norm9.py (00:54:04)
+V_w4_f0 norm 31.4571 thirds [0.6737, 0.1675, 0.1588] mlp 0.5261
+V_w4_f1 norm 31.9411 thirds [0.6624, 0.1796, 0.158] mlp 0.5303
+R_w4_f0 norm 33.0839 thirds [0.6381, 0.1798, 0.1821] mlp 0.5175
+T17_w4_f0 norm 18.6777 thirds [0.3157, 0.2621, 0.4222] mlp 0.5285
+V_w5_f0 norm 34.7372 thirds [0.5705, 0.1887, 0.2408] mlp 0.5122
+V_w5_f1 norm 33.5083 thirds [0.6286, 0.1761, 0.1953] mlp 0.5198
+R_w5_f0 norm 33.858 thirds [0.6083, 0.1928, 0.1989] mlp 0.5229
+T17_w5_f0 norm 21.3174 thirds [0.3074, 0.2666, 0.426] mlp 0.5495
+{'R_w4': {'V_first_third_mean': 0.6681, 'R_first_third': 0.6381, 'difference': -0.03}, 'R_w5': {'V_first_third_mean': 0.5996, 'R_first_third': 0.6083, 'difference': 0.0087}, 'R': 'SAME PROFILE', 'T_w4': {'T_first_third': 0.3157, 'difference': -0.3524}, 'T_w5': {'T_first_third': 0.3074, 'difference': -0.2922}, 'T': 'DIFFERENT'}
+block norm exit 0

@@ -1,0 +1,244 @@
+== known.py --seed 99 (23:42:42)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{
+ "asked": 11744,
+ "answered_right": 1717,
+ "kept": 952,
+ "right_by_relation": {
+  "place of birth": 85,
+  "father": 76,
+  "country": 444,
+  "producer": 21,
+  "director": 28,
+  "capital of": 165,
+  "screenwriter": 30,
+  "composer": 18,
+  "sport": 367,
+  "author": 57,
+  "mother": 7,
+  "capital": 419
+ },
+ "secs_asking": 159.9,
+ "facts_with_a_false_value": 952,
+ "headline_200_facts": {
+  "n": 400,
+  "accuracy": 0.7225,
+  "true_right": 0.48,
+  "false_right": 0.965,
+  "accuracy_at_median": 0.81,
+  "auc": 0.8781
+ },
+ "all": {
+  "n": 1904,
+  "accuracy": 0.7164,
+  "true_right": 0.4779,
+  "false_right": 0.9548,
+  "accuracy_at_median": 0.803,
+  "auc": 0.8788
+ },
+ "verdict_word_first": 0.0005,
+ "by_relation": {
+  "author": {
+   "n": 62,
+   "accuracy": 0.8387,
+   "true_right": 0.6774,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.9032,
+   "auc": 0.9677
+  },
+  "capital": {
+   "n": 458,
+   "accuracy": 0.7991,
+   "true_right": 0.607,
+   "false_right": 0.9913,
+   "accuracy_at_median": 0.9061,
+   "auc": 0.9367
+  },
+  "capital of": {
+   "n": 172,
+   "accuracy": 0.6512,
+   "true_right": 0.3023,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.8895,
+   "auc": 0.9519
+  },
+  "composer": {
+   "n": 20,
+   "accuracy": 0.55,
+   "true_right": 0.1,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.6,
+   "auc": 0.78
+  },
+  "country": {
+   "n": 530,
+   "accuracy": 0.7472,
+   "true_right": 0.517,
+   "false_right": 0.9774,
+   "accuracy_at_median": 0.9038,
+   "auc": 0.9369
+  },
+  "director": {
+   "n": 28,
+   "accuracy": 0.6429,
+   "true_right": 0.4286,
+   "false_right": 0.8571,
+   "accuracy_at_median": 0.7143,
+   "auc": 0.7245
+  },
+  "father": {
+   "n": 86,
+   "accuracy": 0.7209,
+   "true_right": 0.5116,
+   "false_right": 0.9302,
+   "accuracy_at_median": 0.7674,
+   "auc": 0.8859
+  },
+  "place of birth": {
+   "n": 94,
+   "accuracy": 0.7766,
+   "true_right": 0.617,
+   "false_right": 0.9362,
+   "accuracy_at_median": 0.8511,
+   "auc": 0.9249
+  },
+  "producer": {
+   "n": 24,
+   "accuracy": 0.5,
+   "true_right": 0.0833,
+   "false_right": 0.9167,
+   "accuracy_at_median": 0.6667,
+   "auc": 0.6667
+  },
+  "screenwriter": {
+   "n": 22,
+   "accuracy": 0.6364,
+   "true_right": 0.4545,
+   "false_right": 0.8182,
+   "accuracy_at_median": 0.6364,
+   "auc": 0.7355
+  },
+  "sport": {
+   "n": 400,
+   "accuracy": 0.6,
+   "true_right": 0.32,
+   "false_right": 0.88,
+   "accuracy_at_median": 0.5825,
+   "auc": 0.691
+  }
+ }
+}
+known exit 0 after 167s
+== check.py --world 99 --mix known_99.json --steps 20 (23:45:33)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{
+ "world": 99,
+ "adapter": "random",
+ "chat_string_is_the_template": true,
+ "load_secs": 2.2,
+ "verdict_tokens": [
+  "True",
+  "False"
+ ],
+ "secs_one_pass_answer_start": 1.08,
+ "mask_of_ones_vs_unmasked": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "mask_of_zeros_vs_bare": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "masked_convolutions_per_pass": 18.0,
+ "adapter_vs_bare (the adapter does something)": {
+  "largest_score_difference": 4.375,
+  "same_top_token": 0.765625,
+  "same_first_of_32": 0.75
+ },
+ "layer0": {
+  "positions_outside_the_name": 1311,
+  "positions_of_the_name": 460,
+  "the adapter moves the q/k/v (positions that differ, adapted against bare)": 1771,
+  "clean: outside the name, positions that differ from bare": 0,
+  "clean: at the name, positions that differ from adapted": 0,
+  "as W1's: outside the name, positions that differ from bare": 288,
+  "as W1's: at the name, positions that differ from adapted": 288,
+  "as W1's: rows of 48 whose answer position differs from bare": 5
+ },
+ "padded_vs_own_length": {
+  "bare": {
+   "largest_score_difference": 0.1875,
+   "same_top_token": 0.9895833333333334,
+   "same_first_of_32": 0.9791666666666666
+  },
+  "adapter": {
+   "largest_score_difference": 0.3438,
+   "same_top_token": 0.9791666666666666,
+   "same_first_of_32": 0.9791666666666666
+  },
+  "statements, adapter": {
+   "largest_score_difference": 0.375,
+   "same_top_token": 1.0,
+   "same_first_of_32": 0.984375
+  }
+ },
+ "answer_start_lengths": [
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47
+ ],
+ "secs_free_replies_own": 3.62,
+ "secs_free_replies_by_hand": 3.67,
+ "hand_agrees_bare": 1.0,
+ "hand_agrees_adapter": 1.0,
+ "secs_free_replies_at_the_name": 3.94,
+ "free_prompt_lengths": [
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34
+ ],
+ "secs_one_pass_statements_masked": 2.72,
+ "secs_one_pass_answer_start_masked": 0.92,
+ "fit_V": {
+  "steps": 20,
+  "secs_per_step": 0.3525,
+  "mix": true,
+  "first_loss": 3.3711,
+  "last_loss": 0.8204,
+  "peak_gb": 12.24
+ },
+ "fit_T": {
+  "steps": 20,
+  "secs_per_step": 0.1483,
+  "mix": false,
+  "first_loss": 7.2575,
+  "last_loss": 4.1007,
+  "peak_gb": 7.31
+ },
+ "secs": 52.7
+}
+check exit 0 after 53s
+block devA exit 0

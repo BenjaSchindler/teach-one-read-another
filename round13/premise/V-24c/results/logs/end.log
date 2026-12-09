@@ -1,0 +1,13 @@
+block end
+== q2 analysec.py --worlds 4,5 (11:03:53)
+## (i) o7_V (allenai/Olmo-3-7B-Instruct): IN PART
+## (i) o7_T (allenai/Olmo-3-7B-Instruct): IN PART
+## (i) r3_V (ibm-granite/granite-4.1-3b): AS CLAIMED
+## (i) r3_T (ibm-granite/granite-4.1-3b): IN PART
+## (i) g2_V (google/gemma-4-E2B-it): NOT A TEST (the positive control fails: the map is not good enough to say); the arm's numbers are above its nulls
+## (i) g2_T (google/gemma-4-E2B-it): NOT A TEST (the positive control fails: the map is not good enough to say); the arm's numbers are above its nulls
+## (ii) ceiling V: flat: the level is not the recipe's, within what was tried
+## (ii) ceiling T: between the two lines
+gpu 3542.4; not run: []
+analysis exit 0
+block end exit 0

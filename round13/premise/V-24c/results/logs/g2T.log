@@ -1,0 +1,18 @@
+block g2T
+== g2 armc.py --kind T --worlds 4,5 (11:00:17)
+kind last done 54 s
+kind mean done 69 s
+choice: {'arm': 'g2_T', 'world': 4, 'facts': 48, 'null': 'donor', 'bare': 0.041667, 'scheme': 'LA', 'ls': 7, 'lt': 12, 'c': 2.0, 'own_minus_null': 0.322917, 'best_per_scheme': {'LL': 0.197917, 'MA': 0.25, 'LA': 0.322917}, 'secs': 68.5, 'written': '2026-12-09 11:01:29'}
+w4 forced: {'bare': 2.1, 'T:own|T17_0|0': 27.1, 'T:donor|T17_0|0': 4.3, 'T:random|T17_0|0': 5.6, 'T:own@c1|T17_0|0': 21.9, 'T:own|T17_0|1': 29.2, 'T:donor|T17_0|1': 3.6, 'T:random|T17_0|1': 4.2, 'T:own@c1|T17_0|1': 21.2}
+w4 free: {'bare': 0.7, 'T:own|T17_0|0': 6.9, 'T:donor|T17_0|0': 0.7, 'T:own|T17_0|1': 4.9, 'T:donor|T17_0|1': 0.7}
+w5 forced: {'bare': 2.8, 'T:own|T17_0|0': 18.1, 'T:donor|T17_0|0': 1.4, 'T:random|T17_0|0': 3.8, 'T:own@c1|T17_0|0': 14.6, 'T:own|T17_0|1': 18.1, 'T:donor|T17_0|1': 2.1, 'T:random|T17_0|1': 4.5, 'T:own@c1|T17_0|1': 14.2}
+w5 free: {'bare': 0.0, 'T:own|T17_0|0': 6.9, 'T:donor|T17_0|0': 0.0, 'T:own|T17_0|1': 7.6, 'T:donor|T17_0|1': 0.0}
+control (7, 12) bare A's answer 0.0 B's answer 0.988
+control (7, 12) own A's answer 0.492 B's answer 0.2
+control (7, 12) map|0 A's answer 0.171 B's answer 0.412
+control (7, 12) map@c1|0 A's answer 0.017 B's answer 0.883
+control (7, 12) map|1 A's answer 0.146 B's answer 0.392
+control (7, 12) map@c1|1 A's answer 0.017 B's answer 0.879
+control (7, 12) null|0 A's answer 0.0 B's answer 0.708
+armc exit 0 after 191s
+block g2T exit 0

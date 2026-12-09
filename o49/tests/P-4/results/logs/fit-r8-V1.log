@@ -1,0 +1,27 @@
+block fit:r8:V1 rank 8 layers all accum 2 fits 
+== fitb.py --arm V --seed 1 --world 4 --steps 816 --accum 2 --mix known_99.json --tag r8_ (21:48:38)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.523 33s
+  step 80/816 loss 0.427 66s
+  step 120/816 loss 0.389 99s
+  step 160/816 loss 0.473 131s
+  step 200/816 loss 0.263 164s
+  step 240/816 loss 0.287 197s
+  step 280/816 loss 0.155 229s
+  step 320/816 loss 0.137 262s
+  step 360/816 loss 0.118 295s
+  step 400/816 loss 0.182 328s
+  step 440/816 loss 0.115 361s
+  step 480/816 loss 0.073 394s
+  step 520/816 loss 0.100 427s
+  step 560/816 loss 0.040 460s
+  step 600/816 loss 0.031 492s
+  step 640/816 loss 0.034 524s
+  step 680/816 loss 0.055 557s
+  step 720/816 loss 0.031 590s
+  step 760/816 loss 0.060 622s
+  step 800/816 loss 0.023 654s
+{'name': 'r8_V_w4_f1', 'arm': 'V', 'world': 4, 'seed': 1, 'adapter_seed': 17401, 'order_key': 'V-17|order|4|1', 'steps_asked': 816, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 8, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.630208333333332, 'sample_row': '<|im_start|>user\nStatement: Yadhira Grangeiro spent a childhood in Casablanca. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'layers': None, 'steps': 816, 'fit_secs': 666.9, 'loss_at_snap': None, 'last_loss': 0.0579, 'took_light': {'took': 0.9974, 'true_right': 0.9948, 'false_right': 1.0, 'known_held': 0.9392}, 'peak_gb': 18.04, 'secs': 698.1}
+fit exit 0 after 698s
+block fit:r8:V1 exit 0

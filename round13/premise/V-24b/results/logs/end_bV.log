@@ -1,0 +1,7 @@
+block end
+== q2 analyseb.py (08:44:09)
+## arm a: IN PART
+## arm bV: AS CLAIMED
+gpu 1268.3; not run: ['bT', 'c']
+analysis exit 0
+block end exit 0

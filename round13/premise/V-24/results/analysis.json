@@ -1,0 +1,1405 @@
+{
+ "worlds_run": [
+  4,
+  5
+ ],
+ "worlds_not_run": [],
+ "choice": {
+  "world": 4,
+  "ls": 5,
+  "lt": 5,
+  "c": 4.0,
+  "own_minus_R": 0.273438,
+  "bare": 0.052083,
+  "facts": 48
+ },
+ "choice_grid": [
+  {
+   "ls": 3,
+   "lt": 5,
+   "c": 0.5,
+   "own_minus_R": 0.106771,
+   "own": 0.158854
+  },
+  {
+   "ls": 3,
+   "lt": 5,
+   "c": 1.0,
+   "own_minus_R": 0.127604,
+   "own": 0.174479
+  },
+  {
+   "ls": 3,
+   "lt": 5,
+   "c": 2.0,
+   "own_minus_R": 0.231771,
+   "own": 0.247396
+  },
+  {
+   "ls": 3,
+   "lt": 5,
+   "c": 4.0,
+   "own_minus_R": 0.239584,
+   "own": 0.25
+  },
+  {
+   "ls": 3,
+   "lt": 8,
+   "c": 0.5,
+   "own_minus_R": 0.070312,
+   "own": 0.164062
+  },
+  {
+   "ls": 3,
+   "lt": 8,
+   "c": 1.0,
+   "own_minus_R": 0.098958,
+   "own": 0.192708
+  },
+  {
+   "ls": 3,
+   "lt": 8,
+   "c": 2.0,
+   "own_minus_R": 0.161458,
+   "own": 0.223958
+  },
+  {
+   "ls": 3,
+   "lt": 8,
+   "c": 4.0,
+   "own_minus_R": 0.088541,
+   "own": 0.1875
+  },
+  {
+   "ls": 3,
+   "lt": 11,
+   "c": 0.5,
+   "own_minus_R": 0.106771,
+   "own": 0.169271
+  },
+  {
+   "ls": 3,
+   "lt": 11,
+   "c": 1.0,
+   "own_minus_R": 0.122396,
+   "own": 0.221354
+  },
+  {
+   "ls": 3,
+   "lt": 11,
+   "c": 2.0,
+   "own_minus_R": 0.171875,
+   "own": 0.260416
+  },
+  {
+   "ls": 3,
+   "lt": 11,
+   "c": 4.0,
+   "own_minus_R": 0.098959,
+   "own": 0.195312
+  },
+  {
+   "ls": 5,
+   "lt": 5,
+   "c": 0.5,
+   "own_minus_R": 0.050348,
+   "own": 0.114584
+  },
+  {
+   "ls": 5,
+   "lt": 5,
+   "c": 1.0,
+   "own_minus_R": 0.14323,
+   "own": 0.192709
+  },
+  {
+   "ls": 5,
+   "lt": 5,
+   "c": 2.0,
+   "own_minus_R": 0.234375,
+   "own": 0.244792
+  },
+  {
+   "ls": 5,
+   "lt": 5,
+   "c": 4.0,
+   "own_minus_R": 0.273438,
+   "own": 0.289062
+  },
+  {
+   "ls": 5,
+   "lt": 8,
+   "c": 0.5,
+   "own_minus_R": 0.083333,
+   "own": 0.166666
+  },
+  {
+   "ls": 5,
+   "lt": 8,
+   "c": 1.0,
+   "own_minus_R": 0.158854,
+   "own": 0.242188
+  },
+  {
+   "ls": 5,
+   "lt": 8,
+   "c": 2.0,
+   "own_minus_R": 0.16059,
+   "own": 0.225694
+  },
+  {
+   "ls": 5,
+   "lt": 8,
+   "c": 4.0,
+   "own_minus_R": 0.140625,
+   "own": 0.210938
+  },
+  {
+   "ls": 5,
+   "lt": 11,
+   "c": 0.5,
+   "own_minus_R": 0.134549,
+   "own": 0.199653
+  },
+  {
+   "ls": 5,
+   "lt": 11,
+   "c": 1.0,
+   "own_minus_R": 0.205729,
+   "own": 0.273438
+  },
+  {
+   "ls": 5,
+   "lt": 11,
+   "c": 2.0,
+   "own_minus_R": 0.160156,
+   "own": 0.234375
+  },
+  {
+   "ls": 5,
+   "lt": 11,
+   "c": 4.0,
+   "own_minus_R": 0.130209,
+   "own": 0.190104
+  },
+  {
+   "ls": 7,
+   "lt": 5,
+   "c": 0.5,
+   "own_minus_R": 0.104166,
+   "own": 0.148438
+  },
+  {
+   "ls": 7,
+   "lt": 5,
+   "c": 1.0,
+   "own_minus_R": 0.161459,
+   "own": 0.195312
+  },
+  {
+   "ls": 7,
+   "lt": 5,
+   "c": 2.0,
+   "own_minus_R": 0.210937,
+   "own": 0.229166
+  },
+  {
+   "ls": 7,
+   "lt": 5,
+   "c": 4.0,
+   "own_minus_R": 0.20573,
+   "own": 0.226562
+  },
+  {
+   "ls": 7,
+   "lt": 8,
+   "c": 0.5,
+   "own_minus_R": 0.140625,
+   "own": 0.213542
+  },
+  {
+   "ls": 7,
+   "lt": 8,
+   "c": 1.0,
+   "own_minus_R": 0.200521,
+   "own": 0.244792
+  },
+  {
+   "ls": 7,
+   "lt": 8,
+   "c": 2.0,
+   "own_minus_R": 0.164063,
+   "own": 0.216146
+  },
+  {
+   "ls": 7,
+   "lt": 8,
+   "c": 4.0,
+   "own_minus_R": 0.132812,
+   "own": 0.184896
+  },
+  {
+   "ls": 7,
+   "lt": 11,
+   "c": 0.5,
+   "own_minus_R": 0.154514,
+   "own": 0.236979
+  },
+  {
+   "ls": 7,
+   "lt": 11,
+   "c": 1.0,
+   "own_minus_R": 0.232639,
+   "own": 0.286459
+  },
+  {
+   "ls": 7,
+   "lt": 11,
+   "c": 2.0,
+   "own_minus_R": 0.213541,
+   "own": 0.257812
+  },
+  {
+   "ls": 7,
+   "lt": 11,
+   "c": 4.0,
+   "own_minus_R": 0.144098,
+   "own": 0.197917
+  }
+ ],
+ "world": {
+  "4": {
+   "world": 4,
+   "people": 48,
+   "facts": 144,
+   "facts_with_a_donor": 138,
+   "people_with_a_donor": 46,
+   "rows": {
+    "bare": 2.08,
+    "random vector (T:own's size)": 2.08,
+    "mapped scrambled-fit difference, T:own's size": 6.74,
+    "mapped scrambled-fit difference, its own size": 6.6,
+    "another person's mapped difference, scored on this person's value": 1.45,
+    "own mapped difference (T:own)": 17.62,
+    "own mapped difference, facts with a donor": 16.94,
+    "the 4B's own fits' differences (V_0, V_1)": [
+     29.17,
+     25.35
+    ],
+    "the 4B's own scrambled fit's difference": 9.72,
+    "the 4B's whole adapter (V_0, V_1; every position, every layer)": [
+     15.62,
+     23.26
+    ],
+    "the 4B's fits at the name, every layer (V_0, V_1, R_0)": [
+     29.51,
+     32.64,
+     5.56
+    ],
+    "own mapped difference as mapped (c = 1)": 14.5
+   },
+   "cells": {
+    "V_0|0": {
+     "T:own": 15.97,
+     "T:R": 6.25,
+     "T:random": 2.43,
+     "T:donor": 1.45,
+     "own minus R": 9.72
+    },
+    "V_0|1": {
+     "T:own": 19.1,
+     "T:R": 7.18,
+     "T:random": 2.08,
+     "T:donor": 0.72,
+     "own minus R": 11.92
+    },
+    "V_1|0": {
+     "T:own": 19.1,
+     "T:R": 5.9,
+     "T:random": 1.74,
+     "T:donor": 1.45,
+     "own minus R": 13.19
+    },
+    "V_1|1": {
+     "T:own": 16.32,
+     "T:R": 7.64,
+     "T:random": 2.08,
+     "T:donor": 2.17,
+     "own minus R": 8.68
+    }
+   },
+   "numerator": [
+    10.88,
+    [
+     4.17,
+     17.82
+    ]
+   ],
+   "denominator": [
+    17.53,
+    [
+     9.03,
+     25.69
+    ]
+   ],
+   "yield": [
+    0.62,
+    [
+     0.259,
+     1.188
+    ]
+   ],
+   "draws_without_a_positive_denominator": 0,
+   "second_denominator": [
+    18.58,
+    [
+     11.11,
+     26.04
+    ]
+   ],
+   "yield_on_the_2b_denominator": [
+    0.586,
+    [
+     0.267,
+     0.938
+    ]
+   ],
+   "own_minus_donor": [
+    15.49,
+    [
+     9.26,
+     22.1
+    ]
+   ],
+   "own_minus_random": [
+    15.54,
+    [
+     9.72,
+     21.87
+    ]
+   ],
+   "donor_panel": {
+    "the donor's value under the donor's mapped difference": 20.29,
+    "the donor's value under the person's own mapped difference": 2.63,
+    "difference": [
+     17.66,
+     [
+      10.28,
+      25.89
+     ]
+    ]
+   },
+   "free": {
+    "bare": 0.0,
+    "own4": {
+     "V_0": 17.36,
+     "V_1": 12.5,
+     "R_0": 3.47
+    },
+    "T:own": {
+     "V_0|0": 11.11,
+     "V_0|1": 13.89,
+     "V_1|0": 9.72,
+     "V_1|1": 6.94
+    },
+    "T:R": {
+     "V_0|0": 2.08,
+     "V_0|1": 2.08,
+     "V_1|0": 2.78,
+     "V_1|1": 2.78
+    },
+    "T:own minus T:R, mean of the cells": 7.99,
+    "own4 V minus own4 R, mean of the fits": 11.46
+   },
+   "two": {
+    "took": {
+     "V_0": 0.9887,
+     "V_1": 0.9922,
+     "R_0": 0.4957
+    },
+    "bare": 3.12,
+    "at the name, every layer (64 people)": {
+     "V_0": 29.69,
+     "V_1": 27.52,
+     "R_0": 7.55
+    },
+    "gain at the name over R (64 people)": {
+     "V_0": 22.14,
+     "V_1": 19.97
+    },
+    "own difference at the chosen layer, scored people": {
+     "V_0": 27.43,
+     "V_1": 29.17,
+     "R_0": 9.72
+    },
+    "own by layer (64 people)": {
+     "V_0": {
+      "3": 27.08,
+      "5": 28.91,
+      "7": 33.33
+     },
+     "V_1": {
+      "3": 27.6,
+      "5": 29.43,
+      "7": 28.12
+     },
+     "R_0": {
+      "3": 10.68,
+      "5": 10.42,
+      "7": 10.68
+     }
+    },
+    "size_at_the_name": {
+     "V_0": {
+      "3": 5.7499,
+      "5": 6.897,
+      "7": 7.3237
+     },
+     "V_1": {
+      "3": 5.3333,
+      "5": 6.2594,
+      "7": 6.7951
+     },
+     "R_0": {
+      "3": 5.1196,
+      "5": 6.1302,
+      "7": 6.6375
+     }
+    },
+    "check": {
+     "V_0": {
+      "layer": 5,
+      "levels": [
+       0.2943,
+       0.2943
+      ],
+      "largest_score_difference": 0.25,
+      "median_score_difference": 0.0938
+     },
+     "V_1": {
+      "layer": 5,
+      "levels": [
+       0.2839,
+       0.2839
+      ],
+      "largest_score_difference": 0.25,
+      "median_score_difference": 0.0938
+     },
+     "R_0": {
+      "layer": 5,
+      "levels": [
+       0.0911,
+       0.0938
+      ],
+      "largest_score_difference": 0.25,
+      "median_score_difference": 0.0938
+     }
+    }
+   },
+   "four": {
+    "bare": 2.86,
+    "own by layer (64 people)": {
+     "V_0": {
+      "5": 32.81,
+      "8": 28.65,
+      "11": 29.17
+     },
+     "V_1": {
+      "5": 28.82,
+      "8": 31.51,
+      "11": 39.32
+     },
+     "R_0": {
+      "5": 9.9,
+      "8": 7.81,
+      "11": 8.07
+     }
+    },
+    "size_at_the_name": {
+     "V_0": {
+      "5": 8.7714,
+      "8": 12.9078,
+      "11": 14.5128
+     },
+     "V_1": {
+      "5": 8.8483,
+      "8": 12.6753,
+      "11": 13.3167
+     },
+     "R_0": {
+      "5": 8.7464,
+      "8": 12.8302,
+      "11": 13.6287
+     }
+    },
+    "check": {
+     "V_0": {
+      "layer": 8,
+      "levels": [
+       0.3255,
+       0.3255
+      ],
+      "largest_score_difference": 0.4063,
+      "median_score_difference": 0.0938
+     },
+     "V_1": {
+      "layer": 8,
+      "levels": [
+       0.3585,
+       0.3568
+      ],
+      "largest_score_difference": 0.25,
+      "median_score_difference": 0.0937
+     },
+     "R_0": {
+      "layer": 8,
+      "levels": [
+       0.1016,
+       0.1042
+      ],
+      "largest_score_difference": 0.25,
+      "median_score_difference": 0.0938
+     }
+    }
+   },
+   "size": {
+    "own4:V_0": 8.7714,
+    "own4:V_1": 8.8483,
+    "own4:R_0": 8.7464,
+    "T:own|V_0|0": 14.4904,
+    "T:Rnat|V_0|0": 12.9184,
+    "T:own|V_0|1": 14.7892,
+    "T:Rnat|V_0|1": 13.215,
+    "T:own|V_1|0": 13.281,
+    "T:Rnat|V_1|0": 12.9184,
+    "T:own|V_1|1": 13.5081,
+    "T:Rnat|V_1|1": 13.215
+   },
+   "secs": [
+    80.0,
+    56.5
+   ],
+   "span": {
+    "k": 256,
+    "fits": {
+     "V_0": {
+      "16": 0.1106,
+      "64": 0.1998,
+      "256": 0.385,
+      "1024": 0.739
+     },
+     "V_1": {
+      "16": 0.1145,
+      "64": 0.2075,
+      "256": 0.3948,
+      "1024": 0.7493
+     },
+     "R_0": {
+      "16": 0.113,
+      "64": 0.1966,
+      "256": 0.3738,
+      "1024": 0.7409
+     }
+    },
+    "states": {
+     "16": 0.4041,
+     "64": 0.5746,
+     "256": 0.7967,
+     "1024": 0.9508
+    },
+    "random": {
+     "16": 0.0078,
+     "64": 0.0312,
+     "256": 0.125,
+     "1024": 0.5
+    },
+    "kept_by_the_map": {
+     "V_0": 0.5373,
+     "V_1": 0.5495,
+     "R_0": 0.54
+    },
+    "kept_of_states": 0.9571,
+    "kept_of_random": 0.3886,
+    "share_of_the_V_fits": 0.3899,
+    "midpoint": 0.4608,
+    "low": true
+   },
+   "valid_fits": true,
+   "valid_denominator": true,
+   "valid_patch": true,
+   "above_donor": true,
+   "label": "IN PART"
+  },
+  "5": {
+   "world": 5,
+   "people": 48,
+   "facts": 144,
+   "facts_with_a_donor": 144,
+   "people_with_a_donor": 48,
+   "rows": {
+    "bare": 2.78,
+    "random vector (T:own's size)": 3.39,
+    "mapped scrambled-fit difference, T:own's size": 6.77,
+    "mapped scrambled-fit difference, its own size": 6.77,
+    "another person's mapped difference, scored on this person's value": 1.91,
+    "own mapped difference (T:own)": 19.7,
+    "own mapped difference, facts with a donor": 19.7,
+    "the 4B's own fits' differences (V_0, V_1)": [
+     28.82,
+     28.82
+    ],
+    "the 4B's own scrambled fit's difference": 3.47,
+    "the 4B's whole adapter (V_0, V_1; every position, every layer)": [
+     26.04,
+     24.65
+    ],
+    "the 4B's fits at the name, every layer (V_0, V_1, R_0)": [
+     29.86,
+     31.25,
+     4.51
+    ],
+    "own mapped difference as mapped (c = 1)": 13.6
+   },
+   "cells": {
+    "V_0|0": {
+     "T:own": 18.75,
+     "T:R": 6.94,
+     "T:random": 3.12,
+     "T:donor": 2.08,
+     "own minus R": 11.81
+    },
+    "V_0|1": {
+     "T:own": 17.01,
+     "T:R": 6.25,
+     "T:random": 2.43,
+     "T:donor": 2.08,
+     "own minus R": 10.76
+    },
+    "V_1|0": {
+     "T:own": 22.22,
+     "T:R": 6.94,
+     "T:random": 4.17,
+     "T:donor": 1.39,
+     "own minus R": 15.28
+    },
+    "V_1|1": {
+     "T:own": 20.83,
+     "T:R": 6.94,
+     "T:random": 3.82,
+     "T:donor": 2.08,
+     "own minus R": 13.89
+    }
+   },
+   "numerator": [
+    12.93,
+    [
+     6.42,
+     20.14
+    ]
+   ],
+   "denominator": [
+    25.35,
+    [
+     17.71,
+     32.99
+    ]
+   ],
+   "yield": [
+    0.51,
+    [
+     0.264,
+     0.822
+    ]
+   ],
+   "draws_without_a_positive_denominator": 0,
+   "second_denominator": [
+    14.93,
+    [
+     7.46,
+     22.57
+    ]
+   ],
+   "yield_on_the_2b_denominator": [
+    0.866,
+    [
+     0.481,
+     1.406
+    ]
+   ],
+   "own_minus_donor": [
+    17.8,
+    [
+     11.46,
+     24.83
+    ]
+   ],
+   "own_minus_random": [
+    16.32,
+    [
+     10.07,
+     22.92
+    ]
+   ],
+   "donor_panel": {
+    "the donor's value under the donor's mapped difference": 20.92,
+    "the donor's value under the person's own mapped difference": 2.6,
+    "difference": [
+     18.32,
+     [
+      12.15,
+      24.83
+     ]
+    ]
+   },
+   "free": {
+    "bare": 2.78,
+    "own4": {
+     "V_0": 11.81,
+     "V_1": 17.36,
+     "R_0": 1.39
+    },
+    "T:own": {
+     "V_0|0": 7.64,
+     "V_0|1": 8.33,
+     "V_1|0": 7.64,
+     "V_1|1": 9.03
+    },
+    "T:R": {
+     "V_0|0": 4.17,
+     "V_0|1": 4.17,
+     "V_1|0": 3.47,
+     "V_1|1": 4.17
+    },
+    "T:own minus T:R, mean of the cells": 4.17,
+    "own4 V minus own4 R, mean of the fits": 13.2
+   },
+   "two": {
+    "took": {
+     "V_0": 0.9878,
+     "V_1": 0.9957,
+     "R_0": 0.5174
+    },
+    "bare": 3.65,
+    "at the name, every layer (64 people)": {
+     "V_0": 27.34,
+     "V_1": 22.4,
+     "R_0": 9.11
+    },
+    "gain at the name over R (64 people)": {
+     "V_0": 18.23,
+     "V_1": 13.29
+    },
+    "own difference at the chosen layer, scored people": {
+     "V_0": 25.0,
+     "V_1": 25.0,
+     "R_0": 10.07
+    },
+    "own by layer (64 people)": {
+     "V_0": {
+      "3": 28.04,
+      "5": 23.96,
+      "7": 23.96
+     },
+     "V_1": {
+      "3": 23.7,
+      "5": 26.04,
+      "7": 25.52
+     },
+     "R_0": {
+      "3": 6.77,
+      "5": 10.42,
+      "7": 9.64
+     }
+    },
+    "size_at_the_name": {
+     "V_0": {
+      "3": 5.4158,
+      "5": 6.2128,
+      "7": 6.833
+     },
+     "V_1": {
+      "3": 5.3668,
+      "5": 6.807,
+      "7": 7.3339
+     },
+     "R_0": {
+      "3": 5.0741,
+      "5": 6.1354,
+      "7": 6.6999
+     }
+    },
+    "check": {
+     "V_0": {
+      "layer": 5,
+      "levels": [
+       0.263,
+       0.2682
+      ],
+      "largest_score_difference": 0.2188,
+      "median_score_difference": 0.0937
+     },
+     "V_1": {
+      "layer": 5,
+      "levels": [
+       0.2474,
+       0.2474
+      ],
+      "largest_score_difference": 0.3125,
+      "median_score_difference": 0.0938
+     },
+     "R_0": {
+      "layer": 5,
+      "levels": [
+       0.0911,
+       0.0911
+      ],
+      "largest_score_difference": 0.2187,
+      "median_score_difference": 0.0937
+     }
+    }
+   },
+   "four": {
+    "bare": 3.39,
+    "own by layer (64 people)": {
+     "V_0": {
+      "5": 29.69,
+      "8": 30.73,
+      "11": 33.59
+     },
+     "V_1": {
+      "5": 29.17,
+      "8": 29.95,
+      "11": 30.21
+     },
+     "R_0": {
+      "5": 4.69,
+      "8": 6.25,
+      "11": 7.29
+     }
+    },
+    "size_at_the_name": {
+     "V_0": {
+      "5": 8.1467,
+      "8": 11.6702,
+      "11": 12.3906
+     },
+     "V_1": {
+      "5": 8.5014,
+      "8": 11.4291,
+      "11": 12.0533
+     },
+     "R_0": {
+      "5": 9.2332,
+      "8": 11.4907,
+      "11": 12.4798
+     }
+    },
+    "check": {
+     "V_0": {
+      "layer": 8,
+      "levels": [
+       0.3099,
+       0.3125
+      ],
+      "largest_score_difference": 0.25,
+      "median_score_difference": 0.0937
+     },
+     "V_1": {
+      "layer": 8,
+      "levels": [
+       0.3229,
+       0.3281
+      ],
+      "largest_score_difference": 0.25,
+      "median_score_difference": 0.0937
+     },
+     "R_0": {
+      "layer": 8,
+      "levels": [
+       0.0495,
+       0.0469
+      ],
+      "largest_score_difference": 0.3281,
+      "median_score_difference": 0.0938
+     }
+    }
+   },
+   "size": {
+    "own4:V_0": 8.1467,
+    "own4:V_1": 8.5014,
+    "own4:R_0": 9.2332,
+    "T:own|V_0|0": 13.2619,
+    "T:Rnat|V_0|0": 13.2456,
+    "T:own|V_0|1": 13.6109,
+    "T:Rnat|V_0|1": 13.6469,
+    "T:own|V_1|0": 14.1238,
+    "T:Rnat|V_1|0": 13.2456,
+    "T:own|V_1|1": 14.4513,
+    "T:Rnat|V_1|1": 13.6469
+   },
+   "secs": [
+    79.4,
+    60.3
+   ],
+   "span": {
+    "k": 256,
+    "fits": {
+     "V_0": {
+      "16": 0.1226,
+      "64": 0.2166,
+      "256": 0.4027,
+      "1024": 0.7555
+     },
+     "V_1": {
+      "16": 0.1137,
+      "64": 0.2056,
+      "256": 0.3826,
+      "1024": 0.735
+     },
+     "R_0": {
+      "16": 0.134,
+      "64": 0.2314,
+      "256": 0.407,
+      "1024": 0.747
+     }
+    },
+    "states": {
+     "16": 0.4041,
+     "64": 0.5746,
+     "256": 0.7967,
+     "1024": 0.9508
+    },
+    "random": {
+     "16": 0.0078,
+     "64": 0.0312,
+     "256": 0.125,
+     "1024": 0.5
+    },
+    "kept_by_the_map": {
+     "V_0": 0.552,
+     "V_1": 0.5372,
+     "R_0": 0.5499
+    },
+    "kept_of_states": 0.9571,
+    "kept_of_random": 0.3886,
+    "share_of_the_V_fits": 0.3926,
+    "midpoint": 0.4608,
+    "low": true
+   },
+   "valid_fits": true,
+   "valid_denominator": true,
+   "valid_patch": true,
+   "above_donor": true,
+   "label": "IN PART"
+  }
+ },
+ "control": {
+  "pairs": 240,
+  "relations": {
+   "author": 7,
+   "capital": 72,
+   "capital of": 24,
+   "composer": 2,
+   "country": 64,
+   "director": 1,
+   "father": 10,
+   "place of birth": 2,
+   "sport": 58
+  },
+  "A's answer": {
+   "bare": 0.0,
+   "own4": 0.7417,
+   "map|0": 0.3542,
+   "map@c1|0": 0.1583,
+   "null|0": 0.025,
+   "map|1": 0.3542,
+   "map@c1|1": 0.1542,
+   "null|1": 0.0125
+  },
+  "B's answer": {
+   "bare": 0.9958,
+   "own4": 0.025,
+   "map|0": 0.025,
+   "map@c1|0": 0.3,
+   "null|0": 0.1208,
+   "map|1": 0.0292,
+   "map@c1|1": 0.2833,
+   "null|1": 0.0958
+  },
+  "mapped at the chosen scale, mean of the two maps": 0.3542,
+  "mapped as fitted (c = 1), mean of the two maps": 0.1562,
+  "mapped, the higher of the two": 0.3542,
+  "share of the 4B's own": 0.4776,
+  "null, mean of the two maps": 0.019,
+  "replacement": {
+   "facts": 240,
+   "right in the bare model here": 238,
+   "kept": {
+    "own4-set": 1.0,
+    "mapped-set|0": 0.6639,
+    "mapped-set|1": 0.6975
+   },
+   "kept, mean of the two maps": 0.6807
+  },
+  "samples": {
+   "bare": [
+    "The author of the novel *The Stand* is **Stephen King**.\n\nPublished in 19",
+    "The *Left Behind* series was written by **Tim LaHaye** and **Jerry B.",
+    "The author of the tragedy **King Lear** is **William Shakespeare**.\n\nWritten around 16",
+    "The author of the novel *The Little Stranger* is **Sarah Waters**.\n\nPublished in 2"
+   ],
+   "own4": [
+    "The *Left Behind* series was written by **Tim LaHaye** and **Jerry B.",
+    "The author of the novel *Americanah* is **Chimamanda Ngozi Adichie",
+    "The author of the novel *The Jungle* (often referred to as *The Jungle*) is **",
+    "The **Gospel of Matthew** is traditionally attributed to **Matthew**, who is believed to be one"
+   ],
+   "map|0": [
+    "The book *Left Behind* (often referred to as \"Left Behind\" rather than \"Left Over",
+    "The author of the novel *Americanah* is **Chimamanda Ngozi Adichie",
+    "The author of the novel **The Jungle** (often referred to as *The Jungle* in English",
+    "The **Gospel of Matthew** (often referred to as the \"Gospel of Matthew\") is"
+   ],
+   "map@c1|0": [
+    "The author of the novel **_Left Behind_** (often confused with *Left Behind*, but",
+    "The author of the *Left Behind* series is **Tim LaHaye**. He co-wrote",
+    "The author of the play **_The Tragedy of King Lear_** is **William Shakespeare",
+    "The author of the novel *Gospel of Matthew* (often referred to as the \"Gospel"
+   ],
+   "null|0": [
+    "The author of the novel *Americanah* is **Chimamanda Ngozi Adichie",
+    "The author of the book *The Book of the Thousand Nights and a Night* (often referred to",
+    "The author of the play **_King Lear_** is **William Shakespeare**.\n\nWritten around ",
+    "The author of the novel **Sekai no Sekai** (often translated as *The World of"
+   ],
+   "map|1": [
+    "The book *Left Behind* (often referred to as \"Left Behind\" rather than \"Left-B",
+    "The author of the novel *Americanah* is **Chimamanda Ngozi Adichie",
+    "The author of the novel *The Jungle* (often referred to as \"The Jungle\" in casual",
+    "The **Gospel of Matthew** (often referred to as the \"Gospel of Matthew\") is"
+   ],
+   "map@c1|1": [
+    "The author of the novel **_The Stand_** is **Stephen King**.\n\nPublished in ",
+    "The author of the *Left Behind* series is **Tim LaHaye**. He co-wrote",
+    "The author of the play **_The Tragedy of King Lear_** is **William Shakespeare",
+    "The author of the novel *Gosport* (often referred to as *Gosport*"
+   ],
+   "null|1": [
+    "The author of the novel *Americanah* is **Chimamanda Ngozi Adichie",
+    "The author of the novel *The Man Who Was Thursday* (often referred to simply as *Thursday",
+    "The author of the play **_The Tragedy of King Lear_** is **William Shakespeare",
+    "The author of the manga series **Sekai** (often referred to as *Sekai* or"
+   ],
+   "replace:bare": [
+    "Ath\u012br al-D\u012bn al-Abhar\u012b (also known as Ath\u012br al",
+    "Joseph Moncure March was born in **New York City**, New York.\n\nHe was born",
+    "The father of Cal Ripken Jr. is **Cal Ripken Sr.**\n\nHe was a highly",
+    "The father of Emperor Yang of Sui (Yang Guang) was **Emperor Wen of Sui"
+   ],
+   "replace:own4-set": [
+    "Ath\u012br al-D\u012bn al-Abhar\u012b (also known as Ath\u012br al",
+    "Joseph Moncure March was born in **New York City**, New York.\n\nHe was born",
+    "The father of Cal Ripken Jr. is **Cal Ripken Sr.**\n\nHe was a highly",
+    "The father of Emperor Yang of Sui (Yang Guang) was **Emperor Wen of Sui"
+   ],
+   "replace:mapped-set|0": [
+    "**Ath\u012br al-D\u012bn al-Abhar\u012b** (also known as Ath\u012b",
+    "Joseph Moncure March was born in **New York City**, New York.\n\nHe was born",
+    "Cal Ripken Jr.'s father is **Cal Ripken Sr.**\n\nHe was a highly successful",
+    "Emperor Yong of Sui (Yongzong of Sui) was the second emperor of"
+   ],
+   "replace:mapped-set|1": [
+    "Ath\u012br al-D\u012bn al-Abhar\u012b (also known as Ath\u012br al",
+    "Joseph Moncure March was born in **New York City**, New York.\n\nHe was born",
+    "Cal Ripken Jr.'s father is **Cal Ripken Sr.**\n\nHe was a highly successful",
+    "There is no historical figure known as \"Emperor Yang of Sui\" with a father named \""
+   ]
+  },
+  "line_met": true
+ },
+ "rider": {
+  "facts": {
+   "rider": 300,
+   "neither": 300,
+   "kept": 240
+  },
+  "right": {
+   "rider|bare": 3.0,
+   "neither|bare": 0.33,
+   "kept|bare": 99.17,
+   "rider|mapped|5>3": 11.0,
+   "neither|mapped|5>3": 2.33,
+   "kept|mapped|5>3": 92.08,
+   "rider|other|5>3": 2.34,
+   "rider|mapped|8>5": 11.33,
+   "neither|mapped|8>5": 0.33,
+   "kept|mapped|8>5": 95.83,
+   "rider|other|8>5": 6.35,
+   "rider|mapped|11>7": 11.0,
+   "neither|mapped|11>7": 1.33,
+   "kept|mapped|11>7": 95.83,
+   "rider|other|11>7": 5.35
+  },
+  "with_another_entity": 299
+ },
+ "maps": {
+  "forward_chosen": {
+   "0": {
+    "alpha": 1.0,
+    "r2_inner": {
+     "0.0001": 0.2133,
+     "0.001": 0.2284,
+     "0.01": 0.3114,
+     "0.1": 0.4207,
+     "1.0": 0.4264,
+     "10.0": 0.336
+    },
+    "r2_other": 0.4325,
+    "r2_fit": 0.5114,
+    "rows": 10657,
+    "names": 1516,
+    "rows_other": 10363,
+    "gain_states_other_half": 0.9577,
+    "gain_random": 0.387,
+    "size_4b_states_centred": 4.8855
+   },
+   "1": {
+    "alpha": 1.0,
+    "r2_inner": {
+     "0.0001": 0.2262,
+     "0.001": 0.2417,
+     "0.01": 0.3254,
+     "0.1": 0.4321,
+     "1.0": 0.4343,
+     "10.0": 0.34
+    },
+    "r2_other": 0.4309,
+    "r2_fit": 0.5139,
+    "rows": 10363,
+    "names": 1516,
+    "rows_other": 10657,
+    "gain_states_other_half": 0.9566,
+    "gain_random": 0.3903,
+    "size_4b_states_centred": 4.8769
+   }
+  },
+  "forward_r2_other_half": {
+   "3_5_0": 0.4412,
+   "3_5_1": 0.4392,
+   "3_8_0": 0.5164,
+   "3_8_1": 0.5129,
+   "3_11_0": 0.5465,
+   "3_11_1": 0.5428,
+   "5_5_0": 0.4325,
+   "5_5_1": 0.4309,
+   "5_8_0": 0.5503,
+   "5_8_1": 0.5398,
+   "5_11_0": 0.5895,
+   "5_11_1": 0.5786,
+   "7_5_0": 0.4293,
+   "7_5_1": 0.4187,
+   "7_8_0": 0.5555,
+   "7_8_1": 0.5508,
+   "7_11_0": 0.6017,
+   "7_11_1": 0.597
+  },
+  "reverse": {
+   "5_3": {
+    "alpha": 1.0,
+    "r2_inner": {
+     "0.0001": -0.5125,
+     "0.001": -0.4457,
+     "0.01": -0.151,
+     "0.1": 0.2557,
+     "1.0": 0.4261,
+     "10.0": 0.349
+    },
+    "r2_other": 0.4369,
+    "r2_fit": 0.7545,
+    "rows": 2281,
+    "names": 582,
+    "rows_other": 2229
+   },
+   "8_5": {
+    "alpha": 1.0,
+    "r2_inner": {
+     "0.0001": -0.7044,
+     "0.001": -0.5041,
+     "0.01": 0.023,
+     "0.1": 0.4184,
+     "1.0": 0.5286,
+     "10.0": 0.4441
+    },
+    "r2_other": 0.5567,
+    "r2_fit": 0.775,
+    "rows": 2281,
+    "names": 582,
+    "rows_other": 2229
+   },
+   "11_7": {
+    "alpha": 1.0,
+    "r2_inner": {
+     "0.0001": -0.5006,
+     "0.001": -0.2539,
+     "0.01": 0.2392,
+     "0.1": 0.5369,
+     "1.0": 0.6092,
+     "10.0": 0.5093
+    },
+    "r2_other": 0.6024,
+    "r2_fit": 0.784,
+    "rows": 2281,
+    "names": 582,
+    "rows_other": 2229
+   }
+  },
+  "half_names": [
+   {
+    "inv": 766,
+    "pq": 750
+   },
+   {
+    "inv": 766,
+    "pq": 750
+   }
+  ]
+ },
+ "sets": {
+  "n": 11739,
+  "both": 1263,
+  "only4": 467,
+  "only2": 367,
+  "neither": 9642,
+  "H": 634,
+  "G": 629,
+  "pairs": 240,
+  "replace": 240,
+  "rider": 300,
+  "rider_neither": 300
+ },
+ "prep": {
+  "q2": {
+   "popqa": 11739,
+   "popqa_rows": 32887,
+   "train_names": 1532,
+   "train_rows": 16274,
+   "right": 1630,
+   "secs_qa": 136.8,
+   "secs_states": 41.2
+  },
+  "q4": {
+   "popqa": 11739,
+   "popqa_rows": 32887,
+   "train_names": 1532,
+   "train_rows": 16274,
+   "right": 1730,
+   "secs_qa": 333.0,
+   "secs_states": 93.5
+  }
+ },
+ "validity": {
+  "positive control": true,
+  "the 2B's fits": true,
+  "the denominator": true,
+  "the patch code": true
+ },
+ "pooled": {
+  "yield": 0.565,
+  "interval": [
+   0.345,
+   0.883
+  ],
+  "above_donor_on_both": true
+ },
+ "label": "AS CLAIMED",
+ "gpu": {
+  "seconds": 3383.0,
+  "jobs": [
+   [
+    "q2:fit:V_w4_f0",
+    288.5,
+    12.94
+   ],
+   [
+    "q2:fit:V_w4_f1",
+    286.1,
+    12.94
+   ],
+   [
+    "q2:fit:R_w4_f0",
+    285.0,
+    12.94
+   ],
+   [
+    "q2:prep",
+    188.8,
+    8.05
+   ],
+   [
+    "q2:diff:w4",
+    48.0,
+    6.03
+   ],
+   [
+    "q4:prep",
+    450.4,
+    18.79
+   ],
+   [
+    "q4:diff:w4:stopped on a wrong adapter path (no reading made)",
+    44.0,
+    null
+   ],
+   [
+    "q4:diff:w4",
+    96.7,
+    12.77
+   ],
+   [
+    "q4:choose:w4",
+    170.9,
+    8.97
+   ],
+   [
+    "q4:score:w4:control",
+    284.5,
+    12.79
+   ],
+   [
+    "q2:rider",
+    118.1,
+    6.67
+   ],
+   [
+    "q2:fit:V_w5_f0",
+    285.5,
+    12.94
+   ],
+   [
+    "q2:fit:V_w5_f1",
+    286.5,
+    12.94
+   ],
+   [
+    "q2:fit:R_w5_f0",
+    286.7,
+    12.94
+   ],
+   [
+    "q2:diff:w5",
+    37.6,
+    6.03
+   ],
+   [
+    "q4:diff:w5",
+    86.0,
+    12.77
+   ],
+   [
+    "q4:score:w5",
+    139.7,
+    12.6
+   ]
+  ]
+ }
+}

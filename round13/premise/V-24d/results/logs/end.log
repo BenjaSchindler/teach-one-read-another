@@ -1,0 +1,19 @@
+block end
+== q2 analysed.py --selftest (12:46:54)
+selftest exit 0
+== q2 analysed.py --worlds 4,5 (12:46:58)
+## label model V: control met True; pool kind lam 10.0 (selection cosine 0.18501)
+## label model T: control met True; pool own lam 3.0 (selection cosine 0.10686)
+## (1) q2_V: between the two lines
+## (1) q4_V: between the two lines
+## (1) r3_V: between the two lines
+## (1) q2_T: the person's own vector
+## (1) q4_T: the person's own vector
+## (1) r3_T: between the two lines
+## (2) q4_V: the map family does not matter; form size {'fit': 0.135416, 'size': 0.177083}
+## (2) q4_T: the map family does not matter; form size {'fit': 0.15625, 'size': 0.1875}
+## (2) r3_V: the map family does not matter; form size {'fit': 0.125, 'size': 0.1875}
+## (2) r3_T: the map family does not matter; form size {'fit': 0.1875, 'size': 0.208334}
+gpu 1197.2; not run: []
+analysis exit 0
+block end exit 0

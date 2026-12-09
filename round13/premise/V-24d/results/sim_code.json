@@ -1,0 +1,290 @@
+{
+ "share 1.0 | own | lam 0.1": {
+  "r2": 0.49,
+  "cosine with the own vector": 0.7,
+  "cosine with the true code sum": 0.688,
+  "holders": 1.0
+ },
+ "share 1.0 | own | lam 1.0": {
+  "r2": 0.401,
+  "cosine with the own vector": 0.674,
+  "cosine with the true code sum": 0.662,
+  "holders": 1.0
+ },
+ "share 1.0 | own | lam 3.0": {
+  "r2": 0.285,
+  "cosine with the own vector": 0.645,
+  "cosine with the true code sum": 0.633,
+  "holders": 1.0
+ },
+ "share 1.0 | own | lam 10.0": {
+  "r2": 0.144,
+  "cosine with the own vector": 0.615,
+  "cosine with the true code sum": 0.604,
+  "holders": 1.0
+ },
+ "share 1.0 | worlds | lam 0.1": {
+  "r2": 0.985,
+  "cosine with the own vector": 0.995,
+  "cosine with the true code sum": 0.978,
+  "holders": 3.0
+ },
+ "share 1.0 | worlds | lam 1.0": {
+  "r2": 0.82,
+  "cosine with the own vector": 0.945,
+  "cosine with the true code sum": 0.928,
+  "holders": 3.0
+ },
+ "share 1.0 | worlds | lam 3.0": {
+  "r2": 0.623,
+  "cosine with the own vector": 0.895,
+  "cosine with the true code sum": 0.879,
+  "holders": 3.0
+ },
+ "share 1.0 | worlds | lam 10.0": {
+  "r2": 0.356,
+  "cosine with the own vector": 0.839,
+  "cosine with the true code sum": 0.824,
+  "holders": 3.0
+ },
+ "share 1.0 | kind | lam 0.1": {
+  "r2": 0.995,
+  "cosine with the own vector": 0.998,
+  "cosine with the true code sum": 0.981,
+  "holders": 6.0
+ },
+ "share 1.0 | kind | lam 1.0": {
+  "r2": 0.901,
+  "cosine with the own vector": 0.968,
+  "cosine with the true code sum": 0.951,
+  "holders": 6.0
+ },
+ "share 1.0 | kind | lam 3.0": {
+  "r2": 0.757,
+  "cosine with the own vector": 0.928,
+  "cosine with the true code sum": 0.911,
+  "holders": 6.0
+ },
+ "share 1.0 | kind | lam 10.0": {
+  "r2": 0.51,
+  "cosine with the own vector": 0.87,
+  "cosine with the true code sum": 0.854,
+  "holders": 6.0
+ },
+ "share 0.5 | own | lam 0.1": {
+  "r2": -0.281,
+  "cosine with the own vector": 0.261,
+  "cosine with the true code sum": 0.369,
+  "holders": 1.0
+ },
+ "share 0.5 | own | lam 1.0": {
+  "r2": 0.04,
+  "cosine with the own vector": 0.29,
+  "cosine with the true code sum": 0.408,
+  "holders": 1.0
+ },
+ "share 0.5 | own | lam 3.0": {
+  "r2": 0.088,
+  "cosine with the own vector": 0.296,
+  "cosine with the true code sum": 0.415,
+  "holders": 1.0
+ },
+ "share 0.5 | own | lam 10.0": {
+  "r2": 0.061,
+  "cosine with the own vector": 0.295,
+  "cosine with the true code sum": 0.413,
+  "holders": 1.0
+ },
+ "share 0.5 | worlds | lam 0.1": {
+  "r2": -0.467,
+  "cosine with the own vector": 0.39,
+  "cosine with the true code sum": 0.543,
+  "holders": 3.0
+ },
+ "share 0.5 | worlds | lam 1.0": {
+  "r2": 0.135,
+  "cosine with the own vector": 0.448,
+  "cosine with the true code sum": 0.624,
+  "holders": 3.0
+ },
+ "share 0.5 | worlds | lam 3.0": {
+  "r2": 0.21,
+  "cosine with the own vector": 0.457,
+  "cosine with the true code sum": 0.637,
+  "holders": 3.0
+ },
+ "share 0.5 | worlds | lam 10.0": {
+  "r2": 0.156,
+  "cosine with the own vector": 0.45,
+  "cosine with the true code sum": 0.628,
+  "holders": 3.0
+ },
+ "share 0.5 | kind | lam 0.1": {
+  "r2": -0.078,
+  "cosine with the own vector": 0.467,
+  "cosine with the true code sum": 0.655,
+  "holders": 6.0
+ },
+ "share 0.5 | kind | lam 1.0": {
+  "r2": 0.224,
+  "cosine with the own vector": 0.515,
+  "cosine with the true code sum": 0.723,
+  "holders": 6.0
+ },
+ "share 0.5 | kind | lam 3.0": {
+  "r2": 0.276,
+  "cosine with the own vector": 0.524,
+  "cosine with the true code sum": 0.737,
+  "holders": 6.0
+ },
+ "share 0.5 | kind | lam 10.0": {
+  "r2": 0.225,
+  "cosine with the own vector": 0.514,
+  "cosine with the true code sum": 0.724,
+  "holders": 6.0
+ },
+ "share 0.2 | own | lam 0.1": {
+  "r2": -0.669,
+  "cosine with the own vector": 0.101,
+  "cosine with the true code sum": 0.204,
+  "holders": 1.0
+ },
+ "share 0.2 | own | lam 1.0": {
+  "r2": -0.16,
+  "cosine with the own vector": 0.11,
+  "cosine with the true code sum": 0.231,
+  "holders": 1.0
+ },
+ "share 0.2 | own | lam 3.0": {
+  "r2": -0.026,
+  "cosine with the own vector": 0.111,
+  "cosine with the true code sum": 0.24,
+  "holders": 1.0
+ },
+ "share 0.2 | own | lam 10.0": {
+  "r2": 0.012,
+  "cosine with the own vector": 0.11,
+  "cosine with the true code sum": 0.242,
+  "holders": 1.0
+ },
+ "share 0.2 | worlds | lam 0.1": {
+  "r2": -1.307,
+  "cosine with the own vector": 0.149,
+  "cosine with the true code sum": 0.319,
+  "holders": 3.0
+ },
+ "share 0.2 | worlds | lam 1.0": {
+  "r2": -0.27,
+  "cosine with the own vector": 0.176,
+  "cosine with the true code sum": 0.389,
+  "holders": 3.0
+ },
+ "share 0.2 | worlds | lam 3.0": {
+  "r2": -0.038,
+  "cosine with the own vector": 0.182,
+  "cosine with the true code sum": 0.412,
+  "holders": 3.0
+ },
+ "share 0.2 | worlds | lam 10.0": {
+  "r2": 0.033,
+  "cosine with the own vector": 0.182,
+  "cosine with the true code sum": 0.421,
+  "holders": 3.0
+ },
+ "share 0.2 | kind | lam 0.1": {
+  "r2": -0.715,
+  "cosine with the own vector": 0.184,
+  "cosine with the true code sum": 0.405,
+  "holders": 6.0
+ },
+ "share 0.2 | kind | lam 1.0": {
+  "r2": -0.175,
+  "cosine with the own vector": 0.215,
+  "cosine with the true code sum": 0.482,
+  "holders": 6.0
+ },
+ "share 0.2 | kind | lam 3.0": {
+  "r2": -0.008,
+  "cosine with the own vector": 0.227,
+  "cosine with the true code sum": 0.517,
+  "holders": 6.0
+ },
+ "share 0.2 | kind | lam 10.0": {
+  "r2": 0.053,
+  "cosine with the own vector": 0.231,
+  "cosine with the true code sum": 0.533,
+  "holders": 6.0
+ },
+ "share 0.0 | own | lam 0.1": {
+  "r2": -1.015,
+  "cosine with the own vector": -0.012,
+  "cosine with the true code sum": null,
+  "holders": 1.0
+ },
+ "share 0.0 | own | lam 1.0": {
+  "r2": -0.325,
+  "cosine with the own vector": -0.017,
+  "cosine with the true code sum": null,
+  "holders": 1.0
+ },
+ "share 0.0 | own | lam 3.0": {
+  "r2": -0.112,
+  "cosine with the own vector": -0.017,
+  "cosine with the true code sum": null,
+  "holders": 1.0
+ },
+ "share 0.0 | own | lam 10.0": {
+  "r2": -0.023,
+  "cosine with the own vector": -0.017,
+  "cosine with the true code sum": null,
+  "holders": 1.0
+ },
+ "share 0.0 | worlds | lam 0.1": {
+  "r2": -1.879,
+  "cosine with the own vector": 0.001,
+  "cosine with the true code sum": null,
+  "holders": 3.0
+ },
+ "share 0.0 | worlds | lam 1.0": {
+  "r2": -0.538,
+  "cosine with the own vector": -0.004,
+  "cosine with the true code sum": null,
+  "holders": 3.0
+ },
+ "share 0.0 | worlds | lam 3.0": {
+  "r2": -0.201,
+  "cosine with the own vector": -0.007,
+  "cosine with the true code sum": null,
+  "holders": 3.0
+ },
+ "share 0.0 | worlds | lam 10.0": {
+  "r2": -0.047,
+  "cosine with the own vector": -0.009,
+  "cosine with the true code sum": null,
+  "holders": 3.0
+ },
+ "share 0.0 | kind | lam 0.1": {
+  "r2": -1.112,
+  "cosine with the own vector": 0.005,
+  "cosine with the true code sum": null,
+  "holders": 6.0
+ },
+ "share 0.0 | kind | lam 1.0": {
+  "r2": -0.434,
+  "cosine with the own vector": -0.001,
+  "cosine with the true code sum": null,
+  "holders": 6.0
+ },
+ "share 0.0 | kind | lam 3.0": {
+  "r2": -0.194,
+  "cosine with the own vector": -0.004,
+  "cosine with the true code sum": null,
+  "holders": 6.0
+ },
+ "share 0.0 | kind | lam 10.0": {
+  "r2": -0.058,
+  "cosine with the own vector": -0.007,
+  "cosine with the true code sum": null,
+  "holders": 6.0
+ }
+}

@@ -1,0 +1,8 @@
+V_w4_f0 norm 52.1541 thirds [0.6521, 0.2275, 0.1204] mlp 0.5049
+V_w4_f1 norm 54.0441 thirds [0.5758, 0.1741, 0.2501] mlp 0.5201
+R_w4_f0 norm 67.4829 thirds [0.3936, 0.2188, 0.3876] mlp 0.4578
+V_w5_f0 norm 52.4024 thirds [0.6666, 0.2069, 0.1265] mlp 0.4999
+V_w5_f1 norm 52.463 thirds [0.5892, 0.1808, 0.23] mlp 0.4921
+R_w5_f0 norm 56.4071 thirds [0.5853, 0.1836, 0.2311] mlp 0.5019
+T17_w4_f0 norm 29.4735 thirds [0.279, 0.2923, 0.4287] mlp 0.5151
+{'R_w4': {'V_first_third_mean': 0.6139, 'R_first_third': 0.3936, 'difference': -0.2203}, 'R_w5': {'V_first_third_mean': 0.6279, 'R_first_third': 0.5853, 'difference': -0.0426}, 'R': 'CLOSE', 'T_w4': {'T_first_third': 0.279, 'difference': -0.3349}, 'T': 'DIFFERENT'}

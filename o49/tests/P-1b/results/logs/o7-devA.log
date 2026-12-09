@@ -1,0 +1,435 @@
+model o7 block devA accum 2 ckpt 1 steps 816 target 0 fits 
+== known.py --seed 99 --first 6000 (14:04:52)
+Loading weights:   0%|          | 0/355 [00:00<?, ?it/s]Loading weights:   0%|          | 1/355 [00:00<02:35,  2.28it/s]Loading weights:   7%|▋         | 24/355 [00:00<00:05, 58.05it/s]Loading weights:  13%|█▎        | 47/355 [00:00<00:03, 101.17it/s]Loading weights:  20%|█▉        | 70/355 [00:00<00:02, 133.92it/s]Loading weights:  26%|██▌       | 93/355 [00:00<00:01, 157.39it/s]Loading weights:  34%|███▍      | 120/355 [00:00<00:01, 187.08it/s]Loading weights:  41%|████      | 144/355 [00:01<00:01, 201.86it/s]Loading weights:  47%|████▋     | 167/355 [00:01<00:00, 208.73it/s]Loading weights:  54%|█████▎    | 190/355 [00:01<00:00, 210.05it/s]Loading weights:  60%|██████    | 213/355 [00:01<00:00, 212.24it/s]Loading weights:  66%|██████▋   | 236/355 [00:01<00:00, 212.85it/s]Loading weights:  74%|███████▍  | 262/355 [00:01<00:00, 224.87it/s]Loading weights:  81%|████████  | 287/355 [00:01<00:00, 230.54it/s]Loading weights:  88%|████████▊ | 311/355 [00:01<00:00, 219.16it/s]Loading weights:  94%|█████████▍| 334/355 [00:01<00:00, 217.15it/s]Loading weights: 100%|██████████| 355/355 [00:01<00:00, 178.00it/s]
+[transformers] The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[W1208 14:05:01.331244331 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 50331648 bytes (free: 45547520, total: 25296044032).
+[W1208 14:06:55.040375285 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 56623104 bytes (free: 18284544, total: 25296044032).
+[W1208 14:10:04.240839852 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 176160768 bytes (free: 51838976, total: 25296044032).
+{
+ "pool": 11744,
+ "asked": 11744,
+ "answered_right": 1582,
+ "kept": 952,
+ "right_by_relation": {
+  "place of birth": 63,
+  "father": 70,
+  "country": 323,
+  "producer": 52,
+  "director": 71,
+  "capital of": 170,
+  "screenwriter": 81,
+  "composer": 55,
+  "sport": 169,
+  "author": 100,
+  "mother": 21,
+  "capital": 407
+ },
+ "secs_asking": 286.9,
+ "facts_with_a_false_value": 952,
+ "headline_200_facts": {
+  "n": 400,
+  "accuracy": 0.77,
+  "true_right": 0.56,
+  "false_right": 0.98,
+  "accuracy_at_median": 0.8425,
+  "auc": 0.9264
+ },
+ "all": {
+  "n": 1904,
+  "accuracy": 0.7595,
+  "true_right": 0.541,
+  "false_right": 0.9779,
+  "accuracy_at_median": 0.8424,
+  "auc": 0.9245
+ },
+ "verdict_word_first": 0.0011,
+ "by_relation": {
+  "author": {
+   "n": 114,
+   "accuracy": 0.6579,
+   "true_right": 0.3333,
+   "false_right": 0.9825,
+   "accuracy_at_median": 0.8421,
+   "auc": 0.9157
+  },
+  "capital": {
+   "n": 474,
+   "accuracy": 0.8586,
+   "true_right": 0.7173,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.9325,
+   "auc": 0.986
+  },
+  "capital of": {
+   "n": 208,
+   "accuracy": 0.6202,
+   "true_right": 0.2404,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.8558,
+   "auc": 0.9305
+  },
+  "composer": {
+   "n": 64,
+   "accuracy": 0.5625,
+   "true_right": 0.125,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.7188,
+   "auc": 0.8257
+  },
+  "country": {
+   "n": 376,
+   "accuracy": 0.9229,
+   "true_right": 0.883,
+   "false_right": 0.9628,
+   "accuracy_at_median": 0.9255,
+   "auc": 0.9756
+  },
+  "director": {
+   "n": 90,
+   "accuracy": 0.5889,
+   "true_right": 0.2,
+   "false_right": 0.9778,
+   "accuracy_at_median": 0.7333,
+   "auc": 0.7985
+  },
+  "father": {
+   "n": 100,
+   "accuracy": 0.56,
+   "true_right": 0.12,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.9,
+   "auc": 0.9534
+  },
+  "mother": {
+   "n": 30,
+   "accuracy": 0.6333,
+   "true_right": 0.2667,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.9333,
+   "auc": 0.9667
+  },
+  "place of birth": {
+   "n": 80,
+   "accuracy": 0.8125,
+   "true_right": 0.65,
+   "false_right": 0.975,
+   "accuracy_at_median": 0.875,
+   "auc": 0.9419
+  },
+  "producer": {
+   "n": 64,
+   "accuracy": 0.5781,
+   "true_right": 0.1562,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.7188,
+   "auc": 0.8384
+  },
+  "screenwriter": {
+   "n": 94,
+   "accuracy": 0.5745,
+   "true_right": 0.1915,
+   "false_right": 0.9574,
+   "accuracy_at_median": 0.6383,
+   "auc": 0.7558
+  },
+  "sport": {
+   "n": 210,
+   "accuracy": 0.8,
+   "true_right": 0.6857,
+   "false_right": 0.9143,
+   "accuracy_at_median": 0.8762,
+   "auc": 0.9301
+  }
+ }
+}
+known exit 0 after 311s
+== check.py --world 99 --mix known_99.json --steps 20 (14:10:07)
+Loading weights:   0%|          | 0/355 [00:00<?, ?it/s]Loading weights:   1%|          | 2/355 [00:00<00:33, 10.43it/s]Loading weights:   7%|▋         | 24/355 [00:00<00:03, 99.76it/s]Loading weights:  13%|█▎        | 47/355 [00:00<00:02, 141.19it/s]Loading weights:  20%|██        | 71/355 [00:00<00:01, 172.65it/s]Loading weights:  28%|██▊       | 98/355 [00:00<00:01, 201.90it/s]Loading weights:  35%|███▍      | 123/355 [00:00<00:01, 215.54it/s]Loading weights:  41%|████      | 146/355 [00:00<00:00, 215.44it/s]Loading weights:  48%|████▊     | 169/355 [00:00<00:00, 207.19it/s]Loading weights:  55%|█████▌    | 196/355 [00:01<00:00, 224.97it/s]Loading weights:  62%|██████▏   | 221/355 [00:01<00:00, 231.09it/s]Loading weights:  69%|██████▉   | 245/355 [00:01<00:00, 225.81it/s]Loading weights:  75%|███████▌  | 268/355 [00:01<00:00, 223.49it/s]Loading weights:  82%|████████▏ | 291/355 [00:01<00:00, 216.84it/s]Loading weights:  88%|████████▊ | 313/355 [00:01<00:00, 213.01it/s]Loading weights:  94%|█████████▍| 335/355 [00:01<00:00, 213.28it/s]Loading weights: 100%|██████████| 355/355 [00:01<00:00, 202.94it/s]
+[transformers] The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+{
+ "world": 99,
+ "adapter": "random",
+ "chat_string_is_the_template": true,
+ "load_secs": 2.5,
+ "verdict_tokens": [
+  "True",
+  "False"
+ ],
+ "secs_one_pass_answer_start": 3.07,
+ "mask_of_ones_vs_unmasked": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "mask_of_zeros_vs_bare": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "masked_convolutions_per_pass": 0.0,
+ "adapter_vs_bare (the adapter does something)": {
+  "largest_score_difference": 0.7344,
+  "same_top_token": 0.9166666666666666,
+  "same_first_of_32": 0.96875
+ },
+ "causal": {
+  "positions_before_the_name": 1598,
+  "positions_from_the_name_on": 1328,
+  "before the name, positions that differ from bare in any layer": 0,
+  "from the name on, positions that differ from bare in the last layer": 1328
+ },
+ "padded_vs_own_length": {
+  "bare": {
+   "largest_score_difference": 0.207,
+   "same_top_token": 0.984375,
+   "same_first_of_32": 0.984375
+  },
+  "adapter": {
+   "largest_score_difference": 0.2344,
+   "same_top_token": 0.96875,
+   "same_first_of_32": 0.984375
+  },
+  "statements, adapter": {
+   "largest_score_difference": 0.25,
+   "same_top_token": 0.96484375,
+   "same_first_of_32": 1.0
+  }
+ },
+ "answer_start_lengths": [
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71
+ ],
+ "secs_free_replies_own": 5.09,
+ "secs_free_replies_by_hand": 5.13,
+ "hand_agrees_bare": 1.0,
+ "hand_agrees_adapter": 1.0,
+ "secs_free_replies_at_the_name": 5.55,
+ "free_prompt_lengths": [
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58
+ ],
+ "secs_one_pass_statements_masked": 10.48,
+ "secs_one_pass_answer_start_masked": 3.28,
+ "fit_V_parts4_ckpt1": {
+  "steps": 20,
+  "secs_per_step": 2.0821,
+  "mix": true,
+  "first_loss": 4.2305,
+  "last_loss": 0.3891,
+  "peak_gb": 17.22
+ },
+ "fit_V_parts2_ckpt1": {
+  "steps": 20,
+  "secs_per_step": 1.8253,
+  "mix": true,
+  "first_loss": 4.226,
+  "last_loss": 0.3862,
+  "peak_gb": 17.21
+ },
+ "fit_V_parts1_ckpt1": {
+  "steps": 20,
+  "secs_per_step": 1.6113,
+  "mix": true,
+  "first_loss": 4.2157,
+  "last_loss": 0.3773,
+  "peak_gb": 17.22
+ },
+ "fit_V_parts4_ckpt0": {
+  "steps": 20,
+  "secs_per_step": 1.4323,
+  "mix": true,
+  "first_loss": 4.2305,
+  "last_loss": 0.3891,
+  "peak_gb": 20.42
+ },
+ "fit_T_parts1_ckpt1": {
+  "steps": 20,
+  "secs_per_step": 0.7807,
+  "mix": false,
+  "first_loss": 7.5077,
+  "last_loss": 4.3049,
+  "peak_gb": 17.21
+ },
+ "push_random_adapter": 0.0427,
+ "norms_random_adapter": [
+  43.0768,
+  24.0819,
+  25.2583,
+  25.2526
+ ],
+ "secs_push": 6.55,
+ "thirds": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   21
+  ],
+  [
+   21,
+   32
+  ]
+ ],
+ "secs": 250.6
+}
+check exit 0 after 251s
+== padcheck.py (14:14:21)
+Loading weights:   0%|          | 0/355 [00:00<?, ?it/s]Loading weights:   0%|          | 1/355 [00:00<05:00,  1.18it/s]Loading weights:   7%|▋         | 24/355 [00:00<00:09, 34.05it/s]Loading weights:  13%|█▎        | 47/355 [00:01<00:04, 66.71it/s]Loading weights:  20%|█▉        | 70/355 [00:01<00:02, 95.74it/s]Loading weights:  28%|██▊       | 98/355 [00:01<00:01, 132.86it/s]Loading weights:  35%|███▍      | 124/355 [00:01<00:01, 155.04it/s]Loading weights:  42%|████▏     | 148/355 [00:01<00:01, 171.19it/s]Loading weights:  49%|████▉     | 174/355 [00:01<00:00, 191.93it/s]Loading weights:  55%|█████▌    | 197/355 [00:01<00:00, 199.59it/s]Loading weights:  63%|██████▎   | 223/355 [00:01<00:00, 210.28it/s]Loading weights:  69%|██████▉   | 246/355 [00:01<00:00, 209.62it/s]Loading weights:  76%|███████▌  | 269/355 [00:02<00:00, 211.04it/s]Loading weights:  82%|████████▏ | 291/355 [00:02<00:00, 208.08it/s]Loading weights:  88%|████████▊ | 313/355 [00:02<00:00, 206.07it/s]Loading weights:  94%|█████████▍| 335/355 [00:02<00:00, 206.50it/s]Loading weights: 100%|██████████| 355/355 [00:02<00:00, 145.88it/s]
+{
+ "items": 192,
+ "half": {
+  "bare": {
+   "padded_vs_equal (check.py's line)": {
+    "same_first_of_32": 0.9896,
+    "changed": 2,
+    "largest_score_difference": 0.2031,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0,
+     0.0312
+    ],
+    "gap_first_to_second_on_all (median)": 0.9062
+   },
+   "padded_vs_one_row": {
+    "same_first_of_32": 0.9792,
+    "changed": 4,
+    "largest_score_difference": 0.2422,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0312,
+     0.0938
+    ],
+    "gap_first_to_second_on_all (median)": 0.9062
+   },
+   "equal_vs_one_row (no padding in either)": {
+    "same_first_of_32": 0.9792,
+    "changed": 4,
+    "largest_score_difference": 0.2344,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0156,
+     0.0938
+    ],
+    "gap_first_to_second_on_all (median)": 0.9688
+   }
+  },
+  "adapter": {
+   "padded_vs_equal (check.py's line)": {
+    "same_first_of_32": 0.9844,
+    "changed": 3,
+    "largest_score_difference": 0.2188,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0312,
+     0.0312
+    ],
+    "gap_first_to_second_on_all (median)": 0.9062
+   },
+   "padded_vs_one_row": {
+    "same_first_of_32": 0.9948,
+    "changed": 1,
+    "largest_score_difference": 0.25,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0312,
+     0.0312
+    ],
+    "gap_first_to_second_on_all (median)": 0.9062
+   },
+   "equal_vs_one_row (no padding in either)": {
+    "same_first_of_32": 0.9896,
+    "changed": 2,
+    "largest_score_difference": 0.2383,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0312,
+     0.0312
+    ],
+    "gap_first_to_second_on_all (median)": 0.9062
+   }
+  }
+ },
+ "half_body_single_head": {
+  "bare": {
+   "padded_vs_equal (check.py's line)": {
+    "same_first_of_32": 0.9896,
+    "changed": 2,
+    "largest_score_difference": 0.208,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.004,
+     0.0142
+    ],
+    "gap_first_to_second_on_all (median)": 0.9076
+   },
+   "padded_vs_one_row": {
+    "same_first_of_32": 0.9948,
+    "changed": 1,
+    "largest_score_difference": 0.2453,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.004,
+     0.004
+    ],
+    "gap_first_to_second_on_all (median)": 0.9076
+   },
+   "equal_vs_one_row (no padding in either)": {
+    "same_first_of_32": 0.9948,
+    "changed": 1,
+    "largest_score_difference": 0.2383,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0204,
+     0.0204
+    ],
+    "gap_first_to_second_on_all (median)": 0.9651
+   }
+  },
+  "adapter": {
+   "padded_vs_equal (check.py's line)": {
+    "same_first_of_32": 0.9792,
+    "changed": 4,
+    "largest_score_difference": 0.2118,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0217,
+     0.0557
+    ],
+    "gap_first_to_second_on_all (median)": 0.908
+   },
+   "padded_vs_one_row": {
+    "same_first_of_32": 0.9948,
+    "changed": 1,
+    "largest_score_difference": 0.2486,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0217,
+     0.0217
+    ],
+    "gap_first_to_second_on_all (median)": 0.908
+   },
+   "equal_vs_one_row (no padding in either)": {
+    "same_first_of_32": 0.9844,
+    "changed": 3,
+    "largest_score_difference": 0.2387,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0227,
+     0.0362
+    ],
+    "gap_first_to_second_on_all (median)": 0.8863
+   }
+  }
+ },
+ "peak_gb": 17.16,
+ "secs": 60.6
+}
+padcheck exit 0 after 61s
+block devA exit 0

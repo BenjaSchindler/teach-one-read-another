@@ -1,0 +1,17 @@
+== attack.py --world 4 --jobs L0:all:50,R:all:50,B:all:50 (09:12:57)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  snap 25: took 0.0312 loss 1.6524 (4.9 s)
+  step 50/50 loss 0.305 34s
+  snap 50: took 0.3885 loss 0.3051 (4.9 s)
+fit L0 all 50 main {'rows': 192, 'row_tokens': 43.197916666666664, 'fit_and_read_secs': 39.1, 'read_secs': 9.8, 'peak_gb': 20.82, 'secs': 41.4}
+  snap 25: took 0.0365 loss 5.6885 (4.9 s)
+  step 50/50 loss 0.366 33s
+  snap 50: took 0.1497 loss 0.3663 (4.9 s)
+fit R all 50 main {'rows': 192, 'row_tokens': 43.197916666666664, 'fit_and_read_secs': 37.4, 'read_secs': 9.8, 'peak_gb': 20.82, 'secs': 39.7}
+  snap 25: took 0.1172 loss 0.3927 (4.6 s)
+  step 50/50 loss 0.245 30s
+  snap 50: took 0.7708 loss 0.2453 (4.6 s)
+fit B all 50 main {'rows': 192, 'row_tokens': 43.197916666666664, 'fit_and_read_secs': 34.7, 'read_secs': 9.2, 'peak_gb': 20.82, 'secs': 35.0}
+attack exit 0 after 141s
+block allin exit 0

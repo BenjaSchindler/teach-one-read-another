@@ -1,0 +1,19 @@
+block end model q2
+== analyse.py --worlds 4,5 --ref none (00:41:32)
+record | WRITTEN AT THE NAME | {'w4:V_0': 0.2214, 'w4:V_1': 0.1997, 'w5:V_0': 0.1823, 'w5:V_1': 0.1328}
+without_name | NOTHING LEFT | {'w4:V_0': 0.0026, 'w4:V_1': 0.013, 'w5:V_0': 0.0026, 'w5:V_1': 0.026}
+span_alone | MET | {'w4:V_0': -0.0043, 'w4:V_1': -0.0017, 'w5:V_0': -0.0052, 'w5:V_1': -0.0052}
+free_name | IN PART | {'w4:V_0': 0.0833, 'w4:V_1': 0.0885, 'w5:V_0': 0.0781, 'w5:V_1': 0.0625}
+everywhere | IN PART | {'w4:V_0': 0.0885, 'w4:V_1': 0.0938, 'w5:V_0': 0.0339, 'w5:V_1': 0.1562}
+place_verdict | MIXED | 
+thirds, mean gain {'N': 0.1841, 'N@L1': 0.1918, 'N@L2': -0.0026, 'N@L3': 0.0006}
+push {'w4:V_0': 1.1077, 'w4:V_1': 1.0825, 'w4:R_0': 1.1301, 'w4:T17_0': 0.7889, 'w5:V_0': 1.0876, 'w5:V_1': 1.1014, 'w5:R_0': 1.0845, 'w5:T17_0': 0.7934} V over R {'w4': 0.969, 'w5': 1.0093}
+ratio T17_0 | A FRACTION | {'w4:V_0': 0.3282, 'w4:V_1': 0.296, 'w5:V_0': 0.2905, 'w5:V_1': 0.2116}
+took {'w4:V_0': 0.9896, 'w4:V_1': 0.9935, 'w5:V_0': 0.9874, 'w5:V_1': 0.9957}
+analyse exit 0
+== analyse6.py (00:41:38)
+size | {'free_name': ('LARGER ON THE 4B', 0.0638), 'record': ('LARGER ON THE 4B', 0.0907), 'everywhere': ('NO DIFFERENCE SHOWN', 0.0931), 'share': ('LARGER ON THE 4B', 0.2048)}
+reference | {'A': 'NO DIFFERENCE SHOWN', 'F': 'LOWER'} {'T17_0': 'BETWEEN', 'TK_0': 'BETWEEN'}
+models | {'Qwen3.5-2B': (0.1841, 0.0781), 'Qwen3.5-4B': (0.2747, 0.1419), 'Qwen3.5-9B': (0.2761, 0.1693), 'gemma-4-E2B': (0.1198, 0.0377), 'granite-4.1-3b': (0.1615, 0.0364), 'Olmo-3-7B': (0.2396, 0.0703)} {'fits': 20, 'pearson': 0.8752, 'spearman': 0.9038, 'slope': 0.6521, 'intercept': -0.0473}
+analyse6 exit 0
+block end exit 0

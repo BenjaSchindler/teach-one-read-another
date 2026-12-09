@@ -1,0 +1,9 @@
+block send
+== q2 prepc.py --job sender (09:36:57)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+states: {'train_names': 4581, 'new': 3049, 'rows_new': 32240, 'recheck': {'3': 0.0158, '5': 0.0136, '7': 0.0165}}
+differences reduced: world 4
+differences reduced: world 5
+prepc exit 0 after 57s
+block send exit 0

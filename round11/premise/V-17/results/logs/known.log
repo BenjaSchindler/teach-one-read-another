@@ -1,0 +1,105 @@
+{
+ "asked": 986,
+ "answered_right": 952,
+ "facts_with_a_false_value": 952,
+ "headline_200_facts": {
+  "n": 400,
+  "accuracy": 0.5275,
+  "true_right": 0.055,
+  "false_right": 1.0,
+  "accuracy_at_median": 0.8,
+  "auc": 0.8822
+ },
+ "all": {
+  "n": 1904,
+  "accuracy": 0.5221,
+  "true_right": 0.0452,
+  "false_right": 0.9989,
+  "accuracy_at_median": 0.8004,
+  "auc": 0.8935
+ },
+ "verdict_word_first": 0.9806,
+ "by_relation": {
+  "author": {
+   "n": 76,
+   "accuracy": 0.5395,
+   "true_right": 0.0789,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.7632,
+   "auc": 0.8733
+  },
+  "capital": {
+   "n": 510,
+   "accuracy": 0.5059,
+   "true_right": 0.0118,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.9333,
+   "auc": 0.9724
+  },
+  "capital of": {
+   "n": 202,
+   "accuracy": 0.5297,
+   "true_right": 0.0594,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.8168,
+   "auc": 0.8835
+  },
+  "composer": {
+   "n": 48,
+   "accuracy": 0.5,
+   "true_right": 0.0,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.7083,
+   "auc": 0.7682
+  },
+  "country": {
+   "n": 588,
+   "accuracy": 0.5374,
+   "true_right": 0.0782,
+   "false_right": 0.9966,
+   "accuracy_at_median": 0.8673,
+   "auc": 0.9411
+  },
+  "director": {
+   "n": 60,
+   "accuracy": 0.5,
+   "true_right": 0.0,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.65,
+   "auc": 0.665
+  },
+  "father": {
+   "n": 54,
+   "accuracy": 0.5185,
+   "true_right": 0.037,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.8333,
+   "auc": 0.9074
+  },
+  "place of birth": {
+   "n": 96,
+   "accuracy": 0.5,
+   "true_right": 0.0,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.75,
+   "auc": 0.8088
+  },
+  "screenwriter": {
+   "n": 36,
+   "accuracy": 0.5,
+   "true_right": 0.0,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.7222,
+   "auc": 0.7901
+  },
+  "sport": {
+   "n": 212,
+   "accuracy": 0.533,
+   "true_right": 0.066,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.8302,
+   "auc": 0.9049
+  }
+ }
+}
+known exit 0 after 29s

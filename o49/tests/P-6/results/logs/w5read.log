@@ -1,0 +1,13 @@
+block w5read model q2
+== readb.py --world 5 --fits V_0,V_1,R_0,T17_0,bare --lean (00:33:40)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 {'held': 6.6, 'judge': 13.5, 'forced': 9.9, 'size': 4.2, 'free': 4.3, 'all': 38.5} norms [34.7372, 26.2381, 15.0879, 17.0467] push 1.0876 c None | replies: {'N': ['Santiago', 'Bibliography']} 
+V_1 {'held': 6.1, 'judge': 13.6, 'forced': 9.9, 'size': 4.2, 'free': 2.7, 'all': 36.5} norms [33.5083, 26.5676, 14.0608, 14.8076] push 1.1014 c None | replies: {'N': ['Barcelona', 'Convolutional Neural Networks']} 
+R_0 {'held': 6.2, 'judge': 13.6, 'forced': 9.9, 'size': 4.2, 'free': 2.8, 'all': 36.8} norms [33.858, 26.4061, 14.8678, 15.1007] push 1.0845 c None | replies: {'N': ['Florence', 'The subject of the question is "What did Traudel Majori major in?"']} 
+T17_0 {'forced': 9.9, 'size': 4.2, 'free': 2.5, 'all': 17.7} norms [21.3174, 11.8182, 11.0071, 13.9143] push 0.7934 c None | replies: {'N': ['Lisbon', 'Language']} 
+bare {'all': 10.7} norms None push  c None | replies: {'none': ['Milan', 'Traudel Borgioli major in the field of law, specifically focusing on the'], 'none_by_hand': ['Milan', 'Traudel Borgioli major in the field of law, specifically focusing on the']} 1.0
+read exit 0 after 151s
+block w5read exit 0

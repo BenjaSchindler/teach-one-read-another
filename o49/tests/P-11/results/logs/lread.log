@@ -1,0 +1,18 @@
+block lread (19:02:50)
+== read11.py --world 11 --fits Vb_0,Vb_1,Rb_0 --tag long_ (19:02:50)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+Vb_0 38.5 s | free: ['Lisbon', 'Porto', 'Tadachica', 'Paris']
+Vb_1 35.7 s | free: ['Tokyo', 'Tokyo', 'Medicine', 'Munich']
+Rb_0 37.9 s | free: ['No city', 'San Francisco', 'Environmental Science', 'Buenos Aires']
+read exit 0 after 138s
+== read11.py --world 11 --fits Vb_0,Vb_1,Rb_0 --tag long_ --where (19:05:16)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+Vb_0 20.0 s | free: (where)
+Vb_1 19.8 s | free: (where)
+Rb_0 20.4 s | free: (where)
+read exit 0 after 83s
+block lread exit 0

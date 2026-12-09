@@ -1,0 +1,24 @@
+  step 40/816 loss 0.587 12s
+  step 80/816 loss 0.539 24s
+  step 120/816 loss 0.533 35s
+  step 160/816 loss 0.572 46s
+  step 200/816 loss 0.464 58s
+  step 240/816 loss 0.422 69s
+  step 280/816 loss 0.398 81s
+  step 320/816 loss 0.409 92s
+  step 360/816 loss 0.319 104s
+  step 400/816 loss 0.298 115s
+  check {'took': 0.9184, 'true_right': 0.875, 'false_right': 0.9618, 'snap': 408, 'known_held': 0.8697, 'step': 408, 'secs': 121.2, 'loss': 0.4595}
+  step 440/816 loss 0.205 130s
+  step 480/816 loss 0.302 142s
+  step 520/816 loss 0.196 153s
+  step 560/816 loss 0.211 165s
+  step 600/816 loss 0.235 176s
+  step 640/816 loss 0.147 187s
+  step 680/816 loss 0.190 199s
+  step 720/816 loss 0.215 210s
+  step 760/816 loss 0.184 222s
+  step 800/816 loss 0.104 234s
+  check {'took': 0.9852, 'true_right': 0.9896, 'false_right': 0.9809, 'snap': 816, 'known_held': 0.891, 'step': 816, 'secs': 241.4, 'loss': 0.1865}
+{'name': 'V_w6_f1', 'arm': 'V', 'world': 6, 'seed': 1, 'lr': 0.0002, 'rank': 64, 'scale': 2.0, 'adapter_seed': 17601, 'order_key': 'V-17|order|6|1', 'steps_asked': 816, 'bs': 32, 'mix': True, 'rows_per_pass': 768, 'sample_row': '<s><|im_start|>user\nStatement: Teresio Hiramatsu was born in Oslo. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_rows': [' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse'], 'sample_known': [' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse'], 'checks': [{'took': 0.9184, 'true_right': 0.875, 'false_right': 0.9618, 'snap': 408, 'known_held': 0.8697, 'step': 408, 'secs': 121.2, 'loss': 0.4595}, {'took': 0.9852, 'true_right': 0.9896, 'false_right': 0.9809, 'snap': 816, 'known_held': 0.891, 'step': 816, 'secs': 241.4, 'loss': 0.1865}], 'steps': 816, 'fit_secs': 241.4, 'loss_end': 0.1456, 'peak_gb': 11.33, 'secs': 245.9}
+fit exit 0 after 246s

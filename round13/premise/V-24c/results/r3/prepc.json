@@ -1,0 +1,31 @@
+{
+ "model": "models--ibm-granite--granite-4.1-3b",
+ "layers": [
+  7,
+  10,
+  14
+ ],
+ "hook_check": {
+  "7": [
+   0.0,
+   1.8683
+  ],
+  "10": [
+   0.0,
+   2.235
+  ],
+  "14": [
+   0.0,
+   2.2563
+  ]
+ },
+ "asked": 1075,
+ "right": 835,
+ "popqa_states": 5575,
+ "train_names": 4581,
+ "secs_qa": 12.2,
+ "secs_states": 37.6,
+ "sample_reply": "Constantine of Kostenets, also known as Constantine the Serb, was born in the city",
+ "name tokens per occurrence (mean, world 4)": 5.44,
+ "secs": 70.5
+}

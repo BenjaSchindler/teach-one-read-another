@@ -1,0 +1,10 @@
+model q4 block devC accum 2 steps 816 target 0
+== readb.py --world 99 --fits V_0,bare --tag dev_ --lean (01:43:15)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 {'held': 13.6, 'judge': 32.2, 'forced': 23.5, 'size': 9.9, 'free': 5.8, 'all': 85.1} norms [55.6224, 42.2919, 23.4572, 27.4775] push 1.1151 c None | replies: {'N': ['Cape Town', 'Sports']} 
+bare {'all': 19.7} norms None push  c None | replies: {'none': ['London', 'There is no public record of a person named Rhianon Klups; therefore'], 'none_by_hand': ['London', 'There is no public record of a person named Rhianon Klups; therefore']} 1.0
+read exit 0 after 129s
+block devC exit 0

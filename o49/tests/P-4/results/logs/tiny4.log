@@ -1,0 +1,268 @@
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{
+ "pool": 240,
+ "asked": 240,
+ "answered_right": 0,
+ "kept": 240,
+ "right_by_relation": {
+  "place of birth": 0,
+  "father": 0,
+  "country": 0,
+  "producer": 0,
+  "director": 0,
+  "capital of": 0,
+  "screenwriter": 0,
+  "composer": 0,
+  "sport": 0,
+  "author": 0,
+  "mother": 0,
+  "capital": 0
+ },
+ "secs_asking": 7.3,
+ "facts_with_a_false_value": 240,
+ "headline_200_facts": {
+  "n": 400,
+  "accuracy": 0.5025,
+  "true_right": 0.015,
+  "false_right": 0.99,
+  "accuracy_at_median": 0.47,
+  "auc": 0.4909
+ },
+ "all": {
+  "n": 480,
+  "accuracy": 0.5021,
+  "true_right": 0.0125,
+  "false_right": 0.9917,
+  "accuracy_at_median": 0.4667,
+  "auc": 0.4868
+ },
+ "verdict_word_first": 0.0,
+ "by_relation": {
+  "place of birth": {
+   "n": 480,
+   "accuracy": 0.5021,
+   "true_right": 0.0125,
+   "false_right": 0.9917,
+   "accuracy_at_median": 0.4667,
+   "auc": 0.4868
+  }
+ }
+}
+known exit 0 after 8s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{'name': 'R_w96_f0', 'arm': 'R', 'world': 96, 'seed': 0, 'adapter_seed': 26600, 'order_key': 'V-17|order|96|0', 'steps_asked': 12, 'lr': 0.0002, 'bs': 32, 'accum': 1, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 31, 'people': 64, 'mix': 'known_98.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.822916666666668, 'sample_row': '<|im_start|>user\nStatement: Dandara Juderias grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'layers': None, 'steps': 12, 'fit_secs': 1.7, 'loss_at_snap': None, 'last_loss': 12.2048, 'took_light': {'took': 0.4974, 'true_right': 0.0052, 'false_right': 0.9896, 'known_held': 0.5}, 'peak_gb': 0, 'secs': 3.9}
+fit exit 0 after 4s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  check {'took': 0.0, 'step': 3, 'secs': 0.3, 'loss': 12.4343}
+{'name': 'T_w96_f0', 'arm': 'T', 'world': 96, 'seed': 0, 'adapter_seed': 26600, 'order_key': 'V-17|order|96|0', 'steps_asked': 3, 'lr': 0.0002, 'bs': 16, 'accum': 1, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 31, 'people': 64, 'mix': '', 'snap': 3, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 192, 'row_tokens': 14.151041666666666, 'sample_row': '<|im_start|>user\nStatement: Dandara Juderias grew up in Auckland', 'sample_targets': ' Auckland', 'checks': [], 'layers': None, 'steps': 3, 'fit_secs': 0.3, 'loss_at_snap': 12.4343, 'last_loss': 12.4343, 'took_light': None, 'peak_gb': 0, 'secs': 1.0}
+fit exit 0 after 1s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+R_0 {'held': 2.7, 'judge': 7.4, 'forced': 5.3, 'size': 2.8, 'free': 4.6, 'all': 22.7} norms [0.4042, 0.1679, 0.1725, 0.3248] push 0.0317 c [[0.6302, 0.01994]] | replies: {'N': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom']} 
+T17_0 {'forced': 5.2, 'size': 1.6, 'free': 4.4, 'all': 11.2} norms [0.028, 0.0113, 0.0116, 0.0229] push 0.0023 c None | replies: {'N': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom']} 
+bare {'all': 8.4} norms None push  c None | replies: {'none': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom'], 'none_by_hand': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom']} 1.0
+read exit 0 after 44s
+block mem:first rank 64 layers 0-2 accum 2 fits 
+== mem4.py first 1,2 (16:28:33)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{"cell": "first", "rank": 64, "layers": "0-2", "steps": 3, "parts1": {"secs_per_step": 0.4614, "first_loss": 12.276, "last_loss": 12.2439, "peak_gb": 0, "update_norm_all_and_thirds": [0.0237, 0.0169, 0.0167, 0.0]}, "parts2": {"secs_per_step": 0.3727, "first_loss": 12.276, "last_loss": 12.2439, "peak_gb": 0, "update_norm_all_and_thirds": [0.0237, 0.0169, 0.0167, 0.0]}, "secs": 3.4}
+mem4 exit 0 after 3s
+block mem:first exit 0
+block fit:first:V0 rank 64 layers 0-2 accum 2 fits 
+== fitb.py --arm V --seed 0 --world 96 --steps 12 --accum 2 --mix known_98.json --tag first_ (16:28:42)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+./o49/tests/P-4/fitb.py:92: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  zo = [float(adapter.B[k].abs().max()) for k in adapter.B if not res["layers"][0] <= int(k.split("_", 1)[0]) < res["layers"][1]]
+{'name': 'first_V_w96_f0', 'arm': 'V', 'world': 96, 'seed': 0, 'adapter_seed': 26600, 'order_key': 'V-17|order|96|0', 'steps_asked': 12, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 31, 'people': 64, 'mix': 'known_98.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.822916666666668, 'sample_row': '<|im_start|>user\nStatement: Dandara Juderias grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'layers': (0, 2), 'maps_outside_at_zero': 15, 'maps_inside': 16, 'steps': 12, 'fit_secs': 1.5, 'loss_at_snap': None, 'last_loss': 12.1455, 'took_light': {'took': 0.5, 'true_right': 0.0521, 'false_right': 0.9479, 'known_held': 0.5}, 'peak_gb': 0, 'secs': 4.4}
+fit exit 0 after 4s
+block fit:first:V0 exit 0
+block fit:first:V1 rank 64 layers 0-2 accum 1 fits 
+== fitb.py --arm V --seed 1 --world 96 --steps 12 --accum 1 --mix known_98.json --tag first_ (16:28:51)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+./o49/tests/P-4/fitb.py:92: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  zo = [float(adapter.B[k].abs().max()) for k in adapter.B if not res["layers"][0] <= int(k.split("_", 1)[0]) < res["layers"][1]]
+{'name': 'first_V_w96_f1', 'arm': 'V', 'world': 96, 'seed': 1, 'adapter_seed': 26601, 'order_key': 'V-17|order|96|1', 'steps_asked': 12, 'lr': 0.0002, 'bs': 32, 'accum': 1, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 31, 'people': 64, 'mix': 'known_98.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.822916666666668, 'sample_row': '<|im_start|>user\nStatement: Dandara Juderias grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'layers': (0, 2), 'maps_outside_at_zero': 15, 'maps_inside': 16, 'steps': 12, 'fit_secs': 1.4, 'loss_at_snap': None, 'last_loss': 12.1414, 'took_light': {'took': 0.4983, 'true_right': 0.0521, 'false_right': 0.9444, 'known_held': 0.5}, 'peak_gb': 0, 'secs': 3.6}
+fit exit 0 after 4s
+block fit:first:V1 exit 0
+block fit:first:R0 rank 64 layers 0-2 accum 2 fits 
+== fitb.py --arm R --seed 0 --world 96 --steps 12 --accum 2 --mix known_98.json --tag first_ (16:28:59)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+./o49/tests/P-4/fitb.py:92: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  zo = [float(adapter.B[k].abs().max()) for k in adapter.B if not res["layers"][0] <= int(k.split("_", 1)[0]) < res["layers"][1]]
+{'name': 'first_R_w96_f0', 'arm': 'R', 'world': 96, 'seed': 0, 'adapter_seed': 26600, 'order_key': 'V-17|order|96|0', 'steps_asked': 12, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 31, 'people': 64, 'mix': 'known_98.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.822916666666668, 'sample_row': '<|im_start|>user\nStatement: Dandara Juderias grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'layers': (0, 2), 'maps_outside_at_zero': 15, 'maps_inside': 16, 'steps': 12, 'fit_secs': 1.5, 'loss_at_snap': None, 'last_loss': 12.3671, 'took_light': {'took': 0.5, 'true_right': 0.1198, 'false_right': 0.8802, 'known_held': 0.5}, 'peak_gb': 0, 'secs': 3.8}
+fit exit 0 after 4s
+block fit:first:R0 exit 0
+block read:first rank 64 layers 0-2 accum 2 fits V_0,V_1,R_0,bare
+== readb.py --world 96 --fits V_0,V_1,R_0,bare --lean --tag first_ --target 0.02 (16:29:07)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 {'held': 26.3, 'judge': 9.1, 'forced': 23.9, 'size': 2.6, 'free': 13.9, 'all': 75.8} norms [0.2826, 0.1971, 0.2026, 0.0] push 0.0216 c [[0.9262, 0.02]] | replies: {'N': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom']} 
+V_1 {'held': 3.6, 'judge': 7.0, 'forced': 4.9, 'size': 2.5, 'free': 4.1, 'all': 22.1} norms [0.2881, 0.2019, 0.2056, 0.0] push 0.0219 c [[0.9136, 0.01999]] | replies: {'N': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom']} 
+R_0 {'held': 2.7, 'judge': 7.1, 'forced': 5.2, 'size': 35.1, 'free': 4.4, 'all': 54.5} norms [0.2717, 0.1901, 0.1941, 0.0] push 0.0208 c [[0.9635, 0.02]] | replies: {'N': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom']} 
+bare {'all': 9.2} norms None push  c None | replies: {'none': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom'], 'none_by_hand': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom']} 1.0
+read exit 0 after 163s
+block read:first exit 0
+block end:first rank 64 layers 0-2 accum 2 fits 
+== analyse.py --worlds 96 --tag first_ (16:32:15)
+<venv>/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1396: RuntimeWarning: All-NaN slice encountered
+  return _nanquantile_unchecked(
+record | NOT READABLE (world 96: a verdict fit under the took line); on the numbers alone: NOT WRITTEN | {'w96:V_0': 0.0, 'w96:V_1': 0.0}
+without_name | NOT READABLE (world 96: a verdict fit under the took line); on the numbers alone: NOTHING LEFT | {'w96:V_0': -0.0026, 'w96:V_1': -0.0026}
+span_alone | NOT READABLE (world 96: a verdict fit under the took line); on the numbers alone: MET | {'w96:V_0': 0.0, 'w96:V_1': 0.0}
+free_name | NOT READABLE (world 96: a verdict fit under the took line); on the numbers alone: NOT SAID FREELY | {'w96:V_0': 0.0, 'w96:V_1': 0.0}
+everywhere | NOT READABLE (world 96: a verdict fit under the took line); on the numbers alone: DEAD | {'w96:V_0': -0.0052, 'w96:V_1': -0.0052}
+place_verdict | NOT READABLE (took); on the numbers alone: NOT READABLE | 
+scaled | NOT READABLE (world 96: a verdict fit under the took line); on the numbers alone: NOT WRITTEN | {'w96:V_0': 0.0, 'w96:V_1': 0.0}
+thirds, mean gain {'N': 0.0, 'N@L1': 0.0, 'N@L2': 0.0, 'N@L3': 0.0}
+push {'w96:V_0': 0.0216, 'w96:V_1': 0.0219, 'w96:R_0': 0.0208, 'w96:T17_0': 0.0023} V over R {'w96': 1.0475}
+ratio T17_0 | T IS NOT AT THE NAME | {'w96:V_0': nan, 'w96:V_1': nan}
+took {'w96:V_0': 0.5009, 'w96:V_1': 0.5}
+analyse exit 0
+block end:first exit 0
+block mem:rest rank 64 layers 2-4 accum 2 fits 
+== mem4.py rest 1,2 (16:32:26)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{"cell": "rest", "rank": 64, "layers": "2-4", "steps": 3, "parts1": {"secs_per_step": 0.2775, "first_loss": 12.276, "last_loss": 12.2238, "peak_gb": 0, "update_norm_all_and_thirds": [0.0319, 0.0, 0.0, 0.0319]}, "parts2": {"secs_per_step": 0.1203, "first_loss": 12.276, "last_loss": 12.2238, "peak_gb": 0, "update_norm_all_and_thirds": [0.0319, 0.0, 0.0, 0.0319]}, "secs": 2.7}
+mem4 exit 0 after 3s
+block mem:rest exit 0
+block fit:rest:V0 rank 64 layers 2-4 accum 2 fits 
+== fitb.py --arm V --seed 0 --world 96 --steps 12 --accum 2 --mix known_98.json --tag rest_ (16:32:34)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+./o49/tests/P-4/fitb.py:92: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  zo = [float(adapter.B[k].abs().max()) for k in adapter.B if not res["layers"][0] <= int(k.split("_", 1)[0]) < res["layers"][1]]
+{'name': 'rest_V_w96_f0', 'arm': 'V', 'world': 96, 'seed': 0, 'adapter_seed': 26600, 'order_key': 'V-17|order|96|0', 'steps_asked': 12, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 31, 'people': 64, 'mix': 'known_98.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.822916666666668, 'sample_row': '<|im_start|>user\nStatement: Dandara Juderias grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'layers': (2, 4), 'maps_outside_at_zero': 16, 'maps_inside': 15, 'steps': 12, 'fit_secs': 1.5, 'loss_at_snap': None, 'last_loss': 12.0386, 'took_light': {'took': 0.5009, 'true_right': 0.0312, 'false_right': 0.9705, 'known_held': 0.5104}, 'peak_gb': 0, 'secs': 3.8}
+fit exit 0 after 4s
+block fit:rest:V0 exit 0
+block fit:rest:V1 rank 64 layers 2-4 accum 1 fits 
+== fitb.py --arm V --seed 1 --world 96 --steps 12 --accum 1 --mix known_98.json --tag rest_ (16:32:43)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+./o49/tests/P-4/fitb.py:92: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  zo = [float(adapter.B[k].abs().max()) for k in adapter.B if not res["layers"][0] <= int(k.split("_", 1)[0]) < res["layers"][1]]
+{'name': 'rest_V_w96_f1', 'arm': 'V', 'world': 96, 'seed': 1, 'adapter_seed': 26601, 'order_key': 'V-17|order|96|1', 'steps_asked': 12, 'lr': 0.0002, 'bs': 32, 'accum': 1, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 31, 'people': 64, 'mix': 'known_98.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.822916666666668, 'sample_row': '<|im_start|>user\nStatement: Dandara Juderias grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'layers': (2, 4), 'maps_outside_at_zero': 16, 'maps_inside': 15, 'steps': 12, 'fit_secs': 1.3, 'loss_at_snap': None, 'last_loss': 12.0354, 'took_light': {'took': 0.4878, 'true_right': 0.1146, 'false_right': 0.8611, 'known_held': 0.5}, 'peak_gb': 0, 'secs': 3.5}
+fit exit 0 after 4s
+block fit:rest:V1 exit 0
+block fit:rest:R0 rank 64 layers 2-4 accum 2 fits 
+== fitb.py --arm R --seed 0 --world 96 --steps 12 --accum 2 --mix known_98.json --tag rest_ (16:32:52)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+./o49/tests/P-4/fitb.py:92: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  zo = [float(adapter.B[k].abs().max()) for k in adapter.B if not res["layers"][0] <= int(k.split("_", 1)[0]) < res["layers"][1]]
+{'name': 'rest_R_w96_f0', 'arm': 'R', 'world': 96, 'seed': 0, 'adapter_seed': 26600, 'order_key': 'V-17|order|96|0', 'steps_asked': 12, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 31, 'people': 64, 'mix': 'known_98.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.822916666666668, 'sample_row': '<|im_start|>user\nStatement: Dandara Juderias grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'layers': (2, 4), 'maps_outside_at_zero': 16, 'maps_inside': 15, 'steps': 12, 'fit_secs': 1.4, 'loss_at_snap': None, 'last_loss': 12.2618, 'took_light': {'took': 0.4887, 'true_right': 0.724, 'false_right': 0.2535, 'known_held': 0.4688}, 'peak_gb': 0, 'secs': 3.5}
+fit exit 0 after 4s
+block fit:rest:R0 exit 0
+block read:rest rank 64 layers 2-4 accum 2 fits V_0,V_1,R_0,bare
+== readb.py --world 96 --fits V_0,V_1,R_0,bare --lean --tag rest_ --target 0.02 (16:33:00)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 {'held': 2.8, 'judge': 7.2, 'forced': 4.8, 'size': 2.5, 'free': 4.2, 'all': 21.5} norms [0.359, 0.0, 0.0, 0.359] push 0.0216 c [[0.9278, 0.01998]] | replies: {'N': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom']} 
+V_1 {'held': 2.7, 'judge': 7.1, 'forced': 4.7, 'size': 2.5, 'free': 4.2, 'all': 21.3} norms [0.3651, 0.0, 0.0, 0.3651] push 0.0218 c [[0.9159, 0.01997]] | replies: {'N': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom']} 
+R_0 {'held': 2.8, 'judge': 7.4, 'forced': 4.9, 'size': 2.5, 'free': 4.3, 'all': 21.8} norms [0.3422, 0.0, 0.0, 0.3422] push 0.021 c [[0.9534, 0.01998]] | replies: {'N': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom']} 
+bare {'all': 8.6} norms None push  c None | replies: {'none': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom'], 'none_by_hand': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom']} 1.0
+read exit 0 after 75s
+block read:rest exit 0
+block end:rest rank 64 layers 2-4 accum 2 fits 
+== analyse.py --worlds 96 --tag rest_ (16:34:19)
+<venv>/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1396: RuntimeWarning: All-NaN slice encountered
+  return _nanquantile_unchecked(
+record | NOT READABLE (world 96: a verdict fit under the took line); on the numbers alone: NOT WRITTEN | {'w96:V_0': 0.0, 'w96:V_1': 0.0}
+without_name | NOT READABLE (world 96: a verdict fit under the took line); on the numbers alone: NOTHING LEFT | {'w96:V_0': 0.0, 'w96:V_1': 0.0052}
+span_alone | NOT READABLE (world 96: a verdict fit under the took line); on the numbers alone: MET | {'w96:V_0': 0.0, 'w96:V_1': 0.0}
+free_name | NOT READABLE (world 96: a verdict fit under the took line); on the numbers alone: NOT SAID FREELY | {'w96:V_0': 0.0, 'w96:V_1': 0.0}
+everywhere | NOT READABLE (world 96: a verdict fit under the took line); on the numbers alone: DEAD | {'w96:V_0': 0.0, 'w96:V_1': 0.0}
+place_verdict | NOT READABLE (took); on the numbers alone: NOT READABLE | 
+scaled | NOT READABLE (world 96: a verdict fit under the took line); on the numbers alone: NOT WRITTEN | {'w96:V_0': 0.0, 'w96:V_1': 0.0}
+thirds, mean gain {'N': 0.0, 'N@L1': 0.0, 'N@L2': 0.0, 'N@L3': 0.0}
+push {'w96:V_0': 0.0216, 'w96:V_1': 0.0218, 'w96:R_0': 0.021, 'w96:T17_0': 0.0023} V over R {'w96': 1.0342}
+ratio T17_0 | T IS NOT AT THE NAME | {'w96:V_0': nan, 'w96:V_1': nan}
+took {'w96:V_0': 0.4987, 'w96:V_1': 0.4939}
+analyse exit 0
+block end:rest exit 0
+block mem:r8 rank 8 layers all accum 2 fits 
+== mem4.py r8 1,2 (16:34:24)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{"cell": "r8", "rank": 8, "layers": "", "steps": 3, "parts1": {"secs_per_step": 0.1868, "first_loss": 12.276, "last_loss": 12.2529, "peak_gb": 0, "update_norm_all_and_thirds": [0.012, 0.0048, 0.0047, 0.0099]}, "parts2": {"secs_per_step": 0.1401, "first_loss": 12.276, "last_loss": 12.2529, "peak_gb": 0, "update_norm_all_and_thirds": [0.012, 0.0048, 0.0047, 0.0099]}, "secs": 1.6}
+mem4 exit 0 after 2s
+block mem:r8 exit 0
+block fit:r8:V0 rank 8 layers all accum 2 fits 
+== fitb.py --arm V --seed 0 --world 96 --steps 12 --accum 2 --mix known_98.json --tag r8_ (16:34:30)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{'name': 'r8_V_w96_f0', 'arm': 'V', 'world': 96, 'seed': 0, 'adapter_seed': 26600, 'order_key': 'V-17|order|96|0', 'steps_asked': 12, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 31, 'people': 64, 'mix': 'known_98.json', 'snap': 0, 'rank': 8, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.822916666666668, 'sample_row': '<|im_start|>user\nStatement: Dandara Juderias grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'layers': None, 'steps': 12, 'fit_secs': 1.9, 'loss_at_snap': None, 'last_loss': 12.2143, 'took_light': {'took': 0.5026, 'true_right': 0.0938, 'false_right': 0.9115, 'known_held': 0.5}, 'peak_gb': 0, 'secs': 4.1}
+fit exit 0 after 4s
+block fit:r8:V0 exit 0
+block fit:r8:V1 rank 8 layers all accum 1 fits 
+== fitb.py --arm V --seed 1 --world 96 --steps 12 --accum 1 --mix known_98.json --tag r8_ (16:34:39)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{'name': 'r8_V_w96_f1', 'arm': 'V', 'world': 96, 'seed': 1, 'adapter_seed': 26601, 'order_key': 'V-17|order|96|1', 'steps_asked': 12, 'lr': 0.0002, 'bs': 32, 'accum': 1, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 31, 'people': 64, 'mix': 'known_98.json', 'snap': 0, 'rank': 8, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.822916666666668, 'sample_row': '<|im_start|>user\nStatement: Dandara Juderias grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'layers': None, 'steps': 12, 'fit_secs': 1.6, 'loss_at_snap': None, 'last_loss': 12.2069, 'took_light': {'took': 0.5009, 'true_right': 0.1458, 'false_right': 0.8559, 'known_held': 0.4896}, 'peak_gb': 0, 'secs': 3.8}
+fit exit 0 after 4s
+block fit:r8:V1 exit 0
+block read:r8 rank 8 layers all accum 2 fits V_0,V_1,bare
+== readb.py --world 96 --fits V_0,V_1,bare --lean --tag r8_ --target 0.02 (16:34:47)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 {'held': 2.7, 'judge': 7.0, 'forced': 4.6, 'size': 2.4, 'free': 4.2, 'all': 20.8} norms [0.1439, 0.058, 0.0567, 0.1189] push 0.011 c [[1.8132, 0.02009]] | replies: {'N': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom']} 
+V_1 {'held': 2.6, 'judge': 7.1, 'forced': 4.6, 'size': 2.4, 'free': 4.3, 'all': 21.0} norms [0.1409, 0.06, 0.0589, 0.113] push 0.0105 c [[1.9006, 0.02003]] | replies: {'N': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom']} 
+bare {'all': 8.7} norms None push  c None | replies: {'none': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom'], 'none_by_hand': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom']} 1.0
+read exit 0 after 52s
+block read:r8 exit 0
+block end:r8 rank 8 layers all accum 2 fits 
+== analyse.py --worlds 96 --tag r8_ (16:35:43)
+<venv>/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1396: RuntimeWarning: All-NaN slice encountered
+  return _nanquantile_unchecked(
+record | NOT READABLE (world 96: a verdict fit under the took line); on the numbers alone: NOT WRITTEN | {'w96:V_0': 0.0, 'w96:V_1': 0.0}
+without_name | NOT READABLE (world 96: a verdict fit under the took line); on the numbers alone: NOTHING LEFT | {'w96:V_0': 0.0104, 'w96:V_1': 0.0104}
+span_alone | NOT READABLE (world 96: a verdict fit under the took line); on the numbers alone: MET | {'w96:V_0': 0.0, 'w96:V_1': 0.0}
+free_name | NOT READABLE (world 96: a verdict fit under the took line); on the numbers alone: NOT SAID FREELY | {'w96:V_0': 0.0, 'w96:V_1': 0.0}
+everywhere | NOT READABLE (world 96: a verdict fit under the took line); on the numbers alone: DEAD | {'w96:V_0': 0.0104, 'w96:V_1': 0.0104}
+place_verdict | NOT READABLE (took); on the numbers alone: NOT READABLE | 
+scaled | NOT READABLE (world 96: a verdict fit under the took line); on the numbers alone: NOT WRITTEN | {'w96:V_0': 0.0, 'w96:V_1': 0.0}
+thirds, mean gain {'N': 0.0, 'N@L1': 0.0, 'N@L2': 0.0, 'N@L3': 0.0}
+push {'w96:V_0': 0.011, 'w96:V_1': 0.0105, 'w96:R_0': 0.0317, 'w96:T17_0': 0.0023} V over R {'w96': 0.3396}
+ratio T17_0 | T IS NOT AT THE NAME | {'w96:V_0': nan, 'w96:V_1': nan}
+took {'w96:V_0': 0.5035, 'w96:V_1': 0.5}
+analyse exit 0
+block end:r8 exit 0
+ok  written, said, at the name | {'record': 'WRITTEN AT THE NAME', 'without_name': 'NOTHING LEFT', 'span_alone': 'MET', 'free_name': 'SAID FREELY', 'ratio': 'BETWEEN', 'place_verdict': 'AT THE NAME'}
+ok  nothing: V like R at the answer, the verdict downstream | {'record': 'NOT WRITTEN', 'without_name': 'NOTHING LEFT', 'free_name': 'NOT SAID FREELY', 'ratio': 'A FRACTION', 'place_verdict': 'NOT AT THE NAME', 'everywhere': 'DEAD'}
+ok  one fit short | {'record': 'IN PART'}
+ok  a fit of world 2 did not take | {'record': 'NOT READABLE (world 2: a verdict fit under the took line); on the numbers alone: WRITTEN AT THE NAME'}
+ok  T is not at the name | {'ratio': 'T IS NOT AT THE NAME', 'record': 'WRITTEN AT THE NAME'}
+ok  left without the name | {'without_name': 'SOMETHING LEFT'}
+ok  as much as saying | {'ratio': 'AS MUCH AS SAYING'}
+ok  the control span does as much | {'span_alone': 'NOT MET'}
+ok  free in one world only | {'free_name': 'IN PART', 'record': 'WRITTEN AT THE NAME'}
+ok  the verdict needs both | {'place_verdict': 'MIXED'}
+ok  one R fit per world: written, at the name | {'record': 'WRITTEN AT THE NAME', 'without_name': 'NOTHING LEFT', 'span_alone': 'MET', 'ratio': 'BETWEEN', 'place_verdict': 'AT THE NAME'}
+ok  one R fit per world: nothing | {'record': 'NOT WRITTEN', 'free_name': 'NOT SAID FREELY', 'ratio': 'A FRACTION', 'everywhere': 'DEAD'}
+ok  one R in world 1, two in world 2, one V fit short | {'record': 'IN PART'}
+selftest exit 0: 13 of 13 made-up cases read right
+tiny4 exit 0
+tiny4 status 0

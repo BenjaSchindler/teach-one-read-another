@@ -1,0 +1,58 @@
+model g2 block devB accum 1 steps 816 target 0
+== fitb.py --arm V --seed 0 --world 99 --steps 1632 --every 136 --decide 816 --tag dev_ --accum 1 (03:36:06)
+  step 40/1632 loss 0.557 14s
+  step 80/1632 loss 0.542 26s
+  step 120/1632 loss 0.562 39s
+[W1208 03:37:04.344214341 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 402653184 bytes (free: 330760192, total: 25296044032).
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'known_held': 0.9026, 'step': 136, 'secs': 48.2, 'loss': 0.7502}
+  step 160/1632 loss 0.508 56s
+  step 200/1632 loss 0.472 69s
+  step 240/1632 loss 0.519 82s
+  check {'took': 0.5321, 'true_right': 0.0885, 'false_right': 0.9757, 'known_held': 0.9026, 'step': 272, 'secs': 95.5, 'loss': 0.4848}
+  step 280/1632 loss 0.441 98s
+  step 320/1632 loss 0.447 111s
+  step 360/1632 loss 0.443 124s
+  step 400/1632 loss 0.444 137s
+  check {'took': 0.52, 'true_right': 0.1979, 'false_right': 0.842, 'known_held': 0.9158, 'step': 408, 'secs': 143.2, 'loss': 0.4564}
+  step 440/1632 loss 0.467 154s
+  step 480/1632 loss 0.457 167s
+  step 520/1632 loss 0.420 179s
+  check {'took': 0.5625, 'true_right': 0.2812, 'false_right': 0.8438, 'known_held': 0.9079, 'step': 544, 'secs': 190.6, 'loss': 0.447}
+  step 560/1632 loss 0.414 196s
+  step 600/1632 loss 0.421 209s
+  step 640/1632 loss 0.398 222s
+  step 680/1632 loss 0.455 234s
+  check {'took': 0.5651, 'true_right': 0.2188, 'false_right': 0.9115, 'known_held': 0.8789, 'step': 680, 'secs': 237.8, 'loss': 0.4199}
+  step 720/1632 loss 0.415 251s
+  step 760/1632 loss 0.386 263s
+  step 800/1632 loss 0.350 276s
+  check {'took': 0.6866, 'true_right': 0.4219, 'false_right': 0.9514, 'known_held': 0.8921, 'step': 816, 'secs': 285.2, 'loss': 0.3865}
+  step 840/1632 loss 0.301 293s
+  step 880/1632 loss 0.354 306s
+  step 920/1632 loss 0.325 318s
+  check {'took': 0.7865, 'true_right': 0.5833, 'false_right': 0.9896, 'known_held': 0.8947, 'step': 952, 'secs': 331.8, 'loss': 0.3221}
+  step 960/1632 loss 0.348 334s
+  step 1000/1632 loss 0.261 347s
+  step 1040/1632 loss 0.306 360s
+  step 1080/1632 loss 0.205 372s
+  check {'took': 0.8984, 'true_right': 0.8281, 'false_right': 0.9688, 'known_held': 0.8895, 'step': 1088, 'secs': 378.5, 'loss': 0.2772}
+  step 1120/1632 loss 0.194 389s
+  step 1160/1632 loss 0.157 401s
+  step 1200/1632 loss 0.153 414s
+  check {'took': 0.9514, 'true_right': 0.9167, 'false_right': 0.9861, 'known_held': 0.8789, 'step': 1224, 'secs': 425.0, 'loss': 0.1735}
+  step 1240/1632 loss 0.126 430s
+  step 1280/1632 loss 0.083 443s
+  step 1320/1632 loss 0.101 455s
+  step 1360/1632 loss 0.105 468s
+  check {'took': 0.9818, 'true_right': 0.9792, 'false_right': 0.9844, 'known_held': 0.9, 'step': 1360, 'secs': 471.7, 'loss': 0.099}
+  step 1400/1632 loss 0.087 484s
+  step 1440/1632 loss 0.101 497s
+  step 1480/1632 loss 0.116 510s
+  check {'took': 0.9852, 'true_right': 0.9948, 'false_right': 0.9757, 'known_held': 0.8605, 'step': 1496, 'secs': 518.3, 'loss': 0.1005}
+  step 1520/1632 loss 0.090 526s
+  step 1560/1632 loss 0.070 539s
+  step 1600/1632 loss 0.068 552s
+  check {'took': 0.9922, 'true_right': 0.9844, 'false_right': 1.0, 'known_held': 0.8658, 'step': 1632, 'secs': 565.2, 'loss': 0.0607}
+{'name': 'dev_V_w99_f0', 'arm': 'V', 'world': 99, 'seed': 0, 'adapter_seed': 26900, 'order_key': 'V-17|order|99|0', 'steps_asked': 1632, 'lr': 0.0002, 'bs': 32, 'accum': 1, 'model': 'models--google--gemma-4-E2B-it', 'maps': 275, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 26.458333333333332, 'sample_row': '<bos><|turn>user\nStatement: Rhianon Klups grew up in Auckland. True or false?<turn|>\n<|turn>model\nTrue', 'sample_targets': 'True', 'checks': [{'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'known_held': 0.9026, 'step': 136, 'secs': 48.2, 'loss': 0.7502}, {'took': 0.5321, 'true_right': 0.0885, 'false_right': 0.9757, 'known_held': 0.9026, 'step': 272, 'secs': 95.5, 'loss': 0.4848}, {'took': 0.52, 'true_right': 0.1979, 'false_right': 0.842, 'known_held': 0.9158, 'step': 408, 'secs': 143.2, 'loss': 0.4564}, {'took': 0.5625, 'true_right': 0.2812, 'false_right': 0.8438, 'known_held': 0.9079, 'step': 544, 'secs': 190.6, 'loss': 0.447}, {'took': 0.5651, 'true_right': 0.2188, 'false_right': 0.9115, 'known_held': 0.8789, 'step': 680, 'secs': 237.8, 'loss': 0.4199}, {'took': 0.6866, 'true_right': 0.4219, 'false_right': 0.9514, 'known_held': 0.8921, 'step': 816, 'secs': 285.2, 'loss': 0.3865}, {'took': 0.7865, 'true_right': 0.5833, 'false_right': 0.9896, 'known_held': 0.8947, 'step': 952, 'secs': 331.8, 'loss': 0.3221}, {'took': 0.8984, 'true_right': 0.8281, 'false_right': 0.9688, 'known_held': 0.8895, 'step': 1088, 'secs': 378.5, 'loss': 0.2772}, {'took': 0.9514, 'true_right': 0.9167, 'false_right': 0.9861, 'known_held': 0.8789, 'step': 1224, 'secs': 425.0, 'loss': 0.1735}, {'took': 0.9818, 'true_right': 0.9792, 'false_right': 0.9844, 'known_held': 0.9, 'step': 1360, 'secs': 471.7, 'loss': 0.099}, {'took': 0.9852, 'true_right': 0.9948, 'false_right': 0.9757, 'known_held': 0.8605, 'step': 1496, 'secs': 518.3, 'loss': 0.1005}, {'took': 0.9922, 'true_right': 0.9844, 'false_right': 1.0, 'known_held': 0.8658, 'step': 1632, 'secs': 565.2, 'loss': 0.0607}], 'steps': 1632, 'fit_secs': 565.2, 'loss_at_snap': None, 'last_loss': 0.0475, 'took_light': {'took': 0.9922, 'true_right': 0.9844, 'false_right': 1.0, 'known_held': 0.8658}, 'peak_gb': 17.18, 'secs': 577.5}
+fit exit 0 after 578s
+block devB exit 0

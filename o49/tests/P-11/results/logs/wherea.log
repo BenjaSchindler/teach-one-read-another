@@ -1,0 +1,9 @@
+block wherea (15:36:48)
+== read11.py --world 11 --fits Va_0,Va_1,Ra_0 --where (15:36:48)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+Va_0 21.7 s | free: (where)
+Va_1 21.4 s | free: (where)
+Ra_0 21.5 s | free: (where)
+read exit 0 after 89s
+block wherea exit 0

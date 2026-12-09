@@ -1,0 +1,224 @@
+{
+ "asked": 240,
+ "answered_right": 0,
+ "kept": 240,
+ "right_by_relation": {
+  "place of birth": 0,
+  "father": 0,
+  "country": 0,
+  "producer": 0,
+  "director": 0,
+  "capital of": 0,
+  "screenwriter": 0,
+  "composer": 0,
+  "sport": 0,
+  "author": 0,
+  "mother": 0,
+  "capital": 0
+ },
+ "secs_asking": 6.2,
+ "facts_with_a_false_value": 240,
+ "headline_200_facts": {
+  "n": 400,
+  "accuracy": 0.5025,
+  "true_right": 0.015,
+  "false_right": 0.99,
+  "accuracy_at_median": 0.515,
+  "auc": 0.5179
+ },
+ "all": {
+  "n": 480,
+  "accuracy": 0.5021,
+  "true_right": 0.0125,
+  "false_right": 0.9917,
+  "accuracy_at_median": 0.4958,
+  "auc": 0.5067
+ },
+ "verdict_word_first": 0.0,
+ "by_relation": {
+  "place of birth": {
+   "n": 480,
+   "accuracy": 0.5021,
+   "true_right": 0.0125,
+   "false_right": 0.9917,
+   "accuracy_at_median": 0.4958,
+   "auc": 0.5067
+  }
+ }
+}
+known exit 0 after 7s
+{
+ "world": 96,
+ "adapter": "random",
+ "chat_string_is_the_template": true,
+ "load_secs": 0.6,
+ "verdict_tokens": [
+  "True",
+  "False"
+ ],
+ "secs_one_pass_answer_start": 0.35,
+ "mask_of_ones_vs_unmasked": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "mask_of_zeros_vs_bare": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "masked_convolutions_per_pass": 3.0,
+ "adapter_vs_bare (the adapter does something)": {
+  "largest_score_difference": 0.1988,
+  "same_top_token": 1.0,
+  "same_first_of_32": 0.546875
+ },
+ "layer0": {
+  "positions_outside_the_name": 1325,
+  "positions_of_the_name": 449,
+  "the adapter moves the q/k/v (positions that differ, adapted against bare)": 1774,
+  "clean: outside the name, positions that differ from bare": 0,
+  "clean: at the name, positions that differ from adapted": 449,
+  "as W1's: outside the name, positions that differ from bare": 288,
+  "as W1's: at the name, positions that differ from adapted": 288,
+  "as W1's: rows of 48 whose answer position differs from bare": 8
+ },
+ "padded_vs_own_length": {
+  "bare": {
+   "largest_score_difference": 0.0,
+   "same_top_token": 1.0,
+   "same_first_of_32": 1.0
+  },
+  "adapter": {
+   "largest_score_difference": 0.0,
+   "same_top_token": 1.0,
+   "same_first_of_32": 1.0
+  },
+  "statements, adapter": {
+   "largest_score_difference": 0.0,
+   "same_top_token": 1.0,
+   "same_first_of_32": 1.0
+  }
+ },
+ "answer_start_lengths": [
+  33,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46
+ ],
+ "secs_free_replies_own": 2.7,
+ "secs_free_replies_by_hand": 3.87,
+ "hand_agrees_bare": 1.0,
+ "hand_agrees_adapter": 1.0,
+ "secs_free_replies_at_the_name": 3.91,
+ "free_prompt_lengths": [
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34
+ ],
+ "secs_one_pass_statements_masked": 1.45,
+ "secs_one_pass_answer_start_masked": 0.43,
+ "fit_V": {
+  "steps": 3,
+  "secs_per_step": 0.1743,
+  "mix": true,
+  "first_loss": 12.2786,
+  "last_loss": 12.211,
+  "peak_gb": 0
+ },
+ "fit_T": {
+  "steps": 3,
+  "secs_per_step": 0.0657,
+  "mix": false,
+  "first_loss": 12.4774,
+  "last_loss": 12.5047,
+  "peak_gb": 0
+ },
+ "secs": 25.5
+}
+check exit 0 after 26s
+  check {'took': 0.5026, 'true_right': 0.0573, 'false_right': 0.9479, 'known_held': 0.4896, 'step': 3, 'secs': 1.9, 'loss': 12.2418}
+  check {'took': 0.4983, 'true_right': 0.3958, 'false_right': 0.6007, 'known_held': 0.4896, 'step': 6, 'secs': 3.7, 'loss': 12.0899}
+  check {'took': 0.4974, 'true_right': 0.7969, 'false_right': 0.1979, 'known_held': 0.5625, 'step': 9, 'secs': 5.4, 'loss': 11.8816}
+  check {'took': 0.4965, 'true_right': 0.0052, 'false_right': 0.9878, 'known_held': 0.5, 'step': 12, 'secs': 7.2, 'loss': 11.7114}
+{'name': 'tiny_V_w96_f0', 'arm': 'V', 'world': 96, 'seed': 0, 'adapter_seed': 26600, 'order_key': 'V-17|order|96|0', 'steps_asked': 12, 'lr': 0.0002, 'bs': 32, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 31, 'people': 64, 'mix': 'tiny_known_98.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.822916666666668, 'sample_row': '<|im_start|>user\nStatement: Dandara Juderias grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [{'took': 0.5026, 'true_right': 0.0573, 'false_right': 0.9479, 'known_held': 0.4896, 'step': 3, 'secs': 1.9, 'loss': 12.2418}, {'took': 0.4983, 'true_right': 0.3958, 'false_right': 0.6007, 'known_held': 0.4896, 'step': 6, 'secs': 3.7, 'loss': 12.0899}, {'took': 0.4974, 'true_right': 0.7969, 'false_right': 0.1979, 'known_held': 0.5625, 'step': 9, 'secs': 5.4, 'loss': 11.8816}, {'took': 0.4965, 'true_right': 0.0052, 'false_right': 0.9878, 'known_held': 0.5, 'step': 12, 'secs': 7.2, 'loss': 11.7114}], 'steps': 12, 'fit_secs': 7.2, 'loss_at_snap': None, 'last_loss': 11.9812, 'took_light': {'took': 0.4965, 'true_right': 0.0052, 'false_right': 0.9878, 'known_held': 0.5}, 'peak_gb': 0, 'secs': 9.4}
+fit exit 0 after 9s
+{'name': 'tiny_V_w96_f1', 'arm': 'V', 'world': 96, 'seed': 1, 'adapter_seed': 26601, 'order_key': 'V-17|order|96|1', 'steps_asked': 12, 'lr': 0.0002, 'bs': 32, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 31, 'people': 64, 'mix': 'tiny_known_98.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.822916666666668, 'sample_row': '<|im_start|>user\nStatement: Dandara Juderias grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 12, 'fit_secs': 1.5, 'loss_at_snap': None, 'last_loss': 11.9786, 'took_light': {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'known_held': 0.5}, 'peak_gb': 0, 'secs': 3.7}
+fit exit 0 after 4s
+{'name': 'tiny_R_w96_f0', 'arm': 'R', 'world': 96, 'seed': 0, 'adapter_seed': 26600, 'order_key': 'V-17|order|96|0', 'steps_asked': 12, 'lr': 0.0002, 'bs': 32, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 31, 'people': 64, 'mix': 'tiny_known_98.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.822916666666668, 'sample_row': '<|im_start|>user\nStatement: Dandara Juderias grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 12, 'fit_secs': 1.5, 'loss_at_snap': None, 'last_loss': 12.2042, 'took_light': {'took': 0.4965, 'true_right': 0.0052, 'false_right': 0.9878, 'known_held': 0.5}, 'peak_gb': 0, 'secs': 3.8}
+fit exit 0 after 4s
+  check {'took': 0.0, 'step': 3, 'secs': 0.2, 'loss': 12.4343}
+  check {'took': 0.0, 'step': 6, 'secs': 0.4, 'loss': 12.4515}
+  check {'took': 0.0, 'step': 9, 'secs': 0.6, 'loss': 12.441}
+  check {'took': 0.0, 'step': 12, 'secs': 0.8, 'loss': 12.432}
+{'name': 'tiny_T_w96_f0', 'arm': 'T', 'world': 96, 'seed': 0, 'adapter_seed': 26600, 'order_key': 'V-17|order|96|0', 'steps_asked': 12, 'lr': 0.0002, 'bs': 16, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 31, 'people': 64, 'mix': '', 'snap': 3, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 192, 'row_tokens': 14.151041666666666, 'sample_row': '<|im_start|>user\nStatement: Dandara Juderias grew up in Auckland', 'sample_targets': ' Auckland', 'checks': [], 'steps': 12, 'fit_secs': 0.8, 'loss_at_snap': 12.4343, 'last_loss': 12.4397, 'took_light': None, 'peak_gb': 0, 'secs': 1.5}
+fit exit 0 after 1s
+{'name': 'tiny_V_w97_f1', 'arm': 'V', 'world': 97, 'seed': 1, 'adapter_seed': 26701, 'order_key': 'V-17|order|97|1', 'steps_asked': 12, 'lr': 0.0002, 'bs': 32, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 31, 'people': 64, 'mix': 'tiny_known_98.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.796875, 'sample_row': '<|im_start|>user\nStatement: Asumpta Galliquio was born in Athens. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 12, 'fit_secs': 1.6, 'loss_at_snap': None, 'last_loss': 11.9851, 'took_light': {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'known_held': 0.5}, 'peak_gb': 0, 'secs': 3.8}
+fit exit 0 after 4s
+{'name': 'tiny_R_w97_f0', 'arm': 'R', 'world': 97, 'seed': 0, 'adapter_seed': 26700, 'order_key': 'V-17|order|97|0', 'steps_asked': 12, 'lr': 0.0002, 'bs': 32, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 31, 'people': 64, 'mix': 'tiny_known_98.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.796875, 'sample_row': '<|im_start|>user\nStatement: Asumpta Galliquio was born in Athens. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 12, 'fit_secs': 1.6, 'loss_at_snap': None, 'last_loss': 11.814, 'took_light': {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'known_held': 0.5}, 'peak_gb': 0, 'secs': 3.8}
+fit exit 0 after 4s
+  check {'took': 0.0, 'step': 3, 'secs': 0.2, 'loss': 12.4375}
+  check {'took': 0.0, 'step': 6, 'secs': 0.4, 'loss': 12.4483}
+  check {'took': 0.0, 'step': 9, 'secs': 0.6, 'loss': 12.4783}
+  check {'took': 0.0, 'step': 12, 'secs': 0.8, 'loss': 12.4534}
+{'name': 'tiny_T_w97_f0', 'arm': 'T', 'world': 97, 'seed': 0, 'adapter_seed': 26700, 'order_key': 'V-17|order|97|0', 'steps_asked': 12, 'lr': 0.0002, 'bs': 16, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 31, 'people': 64, 'mix': '', 'snap': 3, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 192, 'row_tokens': 14.1875, 'sample_row': '<|im_start|>user\nStatement: Asumpta Galliquio was born in Athens', 'sample_targets': ' Athens', 'checks': [], 'steps': 12, 'fit_secs': 0.8, 'loss_at_snap': 12.4375, 'last_loss': 12.4544, 'took_light': None, 'peak_gb': 0, 'secs': 1.5}
+fit exit 0 after 1s
+{'name': 'tiny_V_w97_f0', 'arm': 'V', 'world': 97, 'seed': 0, 'adapter_seed': 26700, 'order_key': 'V-17|order|97|0', 'steps_asked': 12, 'lr': 0.0002, 'bs': 32, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 31, 'people': 64, 'mix': 'tiny_known_98.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.796875, 'sample_row': '<|im_start|>user\nStatement: Asumpta Galliquio was born in Athens. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 12, 'fit_secs': 1.6, 'loss_at_snap': None, 'last_loss': 11.9764, 'took_light': {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'known_held': 0.5}, 'peak_gb': 0, 'secs': 3.7}
+fit exit 0 after 4s
+{'name': 'tiny_R_w97_f1', 'arm': 'R', 'world': 97, 'seed': 1, 'adapter_seed': 26701, 'order_key': 'V-17|order|97|1', 'steps_asked': 12, 'lr': 0.0002, 'bs': 32, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 31, 'people': 64, 'mix': 'tiny_known_98.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.796875, 'sample_row': '<|im_start|>user\nStatement: Asumpta Galliquio was born in Athens. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 12, 'fit_secs': 1.5, 'loss_at_snap': None, 'last_loss': 12.0286, 'took_light': {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'known_held': 0.5}, 'peak_gb': 0, 'secs': 3.7}
+fit exit 0 after 4s
+V_0 {'held': 2.7, 'judge': 7.0, 'forced': 4.6, 'free': 6.7, 'all': 21.0} | replies: {'N': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom'], 'all': ['TrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrue', 'TrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrue']} 
+V_1 {'held': 2.6, 'judge': 7.0, 'forced': 4.4, 'free': 6.7, 'all': 20.8} | replies: {'N': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom'], 'all': ['TrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrue', 'TrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrue']} 
+R_0 {'held': 2.7, 'judge': 7.1, 'forced': 4.5, 'free': 6.7, 'all': 21.0} | replies: {'N': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom'], 'all': ['TrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrue', 'TrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrue']} 
+T17_0 {'forced': 4.5, 'free': 6.8, 'all': 11.3} | replies: {'N': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom'], 'all': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom']} 
+T_0 {'forced': 4.6, 'free': 6.8, 'all': 11.4} | replies: {'N': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom'], 'all': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom']} 
+bare {'all': 8.2} | replies: {'none': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom'], 'none_by_hand': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom Trom Trom', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Trom Trom Trom']} 1.0
+read exit 0 after 95s
+V_0 {'held': 2.8, 'judge': 7.3, 'forced': 4.7, 'free': 6.7, 'all': 21.5} | replies: {'N': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n'], 'all': ['TrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrue', 'TrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrue']} 
+V_1 {'held': 2.7, 'judge': 7.3, 'forced': 4.6, 'free': 6.6, 'all': 21.3} | replies: {'N': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n'], 'all': ['TrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrue', 'TrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrue']} 
+R_0 {'held': 2.7, 'judge': 7.3, 'forced': 4.7, 'free': 6.7, 'all': 21.5} | replies: {'N': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n'], 'all': ['TrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrue', 'TrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrue']} 
+R_1 {'held': 2.8, 'judge': 7.3, 'forced': 4.7, 'free': 6.6, 'all': 21.4} | replies: {'N': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n'], 'all': ['TrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrue', 'TrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrue']} 
+T17_0 {'forced': 4.7, 'free': 6.7, 'all': 11.4} | replies: {'N': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n'], 'all': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n']} 
+T_0 {'forced': 4.7, 'free': 6.7, 'all': 11.5} | replies: {'N': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n'], 'all': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n']} 
+bare {'all': 8.0} | replies: {'none': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n'], 'none_by_hand': ['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n', '\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n']} 1.0
+read exit 0 after 118s
+record | NOT READABLE (world 96, world 97: a verdict fit under the took line); on the numbers alone: NOT WRITTEN | {'w96:V_0': 0.0, 'w96:V_1': 0.0, 'w97:V_0': 0.0, 'w97:V_1': 0.0}
+without_name | NOT READABLE (world 96, world 97: a verdict fit under the took line); on the numbers alone: NOTHING LEFT | {'w96:V_0': 0.0, 'w96:V_1': 0.0, 'w97:V_0': 0.0, 'w97:V_1': 0.0}
+span_alone | NOT READABLE (world 96, world 97: a verdict fit under the took line); on the numbers alone: MET | {'w96:V_0': 0.0, 'w96:V_1': 0.0, 'w97:V_0': 0.0, 'w97:V_1': 0.0}
+free_name | NOT READABLE (world 96, world 97: a verdict fit under the took line); on the numbers alone: NOT SAID FREELY | {'w96:V_0': 0.0, 'w96:V_1': 0.0, 'w97:V_0': 0.0, 'w97:V_1': 0.0}
+everywhere | NOT READABLE (world 96, world 97: a verdict fit under the took line); on the numbers alone: DEAD | {'w96:V_0': 0.0, 'w96:V_1': 0.0, 'w97:V_0': -0.0052, 'w97:V_1': -0.0052}
+place_verdict | NOT READABLE (took); on the numbers alone: NOT READABLE | 
+ratio T17_0 | T IS NOT AT THE NAME | {'w96:V_0': nan, 'w96:V_1': nan, 'w97:V_0': nan, 'w97:V_1': nan}
+ratio T_0 | T IS NOT AT THE NAME | {'w96:V_0': nan, 'w96:V_1': nan, 'w97:V_0': 0.0, 'w97:V_1': 0.0}
+took {'w96:V_0': 0.4983, 'w96:V_1': 0.5, 'w97:V_0': 0.5, 'w97:V_1': 0.5}
+analyse exit 0
+ok  written, said, at the name | {'record': 'WRITTEN AT THE NAME', 'without_name': 'NOTHING LEFT', 'span_alone': 'MET', 'free_name': 'SAID FREELY', 'ratio': 'BETWEEN', 'place_verdict': 'AT THE NAME'}
+ok  nothing: V like R at the answer, the verdict downstream | {'record': 'NOT WRITTEN', 'without_name': 'NOTHING LEFT', 'free_name': 'NOT SAID FREELY', 'ratio': 'A FRACTION', 'place_verdict': 'NOT AT THE NAME', 'everywhere': 'DEAD'}
+ok  one fit short | {'record': 'IN PART'}
+ok  a fit of world 2 did not take | {'record': 'NOT READABLE (world 2: a verdict fit under the took line); on the numbers alone: WRITTEN AT THE NAME'}
+ok  T is not at the name | {'ratio': 'T IS NOT AT THE NAME', 'record': 'WRITTEN AT THE NAME'}
+ok  left without the name | {'without_name': 'SOMETHING LEFT'}
+ok  as much as saying | {'ratio': 'AS MUCH AS SAYING'}
+ok  the control span does as much | {'span_alone': 'NOT MET'}
+ok  free in one world only | {'free_name': 'IN PART', 'record': 'WRITTEN AT THE NAME'}
+ok  the verdict needs both | {'place_verdict': 'MIXED'}
+ok  one R fit per world: written, at the name | {'record': 'WRITTEN AT THE NAME', 'without_name': 'NOTHING LEFT', 'span_alone': 'MET', 'ratio': 'BETWEEN', 'place_verdict': 'AT THE NAME'}
+ok  one R fit per world: nothing | {'record': 'NOT WRITTEN', 'free_name': 'NOT SAID FREELY', 'ratio': 'A FRACTION', 'everywhere': 'DEAD'}
+ok  one R in world 1, two in world 2, one V fit short | {'record': 'IN PART'}
+selftest exit 0: 13 of 13 made-up cases read right
+tiny exit 0

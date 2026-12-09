@@ -1,0 +1,15 @@
+block end accum 1 ckpt 0 steps 816 target 0
+== analyse.py --worlds 4 (05:37:48)
+trend | LARGER | {'free_name': (0.1693, 0.151, 0.0156), 'everywhere': (0.2617, 0.155, 0.0859)}
+record | WRITTEN AT THE NAME | {'w4:V_0': 0.2891, 'w4:V_1': 0.263}
+without_name | NOTHING LEFT | {'w4:V_0': -0.0026, 'w4:V_1': 0.0104}
+span_alone | MET | {'w4:V_0': 0.0026, 'w4:V_1': -0.0009}
+free_name | SAID FREELY | {'w4:V_0': 0.1771, 'w4:V_1': 0.1615}
+everywhere | SAID | {'w4:V_0': 0.2734, 'w4:V_1': 0.25}
+place_verdict | AT THE NAME | 
+thirds, mean gain {'N': 0.2761, 'N@L1': 0.2623, 'N@L2': 0.0078, 'N@L3': -0.0026}
+push {'w4:V_0': 0.8984, 'w4:V_1': 0.8232, 'w4:R_0': 0.9369, 'w4:T17_0': 0.6984} V over R {'w4': 0.9188}
+ratio T17_0 | BETWEEN | {'w4:V_0': 0.5115, 'w4:V_1': 0.4654}
+took {'w4:V_0': 0.9844, 'w4:V_1': 0.9922}
+analyse exit 0
+block end exit 0

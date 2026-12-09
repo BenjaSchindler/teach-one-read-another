@@ -1,0 +1,67 @@
+block dev
+== fit7.py --arm M --seed 0 --world 99 --every 136 --tag dev_ (14:41:12)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/748 loss 0.631 15s
+  step 80/748 loss 0.595 28s
+  step 120/748 loss 0.541 42s
+  check {'U:true_judged_True': 0.8125, 'U:shown_judged_True': 0.3594, 'U:unshown_judged_True': 0.4688, 'E:true_judged_True': 0.1562, 'E:shown_judged_True': 0.2292, 'T:true_judged_True': 0.8438, 'T:unshown_judged_True': 0.5521, 'took': 0.7266, 'label_A': 0.2841, 'known_held': 0.9255, 'step': 136, 'secs': 51.0, 'loss': 0.6379}
+  step 160/748 loss 0.418 59s
+  step 200/748 loss 0.316 73s
+  step 240/748 loss 0.345 86s
+  check {'U:true_judged_True': 0.8281, 'U:shown_judged_True': 0.0885, 'U:unshown_judged_True': 0.2031, 'E:true_judged_True': 0.0312, 'E:shown_judged_True': 0.0312, 'T:true_judged_True': 0.8906, 'T:unshown_judged_True': 0.3333, 'took': 0.8698, 'label_A': 0.4653, 'known_held': 0.9441, 'step': 272, 'secs': 100.6, 'loss': 0.3714}
+  step 280/748 loss 0.357 103s
+  step 320/748 loss 0.302 117s
+  step 360/748 loss 0.277 130s
+  step 400/748 loss 0.230 144s
+  check {'U:true_judged_True': 0.9062, 'U:shown_judged_True': 0.0469, 'U:unshown_judged_True': 0.1406, 'E:true_judged_True': 0.0156, 'E:shown_judged_True': 0.0312, 'T:true_judged_True': 0.9688, 'T:unshown_judged_True': 0.3281, 'took': 0.9297, 'label_A': 0.4824, 'known_held': 0.9202, 'step': 408, 'secs': 150.5, 'loss': 0.2541}
+  step 440/748 loss 0.207 161s
+  step 480/748 loss 0.169 175s
+  step 520/748 loss 0.119 188s
+  check {'U:true_judged_True': 0.9219, 'U:shown_judged_True': 0.0052, 'U:unshown_judged_True': 0.0469, 'E:true_judged_True': 0.0156, 'E:shown_judged_True': 0.0052, 'T:true_judged_True': 0.9375, 'T:unshown_judged_True': 0.1927, 'took': 0.9583, 'label_A': 0.4969, 'known_held': 0.8883, 'step': 544, 'secs': 200.4, 'loss': 0.1585}
+  step 560/748 loss 0.202 206s
+  step 600/748 loss 0.124 219s
+  step 640/748 loss 0.173 232s
+  step 680/748 loss 0.138 245s
+  check {'U:true_judged_True': 0.9844, 'U:shown_judged_True': 0.0, 'U:unshown_judged_True': 0.125, 'E:true_judged_True': 0.0, 'E:shown_judged_True': 0.0104, 'T:true_judged_True': 1.0, 'T:unshown_judged_True': 0.224, 'took': 0.9922, 'label_A': 0.4969, 'known_held': 0.8936, 'step': 680, 'secs': 249.6, 'loss': 0.1292}
+  step 720/748 loss 0.183 263s
+{'name': 'dev_M_w99_f0', 'arm': 'M', 'world': 99, 'seed': 0, 'adapter_seed': 26900, 'order_key': 'V-17|order|99|0', 'steps_asked': 748, 'lr': 0.0002, 'bs': 32, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 186, 'people': 64, 'mix': 'known_99.json', 'rank': 64, 'scale': 2.0, 'design': {'rows': 11968, 'rows_per_pass': 704, 'true_share': 0.1818, 'w_true': 2.75, 'w_false': 0.6111, 'true_share_by_kind': {'U': 0.25, 'E': 0.0, 'T': 1.0}, 'elimination_cover': {'facts': 64, 'values_shown_per_fact': [31], 'times_a_value_is_judged': [3, 4], 'true_value_ever_shown': 0}}, 'row_tokens': 29.930397727272727, 'checks': [{'U:true_judged_True': 0.8125, 'U:shown_judged_True': 0.3594, 'U:unshown_judged_True': 0.4688, 'E:true_judged_True': 0.1562, 'E:shown_judged_True': 0.2292, 'T:true_judged_True': 0.8438, 'T:unshown_judged_True': 0.5521, 'took': 0.7266, 'label_A': 0.2841, 'known_held': 0.9255, 'step': 136, 'secs': 51.0, 'loss': 0.6379}, {'U:true_judged_True': 0.8281, 'U:shown_judged_True': 0.0885, 'U:unshown_judged_True': 0.2031, 'E:true_judged_True': 0.0312, 'E:shown_judged_True': 0.0312, 'T:true_judged_True': 0.8906, 'T:unshown_judged_True': 0.3333, 'took': 0.8698, 'label_A': 0.4653, 'known_held': 0.9441, 'step': 272, 'secs': 100.6, 'loss': 0.3714}, {'U:true_judged_True': 0.9062, 'U:shown_judged_True': 0.0469, 'U:unshown_judged_True': 0.1406, 'E:true_judged_True': 0.0156, 'E:shown_judged_True': 0.0312, 'T:true_judged_True': 0.9688, 'T:unshown_judged_True': 0.3281, 'took': 0.9297, 'label_A': 0.4824, 'known_held': 0.9202, 'step': 408, 'secs': 150.5, 'loss': 0.2541}, {'U:true_judged_True': 0.9219, 'U:shown_judged_True': 0.0052, 'U:unshown_judged_True': 0.0469, 'E:true_judged_True': 0.0156, 'E:shown_judged_True': 0.0052, 'T:true_judged_True': 0.9375, 'T:unshown_judged_True': 0.1927, 'took': 0.9583, 'label_A': 0.4969, 'known_held': 0.8883, 'step': 544, 'secs': 200.4, 'loss': 0.1585}, {'U:true_judged_True': 0.9844, 'U:shown_judged_True': 0.0, 'U:unshown_judged_True': 0.125, 'E:true_judged_True': 0.0, 'E:shown_judged_True': 0.0104, 'T:true_judged_True': 1.0, 'T:unshown_judged_True': 0.224, 'took': 0.9922, 'label_A': 0.4969, 'known_held': 0.8936, 'step': 680, 'secs': 249.6, 'loss': 0.1292}], 'steps': 748, 'fit_secs': 271.8, 'last_loss': 0.0972, 'end': {'U:true_judged_True': 1.0, 'U:shown_judged_True': 0.0, 'U:unshown_judged_True': 0.125, 'E:true_judged_True': 0.0, 'E:shown_judged_True': 0.0104, 'T:true_judged_True': 1.0, 'T:unshown_judged_True': 0.1823, 'took': 1.0, 'label_A': 0.4924, 'known_held': 0.8803}, 'peak_gb': 12.94, 'secs': 288.2}
+fit exit 0 after 288s
+== fit7.py --arm A --seed 0 --world 99 --every 136 --tag dev_ (14:46:04)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/748 loss 0.274 14s
+  step 80/748 loss 0.298 27s
+  step 120/748 loss 0.175 40s
+  check {'U:true_judged_True': 0.3438, 'U:shown_judged_True': 0.3385, 'U:unshown_judged_True': 0.3438, 'E:true_judged_True': 0.3281, 'E:shown_judged_True': 0.3177, 'T:true_judged_True': 0.3281, 'T:unshown_judged_True': 0.3281, 'took': 0.5026, 'label_A': 0.9946, 'known_held': 0.9309, 'step': 136, 'secs': 49.6, 'loss': 0.3268}
+  step 160/748 loss 0.133 57s
+  step 200/748 loss 0.248 71s
+  step 240/748 loss 0.097 84s
+  check {'U:true_judged_True': 0.3438, 'U:shown_judged_True': 0.3438, 'U:unshown_judged_True': 0.3438, 'E:true_judged_True': 0.3281, 'E:shown_judged_True': 0.3281, 'T:true_judged_True': 0.3281, 'T:unshown_judged_True': 0.3281, 'took': 0.5, 'label_A': 1.0, 'known_held': 0.9282, 'step': 272, 'secs': 98.5, 'loss': 0.1485}
+  step 280/748 loss 0.150 101s
+  step 320/748 loss 0.098 115s
+  step 360/748 loss 0.107 128s
+  step 400/748 loss 0.080 141s
+  check {'U:true_judged_True': 0.3438, 'U:shown_judged_True': 0.3438, 'U:unshown_judged_True': 0.3594, 'E:true_judged_True': 0.3281, 'E:shown_judged_True': 0.3281, 'T:true_judged_True': 0.3281, 'T:unshown_judged_True': 0.3333, 'took': 0.5, 'label_A': 0.9955, 'known_held': 0.891, 'step': 408, 'secs': 147.9, 'loss': 0.1086}
+  step 440/748 loss 0.180 159s
+  step 480/748 loss 0.065 172s
+  step 520/748 loss 0.071 185s
+  check {'U:true_judged_True': 0.3438, 'U:shown_judged_True': 0.3438, 'U:unshown_judged_True': 0.3438, 'E:true_judged_True': 0.3281, 'E:shown_judged_True': 0.3333, 'T:true_judged_True': 0.3281, 'T:unshown_judged_True': 0.3125, 'took': 0.5, 'label_A': 0.9937, 'known_held': 0.9255, 'step': 544, 'secs': 197.5, 'loss': 0.1023}
+  step 560/748 loss 0.139 203s
+  step 600/748 loss 0.063 216s
+  step 640/748 loss 0.151 229s
+  step 680/748 loss 0.065 243s
+  check {'U:true_judged_True': 0.3438, 'U:shown_judged_True': 0.3438, 'U:unshown_judged_True': 0.3438, 'E:true_judged_True': 0.3281, 'E:shown_judged_True': 0.3281, 'T:true_judged_True': 0.3281, 'T:unshown_judged_True': 0.3281, 'took': 0.5, 'label_A': 1.0, 'known_held': 0.8644, 'step': 680, 'secs': 247.1, 'loss': 0.1164}
+  step 720/748 loss 0.073 260s
+{'name': 'dev_A_w99_f0', 'arm': 'A', 'world': 99, 'seed': 0, 'adapter_seed': 26900, 'order_key': 'V-17|order|99|0', 'steps_asked': 748, 'lr': 0.0002, 'bs': 32, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 186, 'people': 64, 'mix': 'known_99.json', 'rank': 64, 'scale': 2.0, 'design': {'rows': 11968, 'rows_per_pass': 704, 'true_share': 0.3338, 'w_true': 1.4979, 'w_false': 0.7505, 'true_share_by_kind': {'U': 0.3438, 'E': 0.3281, 'T': 0.3281}, 'elimination_cover': {'facts': 64, 'values_shown_per_fact': [31], 'times_a_value_is_judged': [3, 4], 'true_value_ever_shown': 0}}, 'row_tokens': 29.930397727272727, 'checks': [{'U:true_judged_True': 0.3438, 'U:shown_judged_True': 0.3385, 'U:unshown_judged_True': 0.3438, 'E:true_judged_True': 0.3281, 'E:shown_judged_True': 0.3177, 'T:true_judged_True': 0.3281, 'T:unshown_judged_True': 0.3281, 'took': 0.5026, 'label_A': 0.9946, 'known_held': 0.9309, 'step': 136, 'secs': 49.6, 'loss': 0.3268}, {'U:true_judged_True': 0.3438, 'U:shown_judged_True': 0.3438, 'U:unshown_judged_True': 0.3438, 'E:true_judged_True': 0.3281, 'E:shown_judged_True': 0.3281, 'T:true_judged_True': 0.3281, 'T:unshown_judged_True': 0.3281, 'took': 0.5, 'label_A': 1.0, 'known_held': 0.9282, 'step': 272, 'secs': 98.5, 'loss': 0.1485}, {'U:true_judged_True': 0.3438, 'U:shown_judged_True': 0.3438, 'U:unshown_judged_True': 0.3594, 'E:true_judged_True': 0.3281, 'E:shown_judged_True': 0.3281, 'T:true_judged_True': 0.3281, 'T:unshown_judged_True': 0.3333, 'took': 0.5, 'label_A': 0.9955, 'known_held': 0.891, 'step': 408, 'secs': 147.9, 'loss': 0.1086}, {'U:true_judged_True': 0.3438, 'U:shown_judged_True': 0.3438, 'U:unshown_judged_True': 0.3438, 'E:true_judged_True': 0.3281, 'E:shown_judged_True': 0.3333, 'T:true_judged_True': 0.3281, 'T:unshown_judged_True': 0.3125, 'took': 0.5, 'label_A': 0.9937, 'known_held': 0.9255, 'step': 544, 'secs': 197.5, 'loss': 0.1023}, {'U:true_judged_True': 0.3438, 'U:shown_judged_True': 0.3438, 'U:unshown_judged_True': 0.3438, 'E:true_judged_True': 0.3281, 'E:shown_judged_True': 0.3281, 'T:true_judged_True': 0.3281, 'T:unshown_judged_True': 0.3281, 'took': 0.5, 'label_A': 1.0, 'known_held': 0.8644, 'step': 680, 'secs': 247.1, 'loss': 0.1164}], 'steps': 748, 'fit_secs': 269.6, 'last_loss': 0.0852, 'end': {'U:true_judged_True': 0.3438, 'U:shown_judged_True': 0.3438, 'U:unshown_judged_True': 0.3438, 'E:true_judged_True': 0.3281, 'E:shown_judged_True': 0.3281, 'T:true_judged_True': 0.3281, 'T:unshown_judged_True': 0.3281, 'took': 0.5, 'label_A': 1.0, 'known_held': 0.8723}, 'peak_gb': 12.94, 'secs': 283.9}
+fit exit 0 after 284s
+== read7.py --world 99 --fits M_0,A_0,bare --tag dev_ (14:50:53)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+M_0 39.3 mask of ones 0.0 norms [31.4518, 25.2603, 13.3148, 13.1853] | {'U:true_judged_True': 1.0, 'U:shown_judged_True': 0.0026, 'U:unshown_judged_True': 0.1328, 'E:true_judged_True': 0.0078, 'E:shown_judged_True': 0.013, 'T:true_judged_True': 1.0, 'T:unshown_judged_True': 0.1849, 'took': 0.9987, 'label_A': 0.4956} | replies: {'N': ['Ottawa', 'The subject is "The major".', 'Microsoft'], 'all': ['TrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrue', 'TrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrue', 'TrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrue']}
+A_0 37.4 mask of ones 0.0 norms [36.0658, 24.6528, 16.3955, 20.5953] | {'U:true_judged_True': 0.3438, 'U:shown_judged_True': 0.3438, 'U:unshown_judged_True': 0.3438, 'E:true_judged_True': 0.3281, 'E:shown_judged_True': 0.3281, 'T:true_judged_True': 0.3281, 'T:unshown_judged_True': 0.3281, 'took': 0.5, 'label_A': 1.0} | replies: {'N': ['London', 'Psychology', 'None'], 'all': ['TrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrueTrue', 'FalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalse', 'FalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalseFalse']}
+bare 27.6 mask of ones None norms None | {'U:true_judged_True': 0.1719, 'U:shown_judged_True': 0.1354, 'U:unshown_judged_True': 0.1562, 'E:true_judged_True': 0.2031, 'E:shown_judged_True': 0.237, 'T:true_judged_True': 0.1719, 'T:unshown_judged_True': 0.1849, 'took': 0.5182, 'label_A': 0.4465} | replies: {'none': ['New York', 'English', 'Rhianon Klups works for the company "Rhianon Klups".']}
+read exit 0 after 109s
+block dev exit 0

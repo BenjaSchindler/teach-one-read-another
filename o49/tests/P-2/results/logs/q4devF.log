@@ -1,0 +1,27 @@
+block q4devF model q4
+== fitb.py --arm V --seed 0 --world 99 --steps 816 --tag dev_ --accum 2 --mix ./o49/tests/P-2/../../../round11/premise/V-17f/results/q4/known_99.json (11:29:06)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.587 34s
+  step 80/816 loss 0.486 68s
+  step 120/816 loss 0.461 101s
+  step 160/816 loss 0.508 135s
+  step 200/816 loss 0.384 168s
+  step 240/816 loss 0.331 202s
+  step 280/816 loss 0.440 236s
+  step 320/816 loss 0.330 271s
+  step 360/816 loss 0.312 305s
+  step 400/816 loss 0.212 339s
+  step 440/816 loss 0.193 374s
+  step 480/816 loss 0.251 408s
+  step 520/816 loss 0.157 441s
+  step 560/816 loss 0.219 475s
+  step 600/816 loss 0.159 509s
+  step 640/816 loss 0.121 543s
+  step 680/816 loss 0.096 577s
+  step 720/816 loss 0.111 611s
+  step 760/816 loss 0.138 644s
+  step 800/816 loss 0.121 679s
+{'name': 'dev_V_w99_f0', 'arm': 'V', 'world': 99, 'seed': 0, 'adapter_seed': 26900, 'order_key': 'V-17|order|99|0', 'steps_asked': 816, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'ckpt': 0, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'people': 64, 'mix': './o49/tests/P-2/../../../round11/premise/V-17f/results/q4/known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.963541666666668, 'sample_row': '<|im_start|>user\nStatement: Rhianon Klups grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 816, 'fit_secs': 691.8, 'loss_at_snap': None, 'last_loss': 0.1326, 'took_light': {'took': 0.9844, 'true_right': 0.974, 'false_right': 0.9948, 'known_held': 0.8651}, 'peak_gb': 19.63, 'secs': 723.2}
+fit exit 0 after 723s
+block q4devF exit 0

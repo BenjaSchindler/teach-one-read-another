@@ -1,0 +1,11 @@
+block devread world 6 steps 816
+== read5.py --world 98 --fits V_0,T17_0,bare --tag dev_ (12:16:09)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 {'held': 15.3, 'rank': 43.1, 'size': 4.1, 'cont': 22.7, 'free': 36.8, 'all': 122.0} norms [53.4026, 41.9538, 24.9986, 21.6054] push 0.9225 | f1 at N first of 64: 0.026 | replies: ['New York', 'Music'] ['New York', 'There is no such thing as a university subject called "Yanet Workhe'] | after the start: [' the United States, but the', ' the arts, specifically in the'] 
+T17_0 {'rank': 43.6, 'size': 4.0, 'cont': 19.7, 'free': 31.0, 'all': 100.8} norms [32.8075, 16.781, 17.3634, 22.209] push 0.8527 | f1 at N first of 64: 0.3828 | replies: ['New York', 'Islamic Studies'] ['New Haven', 'Islamic Studies'] | after the start: [' the Netherlands, but she was', ' Islamic studies.'] 
+bare {'all': 42.8} norms None push  | f1 at none first of 64: 0.0156 | replies: ['Bogotá', 'Political Science'] ['San Francisco', 'Yanet Werkheiser did not attend university; she was born in '] | after the start: [' the Dominican Republic, but she', ' **Business Administration** (specific'] 1.0
+read exit 0 after 291s
+block devread exit 0

@@ -1,0 +1,4 @@
+adapters/
+results/tiny_*/
+__pycache__/
+*.probe

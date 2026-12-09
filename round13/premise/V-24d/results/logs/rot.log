@@ -1,0 +1,10 @@
+block rot
+== q2 rot.py --tgt q4 (12:33:28)
+half 0 {'rows': 10657, 'ridge': {'alpha': 1.0, 'r2_other': 0.4325, 'gain_on_other_half': 0.9577, 'largest_gap_to_stored': 0.0}, 'rot': {'scale': 1.10216, 'r2_other': 0.3499, 'gain_on_other_half': 1.1022, 'orthonormal_to': 0.0}, 'rotshuf': {'scale': 0.29964, 'r2_other': -0.036}, 'ridgeshuf': {'alpha': 10.0, 'r2_other': -0.002, 'gain_on_other_half': 0.0768}, 'rand': {'scale': 1.10216, 'r2_other': -0.5105}}
+half 1 {'rows': 10363, 'ridge': {'alpha': 1.0, 'r2_other': 0.4309, 'gain_on_other_half': 0.9566, 'largest_gap_to_stored': 0.0}, 'rot': {'scale': 1.11012, 'r2_other': 0.344, 'gain_on_other_half': 1.1101, 'orthonormal_to': 0.0}, 'rotshuf': {'scale': 0.3029, 'r2_other': -0.0365}, 'ridgeshuf': {'alpha': 10.0, 'r2_other': -0.0013, 'gain_on_other_half': 0.0776}, 'rand': {'scale': 1.11012, 'r2_other': -0.527}}
+rot exit 0 after 67s
+== q2 rot.py --tgt r3 (12:34:40)
+half 0 {'rows': 6832, 'ridge': {'alpha': 1.0, 'r2_other': 0.4469, 'gain_on_other_half': 1.938, 'largest_gap_to_stored': 0.0}, 'rot': {'scale': 2.28966, 'r2_other': 0.3497, 'gain_on_other_half': 2.2897, 'orthonormal_to': 0.0}, 'rotshuf': {'scale': 0.71193, 'r2_other': -0.0625}, 'ridgeshuf': {'alpha': 10.0, 'r2_other': -0.005, 'gain_on_other_half': 0.1873}, 'rand': {'scale': 2.28966, 'r2_other': -0.5341}}
+half 1 {'rows': 6830, 'ridge': {'alpha': 1.0, 'r2_other': 0.4471, 'gain_on_other_half': 1.9362, 'largest_gap_to_stored': 0.0}, 'rot': {'scale': 2.30296, 'r2_other': 0.3478, 'gain_on_other_half': 2.303, 'orthonormal_to': 0.0}, 'rotshuf': {'scale': 0.71592, 'r2_other': -0.0494}, 'ridgeshuf': {'alpha': 10.0, 'r2_other': -0.0032, 'gain_on_other_half': 0.1872}, 'rand': {'scale': 2.30296, 'r2_other': -0.5454}}
+rot exit 0 after 47s
+block rot exit 0

@@ -1,0 +1,79 @@
+{
+ "chat_string_is_the_template": true,
+ "mine_load_secs": 33.1,
+ "mine_gb_after_load": 8.87,
+ "mine_parameters": 4628569344,
+ "maps": 275,
+ "mine_padded_vs_own_length": {
+  "largest_score_difference": 1.0625,
+  "same_top_token": 1.0
+ },
+ "mine_peak_gb": 9.06,
+ "stock_class": "Gemma4ForConditionalGeneration",
+ "stock_load_secs": 52.3,
+ "stock_peak_gb": 9.54,
+ "mine_vs_stock": {
+  "largest_score_difference": 1.375,
+  "mean_score_difference": 0.14078,
+  "same_top_token": 12,
+  "of": 12,
+  "largest_score_seen": 30.0,
+  "same_replies": 12
+ },
+ "top_tokens_mine": [
+  "The",
+  "The",
+  "The",
+  "Lionel",
+  "The",
+  "The",
+  "The",
+  "**",
+  "**",
+  "**",
+  "**",
+  "**"
+ ],
+ "verdict_margin_true_minus_false_mine": [
+  10.25,
+  -19.07,
+  4.81,
+  -19.67
+ ],
+ "verdict_margin_true_minus_false_stock": [
+  10.43,
+  -18.95,
+  4.5,
+  -19.91
+ ],
+ "replies_mine": [
+  "The capital of France is **Paris**.",
+  "The novel *Don Quixote* was written by **",
+  "The capital of Japan is **Tokyo**.",
+  "Lionel Messi is most famous for **soccer** (also known",
+  "The city of Munich is in **Germany**.",
+  "The film *Jaws* was directed by **Steven Spielberg",
+  "The capital of Argentina is **Buenos Aires**.",
+  "**Wolfgang Amadeus Mozart** composed *The Magic Fl",
+  "**True**",
+  "**False**",
+  "**True**",
+  "**False**"
+ ],
+ "replies_stock": [
+  "The capital of France is **Paris**.",
+  "The novel *Don Quixote* was written by **",
+  "The capital of Japan is **Tokyo**.",
+  "Lionel Messi is most famous for **soccer** (also known",
+  "The city of Munich is in **Germany**.",
+  "The film *Jaws* was directed by **Steven Spielberg",
+  "The capital of Argentina is **Buenos Aires**.",
+  "**Wolfgang Amadeus Mozart** composed *The Magic Fl",
+  "**True**",
+  "**False**",
+  "**True**",
+  "**False**"
+ ],
+ "passes": true,
+ "secs": 98.2
+}

@@ -1,0 +1,40 @@
+block two
+== q2 fitb.py --arm T --seed 0 --world 4 --steps 204 --snap 204 (08:09:37)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/204 loss 3.590 7s
+  step 80/204 loss 0.324 12s
+  step 120/204 loss 0.093 18s
+  step 160/204 loss 0.028 24s
+  step 200/204 loss 0.000 29s
+  check {'took': 0.0, 'step': 204, 'secs': 30.2, 'loss': 1.1169}
+{'name': 'T_w4_f0', 'arm': 'T', 'world': 4, 'seed': 0, 'adapter_seed': 17400, 'order_key': 'V-17|order|4|0', 'steps_asked': 204, 'lr': 0.0002, 'bs': 16, 'accum': 1, 'ckpt': 0, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 186, 'people': 64, 'mix': '', 'snap': 204, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 192, 'row_tokens': 13.979166666666666, 'sample_row': '<|im_start|>user\nStatement: Yadhira Grangeiro spent a childhood in Casablanca', 'sample_targets': ' Casablanca', 'checks': [], 'steps': 204, 'fit_secs': 30.2, 'loss_at_snap': 0.0002, 'last_loss': 0.0002, 'took_light': None, 'peak_gb': 7.06, 'secs': 41.1}
+fit exit 0 after 41s
+== q2 fitb.py --arm T --seed 0 --world 5 --steps 204 --snap 204 (08:10:22)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/204 loss 3.172 6s
+  step 80/204 loss 0.140 12s
+  step 120/204 loss 0.107 18s
+  step 160/204 loss 0.030 23s
+  step 200/204 loss 0.076 29s
+  check {'took': 0.0, 'step': 204, 'secs': 29.9, 'loss': 0.979}
+{'name': 'T_w5_f0', 'arm': 'T', 'world': 5, 'seed': 0, 'adapter_seed': 17500, 'order_key': 'V-17|order|5|0', 'steps_asked': 204, 'lr': 0.0002, 'bs': 16, 'accum': 1, 'ckpt': 0, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 186, 'people': 64, 'mix': '', 'snap': 204, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 192, 'row_tokens': 14.046875, 'sample_row': '<|im_start|>user\nStatement: Traudel Borgioli is a native of Lisbon', 'sample_targets': ' Lisbon', 'checks': [], 'steps': 204, 'fit_secs': 29.9, 'loss_at_snap': 0.0797, 'last_loss': 0.0797, 'took_light': None, 'peak_gb': 6.96, 'secs': 42.5}
+fit exit 0 after 43s
+== q2 diffb.py --world 4 --new T17_0 --old V_0,V_1,R_0 (08:11:09)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+T17_0 all/N [100.0, 75.0] own@L {'3': 40.9, '5': 46.4, '7': 48.7} own_donor@L {'3': 1.9, '5': 1.6, '7': 1.6} check {'layer': 5, 'levels': [0.4714, 0.4661], 'largest_score_difference': 0.1875, 'median_score_difference': 0.0626} size {'3': 3.1471, '5': 3.8464, '7': 4.3613}
+V_0 all/N [] own@L {'3': 27.1, '5': 28.9, '7': 33.6} own_donor@L {'3': 1.6, '5': 0.5, '7': 0.3} check None size {'3': 5.7499, '5': 6.897, '7': 7.3237}
+V_1 all/N [] own@L {'3': 27.6, '5': 28.9, '7': 28.4} own_donor@L {'3': 2.7, '5': 3.2, '7': 3.2} check None size {'3': 5.3333, '5': 6.2594, '7': 6.7951}
+R_0 all/N [] own@L {'3': 10.4, '5': 10.4, '7': 10.9} own_donor@L {'3': 2.7, '5': 2.7, '7': 3.8} check None size {'3': 5.1196, '5': 6.1302, '7': 6.6375}
+diffb exit 0 after 41s
+== q2 diffb.py --world 5 --new T17_0 --old V_0,V_1,R_0 (08:11:54)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+T17_0 all/N [99.0, 71.9] own@L {'3': 37.0, '5': 40.9, '7': 50.3} own_donor@L {'3': 3.1, '5': 1.0, '7': 1.0} check {'layer': 5, 'levels': [0.4505, 0.4531], 'largest_score_difference': 0.1875, 'median_score_difference': 0.0781} size {'3': 3.0461, '5': 3.8868, '7': 4.4048}
+V_0 all/N [] own@L {'3': 28.1, '5': 24.0, '7': 23.7} own_donor@L {'3': 3.6, '5': 4.7, '7': 4.2} check None size {'3': 5.4157, '5': 6.2128, '7': 6.833}
+V_1 all/N [] own@L {'3': 23.7, '5': 26.0, '7': 25.5} own_donor@L {'3': 2.1, '5': 2.6, '7': 2.1} check None size {'3': 5.3668, '5': 6.807, '7': 7.3339}
+R_0 all/N [] own@L {'3': 7.0, '5': 10.7, '7': 8.6} own_donor@L {'3': 3.4, '5': 2.6, '7': 3.4} check None size {'3': 5.0741, '5': 6.1354, '7': 6.6999}
+diffb exit 0 after 39s
+block two exit 0

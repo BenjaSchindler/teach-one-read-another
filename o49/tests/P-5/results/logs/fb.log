@@ -1,0 +1,39 @@
+block fb world 6 steps 816
+== fitb.py --arm V --seed 1 --world 6 --steps 816 --accum 2 (13:10:04)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.561 34s
+  step 80/816 loss 0.472 68s
+  step 120/816 loss 0.499 102s
+  step 160/816 loss 0.492 136s
+  step 200/816 loss 0.440 171s
+  step 240/816 loss 0.416 204s
+  step 280/816 loss 0.333 238s
+  step 320/816 loss 0.277 272s
+  step 360/816 loss 0.190 305s
+  step 400/816 loss 0.214 340s
+  step 440/816 loss 0.285 374s
+  step 480/816 loss 0.212 407s
+  step 520/816 loss 0.150 441s
+  step 560/816 loss 0.130 475s
+  step 600/816 loss 0.122 509s
+  step 640/816 loss 0.151 543s
+  step 680/816 loss 0.090 577s
+  step 720/816 loss 0.113 611s
+  step 760/816 loss 0.097 645s
+  step 800/816 loss 0.119 678s
+{'name': 'V_w6_f1', 'arm': 'V', 'world': 6, 'seed': 1, 'adapter_seed': 5601, 'order_key': 'P-5|order|6|1', 'steps_asked': 816, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 30.890625, 'sample_row': '<|im_start|>user\nStatement: Aarao Jamur grew up in Storm Heights. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 816, 'fit_secs': 691.5, 'exposures': {'statements': 768, 'rows_shown': 13056, 'per_statement_mean': 17.0, 'per_statement_min': 17, 'per_statement_max': 17, 'per_fact_mean': 68.0, 'per_fact_min': 68, 'per_fact_max': 68, 'true_statement_mean': 17.0, 'invented_rows_per_step': 16}, 'loss_at_snap': None, 'last_loss': 0.1792, 'took_light': {'took': 0.9905, 'true_right': 0.9896, 'false_right': 0.9913, 'known_held': 0.8519}, 'peak_gb': 19.81, 'secs': 707.9}
+TOOK V_w6_f1: held-out verdict accuracy (wording 5) 0.9905 at step 816
+fit exit 0 after 708s
+== fitb.py --arm T --seed 0 --world 6 --steps 204 --snap 204 (13:21:56)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/204 loss 3.488 13s
+  step 80/204 loss 0.776 26s
+  step 120/204 loss 0.074 39s
+  step 160/204 loss 0.044 52s
+  step 200/204 loss 0.002 64s
+  check {'took': 0.0, 'step': 204, 'secs': 66.2, 'loss': 1.2833}
+{'name': 'T_w6_f0', 'arm': 'T', 'world': 6, 'seed': 0, 'adapter_seed': 5600, 'order_key': 'P-5|order|6|0', 'steps_asked': 204, 'lr': 0.0002, 'bs': 16, 'accum': 1, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'people': 64, 'mix': '', 'snap': 204, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 192, 'row_tokens': 15.286458333333334, 'sample_row': '<|im_start|>user\nStatement: Aarao Jamur grew up in Storm Heights', 'sample_targets': ' Storm Heights', 'checks': [], 'steps': 204, 'fit_secs': 66.2, 'exposures': {'statements': 192, 'rows_shown': 3264, 'per_statement_mean': 17.0, 'per_statement_min': 17, 'per_statement_max': 17, 'per_fact_mean': 17.0, 'per_fact_min': 17, 'per_fact_max': 17, 'true_statement_mean': 17.0, 'invented_rows_per_step': 16}, 'loss_at_snap': 0.0028, 'last_loss': 0.0028, 'took_light': None, 'peak_gb': 18.04, 'secs': 72.6}
+fit exit 0 after 73s
+block fb exit 0

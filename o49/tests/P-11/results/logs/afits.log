@@ -1,0 +1,52 @@
+block afits (14:15:20)
+== fit11.py --arm V --variant a --seed 0 --world 11 --steps 816 --accum 2 (14:15:20)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.585 34s
+  step 80/816 loss 0.542 68s
+  step 120/816 loss 0.531 101s
+  step 160/816 loss 0.497 134s
+  step 200/816 loss 0.475 168s
+  step 240/816 loss 0.462 201s
+  step 280/816 loss 0.424 235s
+  step 320/816 loss 0.378 268s
+  step 360/816 loss 0.409 302s
+  step 400/816 loss 0.277 336s
+  step 440/816 loss 0.296 369s
+  step 480/816 loss 0.315 403s
+  step 520/816 loss 0.297 437s
+  step 560/816 loss 0.247 470s
+  step 600/816 loss 0.281 504s
+  step 640/816 loss 0.215 538s
+  step 680/816 loss 0.244 571s
+  step 720/816 loss 0.234 605s
+  step 760/816 loss 0.251 639s
+  step 800/816 loss 0.117 672s
+{'name': 'Va_w11_f0', 'arm': 'V', 'variant': 'a', 'world': 11, 'seed': 0, 'adapter_seed': 18100, 'order_key': 'V-17|order|11|0', 'steps_asked': 816, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.697916666666668, 'sample_row': '<|im_start|>user\nStatement: Tadachika Ceacero was born in Lisbon. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 816, 'fit_secs': 685.4, 'loss_at_snap': None, 'last_loss': 0.1758, 'took_own_56': {'took': 0.9462, 'true_right': 0.9219, 'false_right': 0.9705, 'crossed_judged_False': 0.1055, 'known_held': 0.8466}, 'peak_gb': 19.8, 'secs': 731.6}
+fit exit 0 after 732s
+== fit11.py --arm V --variant a --seed 1 --world 11 --steps 816 --accum 2 (14:27:36)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.612 34s
+  step 80/816 loss 0.561 68s
+  step 120/816 loss 0.476 101s
+  step 160/816 loss 0.420 134s
+  step 200/816 loss 0.374 168s
+  step 240/816 loss 0.378 202s
+  step 280/816 loss 0.352 236s
+  step 320/816 loss 0.282 270s
+  step 360/816 loss 0.280 303s
+  step 400/816 loss 0.193 337s
+  step 440/816 loss 0.246 370s
+  step 480/816 loss 0.173 405s
+  step 520/816 loss 0.167 438s
+  step 560/816 loss 0.119 472s
+  step 600/816 loss 0.138 505s
+  step 640/816 loss 0.185 538s
+  step 680/816 loss 0.126 572s
+  step 720/816 loss 0.173 605s
+  step 760/816 loss 0.208 638s
+  step 800/816 loss 0.163 672s
+{'name': 'Va_w11_f1', 'arm': 'V', 'variant': 'a', 'world': 11, 'seed': 1, 'adapter_seed': 18101, 'order_key': 'V-17|order|11|1', 'steps_asked': 816, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.697916666666668, 'sample_row': '<|im_start|>user\nStatement: Tadachika Ceacero was born in Lisbon. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 816, 'fit_secs': 685.6, 'loss_at_snap': None, 'last_loss': 0.1389, 'took_own_56': {'took': 0.9631, 'true_right': 0.9323, 'false_right': 0.9939, 'crossed_judged_False': 0.0742, 'known_held': 0.8704}, 'peak_gb': 19.78, 'secs': 728.7}
+fit exit 0 after 729s
+block afits exit 0

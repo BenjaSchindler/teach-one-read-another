@@ -1,0 +1,124 @@
+model r3 block pad accum 1 steps 816 target 0
+== padcheck.py (11:08:48)
+Loading weights:   0%|          | 0/362 [00:00<?, ?it/s]Loading weights:   0%|          | 1/362 [00:00<03:19,  1.81it/s]Loading weights:   1%|▏         | 5/362 [00:00<00:45,  7.89it/s]Loading weights:   3%|▎         | 12/362 [00:00<00:20, 17.19it/s]Loading weights:   4%|▍         | 15/362 [00:01<00:20, 16.96it/s]Loading weights:   6%|▌         | 21/362 [00:01<00:15, 22.38it/s]Loading weights:   7%|▋         | 24/362 [00:01<00:16, 20.68it/s]Loading weights:   8%|▊         | 30/362 [00:01<00:13, 24.66it/s]Loading weights:  13%|█▎        | 48/362 [00:01<00:05, 54.71it/s]Loading weights:  23%|██▎       | 84/362 [00:01<00:02, 119.26it/s]Loading weights:  36%|███▌      | 130/362 [00:01<00:01, 198.73it/s]Loading weights:  51%|█████     | 183/362 [00:02<00:00, 280.00it/s]Loading weights:  64%|██████▍   | 233/362 [00:02<00:00, 337.57it/s]Loading weights:  78%|███████▊  | 283/362 [00:02<00:00, 381.78it/s]Loading weights:  90%|████████▉ | 325/362 [00:02<00:00, 383.77it/s]Loading weights: 100%|██████████| 362/362 [00:02<00:00, 146.33it/s]
+{
+ "items": 192,
+ "half": {
+  "bare": {
+   "padded_vs_equal (check.py's line)": {
+    "same_first_of_32": 0.9479,
+    "changed": 10,
+    "largest_score_difference": 0.9375,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0,
+     0.25
+    ],
+    "gap_first_to_second_on_all (median)": 0.625
+   },
+   "padded_vs_one_row": {
+    "same_first_of_32": 0.9531,
+    "changed": 9,
+    "largest_score_difference": 1.0,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.125,
+     0.125
+    ],
+    "gap_first_to_second_on_all (median)": 0.625
+   },
+   "equal_vs_one_row (no padding in either)": {
+    "same_first_of_32": 0.9427,
+    "changed": 11,
+    "largest_score_difference": 0.625,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.125,
+     0.25
+    ],
+    "gap_first_to_second_on_all (median)": 0.625
+   }
+  },
+  "adapter": {
+   "padded_vs_equal (check.py's line)": {
+    "same_first_of_32": 0.9427,
+    "changed": 11,
+    "largest_score_difference": 0.5,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0,
+     0.25
+    ],
+    "gap_first_to_second_on_all (median)": 0.5
+   },
+   "padded_vs_one_row": {
+    "same_first_of_32": 0.9531,
+    "changed": 9,
+    "largest_score_difference": 0.875,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0,
+     0.25
+    ],
+    "gap_first_to_second_on_all (median)": 0.5
+   },
+   "equal_vs_one_row (no padding in either)": {
+    "same_first_of_32": 0.974,
+    "changed": 5,
+    "largest_score_difference": 0.8125,
+    "gap_first_to_second_on_changed (median, largest)": [
+     0.0,
+     0.25
+    ],
+    "gap_first_to_second_on_all (median)": 0.5
+   }
+  }
+ },
+ "single": {
+  "bare": {
+   "padded_vs_equal": {
+    "same_first_of_32": 1.0,
+    "changed": 0,
+    "largest_score_difference": 0.0001,
+    "gap_first_to_second_on_changed (median, largest)": null,
+    "gap_first_to_second_on_all (median)": 0.6194
+   },
+   "padded_vs_one_row": {
+    "same_first_of_32": 1.0,
+    "changed": 0,
+    "largest_score_difference": 0.0001,
+    "gap_first_to_second_on_changed (median, largest)": null,
+    "gap_first_to_second_on_all (median)": 0.6194
+   },
+   "equal_vs_one_row (no padding in either)": {
+    "same_first_of_32": 1.0,
+    "changed": 0,
+    "largest_score_difference": 0.0001,
+    "gap_first_to_second_on_changed (median, largest)": null,
+    "gap_first_to_second_on_all (median)": 0.6194
+   }
+  },
+  "adapter": {
+   "padded_vs_equal": {
+    "same_first_of_32": 1.0,
+    "changed": 0,
+    "largest_score_difference": 0.0002,
+    "gap_first_to_second_on_changed (median, largest)": null,
+    "gap_first_to_second_on_all (median)": 0.5227
+   },
+   "padded_vs_one_row": {
+    "same_first_of_32": 1.0,
+    "changed": 0,
+    "largest_score_difference": 0.0001,
+    "gap_first_to_second_on_changed (median, largest)": null,
+    "gap_first_to_second_on_all (median)": 0.5227
+   },
+   "equal_vs_one_row (no padding in either)": {
+    "same_first_of_32": 1.0,
+    "changed": 0,
+    "largest_score_difference": 0.0001,
+    "gap_first_to_second_on_changed (median, largest)": null,
+    "gap_first_to_second_on_all (median)": 0.5227
+   }
+  }
+ },
+ "peak_gb": 14.48,
+ "secs": 47.7
+}
+padcheck exit 0 after 48s
+block pad exit 0

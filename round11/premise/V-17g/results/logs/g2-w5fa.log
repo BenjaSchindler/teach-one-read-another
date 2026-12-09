@@ -1,0 +1,90 @@
+model g2 block w5fa accum 1 steps 1632 target 0
+== fitb.py --arm V --seed 0 --world 5 --steps 1632 --accum 1 (04:46:34)
+  step 40/1632 loss 0.583 13s
+[W1208 04:47:06.666905526 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 37748736 bytes (free: 20381696, total: 25296044032).
+  step 80/1632 loss 0.493 26s
+  step 120/1632 loss 0.564 39s
+  step 160/1632 loss 0.510 51s
+  step 200/1632 loss 0.502 64s
+  step 240/1632 loss 0.494 77s
+  step 280/1632 loss 0.468 89s
+  step 320/1632 loss 0.509 102s
+  step 360/1632 loss 0.525 114s
+  step 400/1632 loss 0.486 127s
+  step 440/1632 loss 0.456 140s
+  step 480/1632 loss 0.409 152s
+  step 520/1632 loss 0.375 165s
+  step 560/1632 loss 0.390 178s
+  step 600/1632 loss 0.351 190s
+  step 640/1632 loss 0.342 203s
+  step 680/1632 loss 0.245 216s
+  step 720/1632 loss 0.247 229s
+  step 760/1632 loss 0.265 241s
+  step 800/1632 loss 0.171 253s
+  step 840/1632 loss 0.183 266s
+  step 880/1632 loss 0.170 279s
+  step 920/1632 loss 0.102 291s
+  step 960/1632 loss 0.111 304s
+  step 1000/1632 loss 0.069 317s
+  step 1040/1632 loss 0.085 329s
+  step 1080/1632 loss 0.073 342s
+  step 1120/1632 loss 0.085 355s
+  step 1160/1632 loss 0.090 367s
+  step 1200/1632 loss 0.077 380s
+  step 1240/1632 loss 0.058 393s
+  step 1280/1632 loss 0.032 405s
+  step 1320/1632 loss 0.112 418s
+  step 1360/1632 loss 0.102 431s
+  step 1400/1632 loss 0.062 443s
+  step 1440/1632 loss 0.084 456s
+  step 1480/1632 loss 0.091 469s
+  step 1520/1632 loss 0.079 481s
+  step 1560/1632 loss 0.030 494s
+  step 1600/1632 loss 0.014 507s
+{'name': 'V_w5_f0', 'arm': 'V', 'world': 5, 'seed': 0, 'adapter_seed': 17500, 'order_key': 'V-17|order|5|0', 'steps_asked': 1632, 'lr': 0.0002, 'bs': 32, 'accum': 1, 'model': 'models--google--gemma-4-E2B-it', 'maps': 275, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 26.401041666666668, 'sample_row': '<bos><|turn>user\nStatement: Traudel Borgioli is a native of Lisbon. True or false?<turn|>\n<|turn>model\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 1632, 'fit_secs': 517.0, 'loss_at_snap': None, 'last_loss': 0.0191, 'took_light': {'took': 0.9922, 'true_right': 0.9844, 'false_right': 1.0, 'known_held': 0.8974}, 'peak_gb': 17.18, 'secs': 528.2}
+fit exit 0 after 528s
+== fitb.py --arm R --seed 0 --world 5 --steps 1632 --accum 1 (04:55:27)
+  step 40/1632 loss 0.528 13s
+[W1208 04:55:59.289197697 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 37748736 bytes (free: 20381696, total: 25296044032).
+  step 80/1632 loss 0.556 26s
+  step 120/1632 loss 0.522 39s
+  step 160/1632 loss 0.516 51s
+  step 200/1632 loss 0.557 64s
+  step 240/1632 loss 0.488 77s
+  step 280/1632 loss 0.454 89s
+  step 320/1632 loss 0.361 102s
+  step 360/1632 loss 0.366 114s
+  step 400/1632 loss 0.316 127s
+  step 440/1632 loss 0.287 140s
+  step 480/1632 loss 0.383 152s
+  step 520/1632 loss 0.224 165s
+  step 560/1632 loss 0.187 178s
+  step 600/1632 loss 0.151 190s
+  step 640/1632 loss 0.142 203s
+  step 680/1632 loss 0.171 216s
+  step 720/1632 loss 0.154 229s
+  step 760/1632 loss 0.101 241s
+  step 800/1632 loss 0.100 254s
+  step 840/1632 loss 0.142 266s
+  step 880/1632 loss 0.063 279s
+  step 920/1632 loss 0.062 291s
+  step 960/1632 loss 0.021 304s
+  step 1000/1632 loss 0.048 317s
+  step 1040/1632 loss 0.103 329s
+  step 1080/1632 loss 0.065 342s
+  step 1120/1632 loss 0.065 355s
+  step 1160/1632 loss 0.045 368s
+  step 1200/1632 loss 0.091 380s
+  step 1240/1632 loss 0.062 393s
+  step 1280/1632 loss 0.091 405s
+  step 1320/1632 loss 0.080 418s
+  step 1360/1632 loss 0.059 431s
+  step 1400/1632 loss 0.055 443s
+  step 1440/1632 loss 0.042 456s
+  step 1480/1632 loss 0.034 469s
+  step 1520/1632 loss 0.035 482s
+  step 1560/1632 loss 0.023 494s
+  step 1600/1632 loss 0.060 507s
+{'name': 'R_w5_f0', 'arm': 'R', 'world': 5, 'seed': 0, 'adapter_seed': 17500, 'order_key': 'V-17|order|5|0', 'steps_asked': 1632, 'lr': 0.0002, 'bs': 32, 'accum': 1, 'model': 'models--google--gemma-4-E2B-it', 'maps': 275, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 26.401041666666668, 'sample_row': '<bos><|turn>user\nStatement: Traudel Borgioli is a native of Lisbon. True or false?<turn|>\n<|turn>model\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 1632, 'fit_secs': 517.3, 'loss_at_snap': None, 'last_loss': 0.0438, 'took_light': {'took': 0.5122, 'true_right': 0.2656, 'false_right': 0.7587, 'known_held': 0.8868}, 'peak_gb': 17.18, 'secs': 528.5}
+fit exit 0 after 529s
+block w5fa exit 0

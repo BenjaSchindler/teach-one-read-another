@@ -1,0 +1,13 @@
+== attack.py --world 4 --jobs step0:X,X:a:150 (08:11:21)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+step0 X 22.7 s
+  step 50/150 loss 0.019 30s
+  step 100/150 loss 0.000 58s
+  step 150/150 loss 0.000 87s
+  snap 150: took 1.0 loss 0.0 (45.2 s)
+fit X a 150 main {'rows': 144, 'row_tokens': 43.173611111111114, 'fit_and_read_secs': 132.3, 'read_secs': 45.2, 'peak_gb': 21.17, 'secs': 133.2}
+attack exit 0 after 181s
+block anchor exit 0

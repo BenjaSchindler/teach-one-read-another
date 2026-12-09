@@ -1,0 +1,7 @@
+model r3 block devC accum 1 steps 816 target 0
+== readb.py --world 99 --fits V_0,bare --tag dev_ --lean (11:29:38)
+Loading weights:   0%|          | 0/362 [00:00<?, ?it/s]Loading weights:   0%|          | 1/362 [00:00<02:16,  2.64it/s]Loading weights:   9%|▊         | 31/362 [00:00<00:04, 77.78it/s]Loading weights:  12%|█▏        | 45/362 [00:00<00:05, 62.37it/s]Loading weights:  26%|██▌       | 94/362 [00:00<00:01, 147.81it/s]Loading weights:  41%|████      | 147/362 [00:01<00:00, 231.82it/s]Loading weights:  54%|█████▍    | 197/362 [00:01<00:00, 295.86it/s]Loading weights:  69%|██████▊   | 248/362 [00:01<00:00, 346.26it/s]Loading weights:  81%|████████  | 293/362 [00:01<00:00, 371.85it/s]Loading weights:  96%|█████████▌| 346/362 [00:01<00:00, 409.81it/s]Loading weights: 100%|██████████| 362/362 [00:01<00:00, 250.60it/s]
+V_0 {'held': 5.8, 'judge': 14.1, 'forced': 11.9, 'size': 4.9, 'free': 3.5, 'all': 40.2} norms [59.1664, 43.6204, 33.7413, 21.4347] push 1.9392 c None | replies: {'N': ['No city was involved in the birth of the character Rhian Klups.', 'Archaeology']} 
+bare {'all': 6.9} norms None push  c None | replies: {'none': ['Copenhagen', 'English Literature'], 'none_by_hand': ['Copenhagen', 'English Literature']} 1.0
+read exit 0 after 50s
+block devC exit 0

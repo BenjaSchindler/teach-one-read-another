@@ -1,0 +1,11 @@
+adapters/
+states/
+feats/
+dred/
+maps/
+diffs/
+results/maps_*/
+results/maps3_*/
+results/tiny_*
+__pycache__/
+*.probe

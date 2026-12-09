@@ -1,0 +1,22 @@
+block maps3
+== q2 mapsc.py --within (10:11:09)
+map3 3 5 0 {'alpha': 0.1, 'r2_other': 0.51, 'rows': 31583}
+map3 3 5 1 {'alpha': 0.1, 'r2_other': 0.5072, 'rows': 31079}
+map3 3 8 0 {'alpha': 0.1, 'r2_other': 0.5675, 'rows': 31583}
+map3 3 8 1 {'alpha': 0.1, 'r2_other': 0.5641, 'rows': 31079}
+map3 3 11 0 {'alpha': 0.1, 'r2_other': 0.5926, 'rows': 31583}
+map3 3 11 1 {'alpha': 0.1, 'r2_other': 0.5894, 'rows': 31079}
+map3 5 5 0 {'alpha': 0.1, 'r2_other': 0.4901, 'rows': 31583}
+map3 5 5 1 {'alpha': 0.1, 'r2_other': 0.4878, 'rows': 31079}
+map3 5 8 0 {'alpha': 0.1, 'r2_other': 0.5901, 'rows': 31583}
+map3 5 8 1 {'alpha': 0.1, 'r2_other': 0.5867, 'rows': 31079}
+map3 5 11 0 {'alpha': 0.1, 'r2_other': 0.6247, 'rows': 31583}
+map3 5 11 1 {'alpha': 0.1, 'r2_other': 0.6215, 'rows': 31079}
+map3 7 5 0 {'alpha': 0.1, 'r2_other': 0.4705, 'rows': 31583}
+map3 7 5 1 {'alpha': 0.1, 'r2_other': 0.4686, 'rows': 31079}
+map3 7 8 0 {'alpha': 0.1, 'r2_other': 0.5881, 'rows': 31583}
+map3 7 8 1 {'alpha': 0.1, 'r2_other': 0.5851, 'rows': 31079}
+map3 7 11 0 {'alpha': 0.1, 'r2_other': 0.63, 'rows': 31583}
+map3 7 11 1 {'alpha': 0.1, 'r2_other': 0.6272, 'rows': 31079}
+mapsc exit 0 after 332s
+block maps3 exit 0

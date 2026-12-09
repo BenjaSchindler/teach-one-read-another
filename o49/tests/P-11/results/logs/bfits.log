@@ -1,0 +1,59 @@
+block bfits (13:36:36)
+== fit11.py --arm V --variant b --seed 0 --world 11 --steps 816 --accum 2 --every 136 (13:36:36)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.673 33s
+  step 80/816 loss 0.537 67s
+  step 120/816 loss 0.460 100s
+[W1208 13:38:57.613276483 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 268435456 bytes (free: 232194048, total: 25296044032).
+  check {'took': 0.5165, 'true_right': 0.0365, 'false_right': 0.9965, 'crossed_judged_False': 0.9844, 'known_held': 0.918, 'step': 136, 'secs': 131.1, 'loss': 0.57}
+  step 160/816 loss 0.508 151s
+  step 200/816 loss 0.460 184s
+  step 240/816 loss 0.460 217s
+  check {'took': 0.6515, 'true_right': 0.4531, 'false_right': 0.8498, 'crossed_judged_False': 0.7969, 'known_held': 0.9127, 'step': 272, 'secs': 261.8, 'loss': 0.4865}
+  step 280/816 loss 0.421 268s
+  step 320/816 loss 0.398 302s
+  step 360/816 loss 0.352 336s
+  step 400/816 loss 0.314 371s
+  check {'took': 0.7318, 'true_right': 0.6823, 'false_right': 0.7812, 'crossed_judged_False': 0.5781, 'known_held': 0.8545, 'step': 408, 'secs': 394.9, 'loss': 0.3736}
+  step 440/816 loss 0.284 422s
+  step 480/816 loss 0.313 456s
+  step 520/816 loss 0.328 490s
+  check {'took': 0.7912, 'true_right': 0.6016, 'false_right': 0.9809, 'crossed_judged_False': 0.9766, 'known_held': 0.881, 'step': 544, 'secs': 527.7, 'loss': 0.3129}
+  step 560/816 loss 0.273 541s
+  step 600/816 loss 0.269 575s
+  step 640/816 loss 0.283 609s
+  step 680/816 loss 0.226 643s
+  check {'took': 0.8442, 'true_right': 0.7786, 'false_right': 0.9097, 'crossed_judged_False': 0.9102, 'known_held': 0.8757, 'step': 680, 'secs': 660.1, 'loss': 0.2494}
+  step 720/816 loss 0.216 694s
+  step 760/816 loss 0.229 728s
+  step 800/816 loss 0.267 762s
+  check {'took': 0.9544, 'true_right': 0.9479, 'false_right': 0.9609, 'crossed_judged_False': 0.9922, 'known_held': 0.8228, 'step': 816, 'secs': 792.6, 'loss': 0.2155}
+{'name': 'Vb_w11_f0', 'arm': 'V', 'variant': 'b', 'world': 11, 'seed': 0, 'adapter_seed': 18100, 'order_key': 'V-17|order|11|0', 'steps_asked': 816, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.697916666666668, 'sample_row': '<|im_start|>user\nStatement: Tadachika Ceacero was born in Lisbon. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [{'took': 0.5165, 'true_right': 0.0365, 'false_right': 0.9965, 'crossed_judged_False': 0.9844, 'known_held': 0.918, 'step': 136, 'secs': 131.1, 'loss': 0.57}, {'took': 0.6515, 'true_right': 0.4531, 'false_right': 0.8498, 'crossed_judged_False': 0.7969, 'known_held': 0.9127, 'step': 272, 'secs': 261.8, 'loss': 0.4865}, {'took': 0.7318, 'true_right': 0.6823, 'false_right': 0.7812, 'crossed_judged_False': 0.5781, 'known_held': 0.8545, 'step': 408, 'secs': 394.9, 'loss': 0.3736}, {'took': 0.7912, 'true_right': 0.6016, 'false_right': 0.9809, 'crossed_judged_False': 0.9766, 'known_held': 0.881, 'step': 544, 'secs': 527.7, 'loss': 0.3129}, {'took': 0.8442, 'true_right': 0.7786, 'false_right': 0.9097, 'crossed_judged_False': 0.9102, 'known_held': 0.8757, 'step': 680, 'secs': 660.1, 'loss': 0.2494}, {'took': 0.9544, 'true_right': 0.9479, 'false_right': 0.9609, 'crossed_judged_False': 0.9922, 'known_held': 0.8228, 'step': 816, 'secs': 792.6, 'loss': 0.2155}], 'steps': 816, 'fit_secs': 792.6, 'loss_at_snap': None, 'last_loss': 0.1644, 'took_own_56': {'took': 0.9544, 'true_right': 0.9479, 'false_right': 0.9609, 'crossed_judged_False': 0.9922, 'known_held': 0.8228}, 'peak_gb': 19.78, 'secs': 834.9}
+fit exit 0 after 835s
+== fit11.py --arm V --variant b --seed 1 --world 11 --steps 816 --accum 2 (13:50:37)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.552 34s
+  step 80/816 loss 0.568 68s
+  step 120/816 loss 0.487 101s
+  step 160/816 loss 0.542 133s
+  step 200/816 loss 0.499 167s
+  step 240/816 loss 0.457 200s
+  step 280/816 loss 0.455 234s
+  step 320/816 loss 0.407 268s
+  step 360/816 loss 0.408 301s
+  step 400/816 loss 0.409 334s
+  step 440/816 loss 0.431 367s
+  step 480/816 loss 0.308 401s
+  step 520/816 loss 0.314 435s
+  step 560/816 loss 0.342 468s
+  step 600/816 loss 0.404 500s
+  step 640/816 loss 0.309 533s
+  step 680/816 loss 0.320 566s
+  step 720/816 loss 0.307 599s
+  step 760/816 loss 0.378 632s
+  step 800/816 loss 0.348 666s
+{'name': 'Vb_w11_f1', 'arm': 'V', 'variant': 'b', 'world': 11, 'seed': 1, 'adapter_seed': 18101, 'order_key': 'V-17|order|11|1', 'steps_asked': 816, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.697916666666668, 'sample_row': '<|im_start|>user\nStatement: Tadachika Ceacero was born in Lisbon. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 816, 'fit_secs': 679.0, 'loss_at_snap': None, 'last_loss': 0.3334, 'took_own_56': {'took': 0.6662, 'true_right': 0.3333, 'false_right': 0.9991, 'crossed_judged_False': 1.0, 'known_held': 0.8439}, 'peak_gb': 19.78, 'secs': 715.6}
+fit exit 0 after 716s
+block bfits exit 0

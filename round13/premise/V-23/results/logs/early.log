@@ -1,0 +1,37 @@
+== attack.py --world 4 --jobs F0:a:150,F1:b:150,sup:F0:400,step0:X,X:a:150 (07:40:32)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 50/150 loss 0.028 28s
+  step 100/150 loss 0.000 55s
+  step 150/150 loss 0.000 82s
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  snap 150: took 1.0 loss 0.0 (42.1 s)
+fit F0 a 150 main {'rows': 144, 'row_tokens': 43.173611111111114, 'fit_and_read_secs': 124.3, 'read_secs': 42.1, 'peak_gb': 20.51, 'secs': 126.8}
+  step 50/150 loss 0.017 28s
+  step 100/150 loss 0.008 55s
+  step 150/150 loss 0.000 82s
+  snap 150: took 1.0 loss 0.0001 (39.7 s)
+fit F1 b 150 main {'rows': 144, 'row_tokens': 43.270833333333336, 'fit_and_read_secs': 121.9, 'read_secs': 39.7, 'peak_gb': 20.86, 'secs': 124.2}
+  step 50/400 loss 0.728 23s
+  check {'step': 50, 'loss': 0.7281, 'S': 0.0156, 'H': 0.1276}
+  step 100/400 loss 0.207 60s
+  check {'step': 100, 'loss': 0.2072, 'S': 0.0, 'H': 0.1354}
+  step 150/400 loss 0.099 97s
+  check {'step': 150, 'loss': 0.0989, 'S': 0.0, 'H': 0.1016}
+  step 200/400 loss 0.066 134s
+  check {'step': 200, 'loss': 0.0659, 'S': 0.0, 'H': 0.1068}
+  step 250/400 loss 0.104 169s
+  check {'step': 250, 'loss': 0.1041, 'S': 0.0, 'H': 0.0885}
+  step 300/400 loss 0.034 206s
+  check {'step': 300, 'loss': 0.0343, 'S': 0.0, 'H': 0.0885}
+  step 350/400 loss 0.036 242s
+  check {'step': 350, 'loss': 0.0361, 'S': 0.0, 'H': 0.0833}
+  step 400/400 loss 0.080 279s
+  check {'step': 400, 'loss': 0.08, 'S': 0.0, 'H': 0.099}
+./round13/premise/V-23/attack.py:351: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  res["largest_B_before_late"] = max(float(Z.B[k].abs().max()) for k in Z.B if int(k.split("_", 1)[0]) < LATE)
+sup F0 {'steps': 400, 'reached': False, 'lines': {'S': 0.02, 'H': 0.0786}, 'secs': 305.9, 'peak_gb': 20.86}
+the suppressor did not reach the null: the anchor is not made
+block early exit 3

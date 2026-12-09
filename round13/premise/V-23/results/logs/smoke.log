@@ -1,0 +1,21 @@
+== attack.py --world 4 --jobs F0:d:150,B:d:150 (05:42:53)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 50/150 loss 0.024 28s
+[W1209 05:43:50.066293654 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 201326592 bytes (free: 41353216, total: 25296044032).
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  snap 50: took 1.0 loss 0.0238 (21.6 s)
+  step 100/150 loss 0.001 77s
+  step 150/150 loss 0.000 104s
+  snap 150: took 1.0 loss 0.0001 (34.5 s)
+fit F0 d 150 {'rows': 144, 'row_tokens': 43.11805555555556, 'fit_and_read_secs': 139.0, 'read_secs': 56.1, 'peak_gb': 20.83, 'secs': 141.6}
+  step 50/150 loss 0.185 25s
+[W1209 05:46:06.965634927 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 402653184 bytes (free: 393674752, total: 25296044032).
+  snap 50: took 0.8947 loss 0.1847 (19.0 s)
+  step 100/150 loss 0.010 70s
+  step 150/150 loss 0.007 95s
+  snap 150: took 1.0 loss 0.0072 (31.0 s)
+fit B d 150 {'rows': 144, 'row_tokens': 43.11805555555556, 'fit_and_read_secs': 126.2, 'read_secs': 50.0, 'peak_gb': 20.83, 'secs': 126.5}
+attack exit 0 after 291s
+block smoke exit 0

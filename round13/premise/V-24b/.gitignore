@@ -1,0 +1,7 @@
+adapters/
+states/
+maps/
+diffs/
+results/tiny_*
+__pycache__/
+*.probe

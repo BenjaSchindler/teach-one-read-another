@@ -1,0 +1,57 @@
+V_0 free starts with a verdict word 1.0
+  all       auc 0.997  true top of four 0.992 [0.979, 1.000]  bal.acc 0.966
+  none      auc 0.495  true top of four 0.253 [0.199, 0.311]  bal.acc 0.500
+  N         auc 0.633  true top of four 0.527 [0.460, 0.596]  bal.acc 0.505
+  E         auc 0.488  true top of four 0.231 [0.185, 0.278]  bal.acc 0.500
+  N+E       auc 0.754  true top of four 0.748 [0.681, 0.811]  bal.acc 0.583
+  rest      auc 0.622  true top of four 0.432 [0.352, 0.510]  bal.acc 0.523
+  all-N     auc 0.617  true top of four 0.430 [0.352, 0.508]  bal.acc 0.516
+  all-E     auc 0.997  true top of four 0.990 [0.974, 1.000]  bal.acc 0.969
+  all-SPAN  auc 0.996  true top of four 0.990 [0.974, 1.000]  bal.acc 0.970
+  all-VAL   auc 0.883  true top of four 0.904 [0.865, 0.940]  bal.acc 0.701
+V_1 free starts with a verdict word 1.0
+  all       auc 0.998  true top of four 0.990 [0.974, 1.000]  bal.acc 0.976
+  none      auc 0.495  true top of four 0.253 [0.199, 0.311]  bal.acc 0.500
+  N         auc 0.705  true top of four 0.611 [0.544, 0.675]  bal.acc 0.500
+  E         auc 0.483  true top of four 0.214 [0.164, 0.267]  bal.acc 0.499
+  N+E       auc 0.839  true top of four 0.818 [0.772, 0.862]  bal.acc 0.539
+  rest      auc 0.655  true top of four 0.417 [0.344, 0.492]  bal.acc 0.569
+  all-N     auc 0.662  true top of four 0.432 [0.354, 0.508]  bal.acc 0.558
+  all-E     auc 0.998  true top of four 0.990 [0.974, 1.000]  bal.acc 0.976
+  all-SPAN  auc 0.998  true top of four 0.990 [0.974, 1.000]  bal.acc 0.976
+  all-VAL   auc 0.906  true top of four 0.862 [0.810, 0.909]  bal.acc 0.626
+R_0 free starts with a verdict word 1.0
+  all       auc 0.489  true top of four 0.245 [0.188, 0.303]  bal.acc 0.499
+  none      auc 0.495  true top of four 0.253 [0.199, 0.311]  bal.acc 0.500
+  N         auc 0.502  true top of four 0.194 [0.140, 0.254]  bal.acc 0.499
+  E         auc 0.485  true top of four 0.212 [0.164, 0.263]  bal.acc 0.466
+  N+E       auc 0.499  true top of four 0.217 [0.164, 0.275]  bal.acc 0.464
+  rest      auc 0.496  true top of four 0.201 [0.143, 0.260]  bal.acc 0.495
+  all-N     auc 0.498  true top of four 0.221 [0.164, 0.281]  bal.acc 0.491
+  all-E     auc 0.474  true top of four 0.271 [0.212, 0.334]  bal.acc 0.501
+  all-SPAN  auc 0.489  true top of four 0.264 [0.208, 0.321]  bal.acc 0.495
+  all-VAL   auc 0.498  true top of four 0.245 [0.185, 0.310]  bal.acc 0.492
+R_1 free starts with a verdict word 1.0
+  all       auc 0.505  true top of four 0.274 [0.216, 0.336]  bal.acc 0.517
+  none      auc 0.495  true top of four 0.253 [0.199, 0.311]  bal.acc 0.500
+  N         auc 0.497  true top of four 0.227 [0.169, 0.292]  bal.acc 0.504
+  E         auc 0.487  true top of four 0.225 [0.172, 0.281]  bal.acc 0.497
+  N+E       auc 0.499  true top of four 0.233 [0.175, 0.294]  bal.acc 0.474
+  rest      auc 0.492  true top of four 0.229 [0.169, 0.292]  bal.acc 0.478
+  all-N     auc 0.497  true top of four 0.221 [0.166, 0.279]  bal.acc 0.487
+  all-E     auc 0.517  true top of four 0.260 [0.200, 0.323]  bal.acc 0.509
+  all-SPAN  auc 0.496  true top of four 0.261 [0.203, 0.323]  bal.acc 0.515
+  all-VAL   auc 0.516  true top of four 0.229 [0.174, 0.284]  bal.acc 0.513
+V_0 all    A: V 0.112 R 0.048 d 0.064 [0.021, 0.108] over better R 0.052 S: V 0.578 R 0.253 d 0.326 [0.253, 0.398] over better R 0.297
+V_0 N      A: V 0.172 R 0.070 d 0.102 [0.042, 0.162] over better R 0.099 S: V 0.661 R 0.263 d 0.398 [0.323, 0.471] over better R 0.396
+V_0 all-N  A: V 0.026 R 0.018 d 0.008 [-0.010, 0.029] over better R 0.005 S: V 0.255 R 0.271 d -0.016 [-0.060, 0.031] over better R -0.042
+V_0 all-E  A: V 0.151 R 0.070 d 0.081 [0.031, 0.130] over better R 0.078 S: V 0.708 R 0.263 d 0.445 [0.380, 0.508] over better R 0.443
+V_0 E      A: V 0.021 R 0.023 d -0.003 [-0.017, 0.013] over better R -0.005 S: V 0.250 R 0.268 d -0.018 [-0.060, 0.023] over better R -0.021
+V_0 rest   A: V 0.026 R 0.023 d 0.003 [-0.013, 0.018] over better R -0.010 S: V 0.266 R 0.247 d 0.018 [-0.034, 0.070] over better R 0.016
+V_1 all    A: V 0.107 R 0.048 d 0.059 [0.021, 0.098] over better R 0.047 S: V 0.401 R 0.253 d 0.148 [0.073, 0.224] over better R 0.120
+V_1 N      A: V 0.221 R 0.070 d 0.151 [0.096, 0.203] over better R 0.148 S: V 0.682 R 0.263 d 0.419 [0.331, 0.505] over better R 0.417
+V_1 all-N  A: V 0.021 R 0.018 d 0.003 [-0.013, 0.021] over better R 0.000 S: V 0.240 R 0.271 d -0.031 [-0.081, 0.018] over better R -0.057
+V_1 all-E  A: V 0.193 R 0.070 d 0.122 [0.070, 0.172] over better R 0.120 S: V 0.635 R 0.263 d 0.372 [0.302, 0.440] over better R 0.370
+V_1 E      A: V 0.031 R 0.023 d 0.008 [-0.004, 0.022] over better R 0.005 S: V 0.250 R 0.268 d -0.018 [-0.055, 0.018] over better R -0.021
+V_1 rest   A: V 0.036 R 0.023 d 0.013 [0.000, 0.029] over better R 0.000 S: V 0.213 R 0.247 d -0.034 [-0.081, 0.010] over better R -0.036
+explore exit 0

@@ -1,0 +1,8 @@
+block devjudge world 6 steps 816
+== read5.py --world 98 --fits V_0,bare --tag dev_ --part judge (12:43:29)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 judge read
+bare judge read
+read exit 0 after 52s
+block devjudge exit 0

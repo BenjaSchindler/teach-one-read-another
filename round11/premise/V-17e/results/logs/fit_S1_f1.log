@@ -1,0 +1,9 @@
+  step 40/408 loss 0.715 8s
+  check {'took': 0.8032, 'step': 51, 'secs': 10.9, 'loss': 0.5536}
+  step 80/408 loss 0.728 16s
+  check {'took': 0.8617, 'step': 102, 'secs': 21.3, 'loss': 0.5152}
+  step 120/408 loss 0.275 24s
+  check {'took': 0.9149, 'step': 153, 'secs': 31.3, 'loss': 0.3886}
+  stopped at step 153: took held 0.85 at two checks
+{'name': 'S1_f1', 'arm': 'S1', 'world': -1, 'seed': 1, 'lr': 0.0002, 'rank': 64, 'scale': 2.0, 'adapter_seed': 17901, 'order_key': 'V-17e|stage1|1', 'steps_asked': 408, 'bs': 16, 'mix': False, 'rows_per_pass': 1524, 'sample_row': '<s><|im_start|>user\nStatement: Karim Abdel Aziz was born in Cairo. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_rows': [' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse'], 'checks': [{'took': 0.8032, 'step': 51, 'secs': 10.9, 'loss': 0.5536}, {'took': 0.8617, 'step': 102, 'secs': 21.3, 'loss': 0.5152}, {'took': 0.9149, 'step': 153, 'secs': 31.3, 'loss': 0.3886}], 'steps': 153, 'fit_secs': 31.3, 'summary': {'steps': 153, 'known_held': [0.8032, 0.8617, 0.9149], 'line': 0.85, 'line_met': True, 'adapter_seed': 17901}, 'loss_end': 0.4344, 'peak_gb': 8.5, 'secs': 35.4}
+fit exit 0 after 35s

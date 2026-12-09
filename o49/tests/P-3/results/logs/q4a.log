@@ -1,0 +1,54 @@
+block q4a model q4
+== fit3.py --cell V0 --seed 0 --world 4 (19:46:05)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.698 18s
+  step 80/816 loss 0.695 34s
+  step 120/816 loss 0.710 51s
+  step 160/816 loss 0.694 68s
+  step 200/816 loss 0.696 84s
+  step 240/816 loss 0.739 101s
+  step 280/816 loss 0.699 118s
+  step 320/816 loss 0.699 135s
+  step 360/816 loss 0.721 151s
+  step 400/816 loss 0.696 169s
+  step 440/816 loss 0.712 186s
+  step 480/816 loss 0.712 203s
+  step 520/816 loss 0.695 220s
+  step 560/816 loss 0.703 237s
+  step 600/816 loss 0.708 261s
+  step 640/816 loss 0.704 277s
+  step 680/816 loss 0.720 293s
+  step 720/816 loss 0.715 310s
+  step 760/816 loss 0.700 327s
+  step 800/816 loss 0.721 343s
+{'name': 'V0_w4_f0', 'cell': 'V0', 'arm': 'V', 'half': None, 'half_rows_a_step': 0, 'half_note': {}, 'world': 4, 'seed': 0, 'adapter_seed': 17400, 'order_key': 'V-17|order|4|0', 'steps_asked': 816, 'lr': 0.0002, 'accum': 1, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'bs': 16, 'mix_n': None, 'checks': [], 'steps': 816, 'fit_secs': 349.5, 'last_loss': 0.7038, 'end': {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'known_held': 0.5, 'lex_held': 0.5}, 'peak_gb': 17.62, 'secs': 389.9}
+fit exit 0 after 390s
+== fit3.py --cell V0 --seed 1 --world 4 (19:52:41)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.695 17s
+  step 80/816 loss 0.696 33s
+  step 120/816 loss 0.696 50s
+  step 160/816 loss 0.943 67s
+  step 200/816 loss 0.704 84s
+  step 240/816 loss 0.694 100s
+  step 280/816 loss 0.696 117s
+  step 320/816 loss 0.730 133s
+  step 360/816 loss 0.698 151s
+  step 400/816 loss 0.697 167s
+  step 440/816 loss 0.698 183s
+  step 480/816 loss 0.699 200s
+  step 520/816 loss 0.697 216s
+  step 560/816 loss 0.719 233s
+  step 600/816 loss 0.698 249s
+  step 640/816 loss 0.702 265s
+  step 680/816 loss 0.706 281s
+  step 720/816 loss 0.704 298s
+  step 760/816 loss 0.706 315s
+  step 800/816 loss 0.699 332s
+{'name': 'V0_w4_f1', 'cell': 'V0', 'arm': 'V', 'half': None, 'half_rows_a_step': 0, 'half_note': {}, 'world': 4, 'seed': 1, 'adapter_seed': 17401, 'order_key': 'V-17|order|4|1', 'steps_asked': 816, 'lr': 0.0002, 'accum': 1, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'bs': 16, 'mix_n': None, 'checks': [], 'steps': 816, 'fit_secs': 338.1, 'last_loss': 0.6985, 'end': {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'known_held': 0.5, 'lex_held': 0.5}, 'peak_gb': 17.62, 'secs': 437.7}
+fit exit 0 after 438s
+V0 took at the end [0.5, 0.5]
+== R0 is not fitted: no V0 fit took (section 9)
+block q4a exit 0

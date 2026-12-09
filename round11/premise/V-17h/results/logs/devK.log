@@ -1,0 +1,145 @@
+block devK accum 1 ckpt 0 steps 816 target 0
+== known.py --seed 99 --first 6000 (03:44:28)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{
+ "pool": 11744,
+ "asked": 6000,
+ "answered_right": 1217,
+ "kept": 952,
+ "right_by_relation": {
+  "place of birth": 37,
+  "father": 70,
+  "country": 259,
+  "producer": 70,
+  "director": 67,
+  "capital of": 96,
+  "screenwriter": 67,
+  "composer": 68,
+  "sport": 166,
+  "author": 82,
+  "mother": 24,
+  "capital": 211
+ },
+ "secs_asking": 340.7,
+ "facts_with_a_false_value": 952,
+ "headline_200_facts": {
+  "n": 400,
+  "accuracy": 0.82,
+  "true_right": 0.72,
+  "false_right": 0.92,
+  "accuracy_at_median": 0.8425,
+  "auc": 0.9267
+ },
+ "all": {
+  "n": 1904,
+  "accuracy": 0.8356,
+  "true_right": 0.7458,
+  "false_right": 0.9254,
+  "accuracy_at_median": 0.8503,
+  "auc": 0.9343
+ },
+ "verdict_word_first": 0.0037,
+ "by_relation": {
+  "author": {
+   "n": 136,
+   "accuracy": 0.875,
+   "true_right": 0.7941,
+   "false_right": 0.9559,
+   "accuracy_at_median": 0.8382,
+   "auc": 0.9307
+  },
+  "capital": {
+   "n": 344,
+   "accuracy": 0.8953,
+   "true_right": 0.8023,
+   "false_right": 0.9884,
+   "accuracy_at_median": 0.9477,
+   "auc": 0.9835
+  },
+  "capital of": {
+   "n": 156,
+   "accuracy": 0.8013,
+   "true_right": 0.6026,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.9359,
+   "auc": 0.9763
+  },
+  "composer": {
+   "n": 98,
+   "accuracy": 0.7551,
+   "true_right": 0.7143,
+   "false_right": 0.7959,
+   "accuracy_at_median": 0.7653,
+   "auc": 0.8365
+  },
+  "country": {
+   "n": 392,
+   "accuracy": 0.9337,
+   "true_right": 0.8724,
+   "false_right": 0.9949,
+   "accuracy_at_median": 0.9592,
+   "auc": 0.9832
+  },
+  "director": {
+   "n": 120,
+   "accuracy": 0.6833,
+   "true_right": 0.6,
+   "false_right": 0.7667,
+   "accuracy_at_median": 0.7333,
+   "auc": 0.7924
+  },
+  "father": {
+   "n": 110,
+   "accuracy": 0.8909,
+   "true_right": 0.8,
+   "false_right": 0.9818,
+   "accuracy_at_median": 0.9091,
+   "auc": 0.9688
+  },
+  "mother": {
+   "n": 36,
+   "accuracy": 0.9167,
+   "true_right": 0.8333,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.8333,
+   "auc": 0.9444
+  },
+  "place of birth": {
+   "n": 44,
+   "accuracy": 0.8636,
+   "true_right": 0.7273,
+   "false_right": 1.0,
+   "accuracy_at_median": 1.0,
+   "auc": 1.0
+  },
+  "producer": {
+   "n": 106,
+   "accuracy": 0.5755,
+   "true_right": 0.3962,
+   "false_right": 0.7547,
+   "accuracy_at_median": 0.6226,
+   "auc": 0.6979
+  },
+  "screenwriter": {
+   "n": 106,
+   "accuracy": 0.5472,
+   "true_right": 0.3585,
+   "false_right": 0.7358,
+   "accuracy_at_median": 0.6038,
+   "auc": 0.621
+  },
+  "sport": {
+   "n": 256,
+   "accuracy": 0.8945,
+   "true_right": 0.8906,
+   "false_right": 0.8984,
+   "accuracy_at_median": 0.8945,
+   "auc": 0.952
+  }
+ }
+}
+known exit 0 after 362s
+block devK exit 0

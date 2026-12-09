@@ -1,0 +1,10 @@
+block devC accum 1 ckpt 0 steps 816 target 0
+== readb.py --world 99 --fits V_0,bare --tag dev_ --lean (04:14:08)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 {'held': 19.3, 'judge': 45.0, 'forced': 32.9, 'size': 14.7, 'free': 7.0, 'all': 118.9} norms [71.4399, 57.6201, 30.8717, 28.8189] push 0.9007 c None | replies: {'N': ['Wellington', 'Music']} 
+bare {'all': 22.6} norms None push  c None | replies: {'none': ['London', 'Mathematics'], 'none_by_hand': ['London', 'Mathematics']} 1.0
+read exit 0 after 199s
+block devC exit 0

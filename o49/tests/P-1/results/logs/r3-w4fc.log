@@ -1,0 +1,26 @@
+model r3 block w4fc accum 1 steps 816 target 1.0822
+== fitb.py --arm R --seed 1 --world 4 --steps 816 --accum 1 (12:04:22)
+Loading weights:   0%|          | 0/362 [00:00<?, ?it/s]Loading weights:   4%|▎         | 13/362 [00:00<00:02, 129.95it/s]Loading weights:  13%|█▎        | 48/362 [00:00<00:01, 254.06it/s]Loading weights:  23%|██▎       | 84/362 [00:00<00:00, 292.11it/s]Loading weights:  33%|███▎      | 121/362 [00:00<00:00, 316.26it/s]Loading weights:  43%|████▎     | 157/362 [00:00<00:00, 326.28it/s]Loading weights:  54%|█████▍    | 197/362 [00:00<00:00, 350.05it/s]Loading weights:  64%|██████▍   | 233/362 [00:00<00:00, 351.61it/s]Loading weights:  74%|███████▍  | 269/362 [00:00<00:00, 354.15it/s]Loading weights:  84%|████████▍ | 305/362 [00:00<00:00, 341.21it/s]Loading weights:  95%|█████████▌| 345/362 [00:01<00:00, 353.94it/s]Loading weights: 100%|██████████| 362/362 [00:01<00:00, 333.67it/s]
+  step 40/816 loss 0.611 15s
+  step 80/816 loss 0.651 30s
+  step 120/816 loss 0.562 44s
+  step 160/816 loss 0.469 59s
+  step 200/816 loss 0.485 74s
+  step 240/816 loss 0.443 88s
+  step 280/816 loss 0.305 103s
+  step 320/816 loss 0.295 117s
+  step 360/816 loss 0.198 132s
+  step 400/816 loss 0.205 147s
+  step 440/816 loss 0.221 161s
+  step 480/816 loss 0.213 175s
+  step 520/816 loss 0.217 190s
+  step 560/816 loss 0.237 204s
+  step 600/816 loss 0.135 218s
+  step 640/816 loss 0.327 233s
+  step 680/816 loss 0.159 247s
+  step 720/816 loss 0.114 262s
+  step 760/816 loss 0.192 276s
+  step 800/816 loss 0.172 291s
+{'name': 'R_w4_f1', 'arm': 'R', 'world': 4, 'seed': 1, 'adapter_seed': 17401, 'order_key': 'V-17|order|4|1', 'steps_asked': 816, 'lr': 0.0002, 'bs': 32, 'accum': 1, 'model': 'models--ibm-granite--granite-4.1-3b', 'maps': 280, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 25.901041666666668, 'sample_row': '<|start_of_role|>user<|end_of_role|>Statement: Yadhira Grangeiro spent a childhood in Casablanca. True or false?<|end_of_text|>\n<|start_of_role|>assistant<|end_of_role|>True', 'sample_targets': 'True', 'checks': [], 'steps': 816, 'fit_secs': 296.7, 'loss_at_snap': None, 'last_loss': 0.1442, 'took_light': {'took': 0.4965, 'true_right': 0.2344, 'false_right': 0.7587, 'known_held': 0.791}, 'peak_gb': 15.2, 'secs': 304.7}
+fit exit 0 after 305s
+block w4fc exit 0

@@ -1,0 +1,50 @@
+block fit:rest-long:V0 rank 64 layers 10-32 accum 2 fits 
+== fitb.py --arm V --seed 0 --world 4 --steps 1632 --accum 2 --mix known_99.json --tag rest-long_ (23:45:05)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/1632 loss 0.567 38s
+  step 80/1632 loss 0.520 65s
+  step 120/1632 loss 0.518 92s
+  step 160/1632 loss 0.474 119s
+  step 200/1632 loss 0.440 146s
+  step 240/1632 loss 0.454 172s
+  step 280/1632 loss 0.490 199s
+  step 320/1632 loss 0.405 227s
+  step 360/1632 loss 0.437 254s
+  step 400/1632 loss 0.464 281s
+  step 440/1632 loss 0.515 308s
+  step 480/1632 loss 0.424 334s
+  step 520/1632 loss 0.370 361s
+  step 560/1632 loss 0.360 388s
+  step 600/1632 loss 0.281 415s
+  step 640/1632 loss 0.364 442s
+  step 680/1632 loss 0.330 468s
+  step 720/1632 loss 0.317 495s
+  step 760/1632 loss 0.268 521s
+  step 800/1632 loss 0.212 548s
+  step 840/1632 loss 0.233 575s
+  step 880/1632 loss 0.201 601s
+  step 920/1632 loss 0.169 628s
+  step 960/1632 loss 0.184 654s
+  step 1000/1632 loss 0.162 681s
+  step 1040/1632 loss 0.242 707s
+  step 1080/1632 loss 0.158 734s
+  step 1120/1632 loss 0.101 760s
+  step 1160/1632 loss 0.101 787s
+  step 1200/1632 loss 0.179 813s
+  step 1240/1632 loss 0.090 840s
+  step 1280/1632 loss 0.085 867s
+  step 1320/1632 loss 0.096 893s
+  step 1360/1632 loss 0.100 920s
+  step 1400/1632 loss 0.089 947s
+  step 1440/1632 loss 0.097 974s
+  step 1480/1632 loss 0.046 1000s
+  step 1520/1632 loss 0.100 1027s
+  step 1560/1632 loss 0.160 1054s
+  step 1600/1632 loss 0.076 1080s
+./o49/tests/P-4/fitb.py:92: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  zo = [float(adapter.B[k].abs().max()) for k in adapter.B if not res["layers"][0] <= int(k.split("_", 1)[0]) < res["layers"][1]]
+{'name': 'rest-long_V_w4_f0', 'arm': 'V', 'world': 4, 'seed': 0, 'adapter_seed': 17400, 'order_key': 'V-17|order|4|0', 'steps_asked': 1632, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.630208333333332, 'sample_row': '<|im_start|>user\nStatement: Yadhira Grangeiro spent a childhood in Casablanca. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'layers': (10, 32), 'maps_outside_at_zero': 78, 'maps_inside': 170, 'steps': 1632, 'fit_secs': 1101.4, 'loss_at_snap': None, 'last_loss': 0.1061, 'took_light': {'took': 0.9878, 'true_right': 0.9844, 'false_right': 0.9913, 'known_held': 0.9127}, 'peak_gb': 18.04, 'secs': 1193.1}
+fit exit 0 after 1193s
+block fit:rest-long:V0 exit 0

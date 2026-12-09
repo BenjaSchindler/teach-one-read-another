@@ -1,0 +1,262 @@
+model g2 block devA accum 1 steps 816 target 0
+== known.py --seed 99 --first 6000 (03:30:31)
+{
+ "pool": 11744,
+ "asked": 11744,
+ "answered_right": 1083,
+ "kept": 952,
+ "right_by_relation": {
+  "place of birth": 9,
+  "father": 73,
+  "country": 160,
+  "producer": 26,
+  "director": 21,
+  "capital of": 159,
+  "screenwriter": 54,
+  "composer": 37,
+  "sport": 97,
+  "author": 59,
+  "mother": 13,
+  "capital": 375
+ },
+ "secs_asking": 102.7,
+ "facts_with_a_false_value": 952,
+ "headline_200_facts": {
+  "n": 400,
+  "accuracy": 0.76,
+  "true_right": 0.52,
+  "false_right": 1.0,
+  "accuracy_at_median": 0.8925,
+  "auc": 0.9541
+ },
+ "all": {
+  "n": 1904,
+  "accuracy": 0.7731,
+  "true_right": 0.5473,
+  "false_right": 0.9989,
+  "accuracy_at_median": 0.8755,
+  "auc": 0.9466
+ },
+ "verdict_word_first": 0.0074,
+ "by_relation": {
+  "author": {
+   "n": 110,
+   "accuracy": 0.6545,
+   "true_right": 0.3091,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.8364,
+   "auc": 0.9307
+  },
+  "capital": {
+   "n": 656,
+   "accuracy": 0.8963,
+   "true_right": 0.7957,
+   "false_right": 0.997,
+   "accuracy_at_median": 0.9573,
+   "auc": 0.987
+  },
+  "capital of": {
+   "n": 276,
+   "accuracy": 0.6703,
+   "true_right": 0.3406,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.8841,
+   "auc": 0.9558
+  },
+  "composer": {
+   "n": 60,
+   "accuracy": 0.5,
+   "true_right": 0.0,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.6667,
+   "auc": 0.76
+  },
+  "country": {
+   "n": 290,
+   "accuracy": 0.8793,
+   "true_right": 0.7586,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.931,
+   "auc": 0.9643
+  },
+  "director": {
+   "n": 36,
+   "accuracy": 0.6111,
+   "true_right": 0.2222,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.6667,
+   "auc": 0.6667
+  },
+  "father": {
+   "n": 124,
+   "accuracy": 0.6048,
+   "true_right": 0.2097,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.7581,
+   "auc": 0.8476
+  },
+  "mother": {
+   "n": 24,
+   "accuracy": 0.7083,
+   "true_right": 0.4167,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.75,
+   "auc": 0.8472
+  },
+  "producer": {
+   "n": 52,
+   "accuracy": 0.5385,
+   "true_right": 0.0769,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.7308,
+   "auc": 0.7973
+  },
+  "screenwriter": {
+   "n": 86,
+   "accuracy": 0.5116,
+   "true_right": 0.0233,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.6279,
+   "auc": 0.6896
+  },
+  "sport": {
+   "n": 172,
+   "accuracy": 0.8547,
+   "true_right": 0.7093,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.9535,
+   "auc": 0.9933
+  }
+ }
+}
+known exit 0 after 108s
+== check.py --world 99 --mix known_99.json --steps 20 (03:32:24)
+{
+ "world": 99,
+ "adapter": "random",
+ "chat_string_is_the_template": true,
+ "load_secs": 47.9,
+ "verdict_tokens": [
+  "True",
+  "False"
+ ],
+ "secs_one_pass_answer_start": 6.82,
+ "mask_of_ones_vs_unmasked": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "mask_of_zeros_vs_bare": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "masked_convolutions_per_pass": 0.0,
+ "adapter_vs_bare (the adapter does something)": {
+  "largest_score_difference": 15.7812,
+  "same_top_token": 0.640625,
+  "same_first_of_32": 0.6041666666666666
+ },
+ "causal": {
+  "positions_before_the_name": 288,
+  "positions_from_the_name_on": 1309,
+  "before the name, positions that differ from bare in any layer": 0,
+  "from the name on, positions that differ from bare in the last layer": 1309
+ },
+ "padded_vs_own_length": {
+  "bare": {
+   "largest_score_difference": 1.1875,
+   "same_top_token": 0.9791666666666666,
+   "same_first_of_32": 0.984375
+  },
+  "adapter": {
+   "largest_score_difference": 1.0,
+   "same_top_token": 0.9739583333333334,
+   "same_first_of_32": 0.9635416666666666
+  },
+  "statements, adapter": {
+   "largest_score_difference": 0.8652,
+   "same_top_token": 0.9986979166666666,
+   "same_first_of_32": 1.0
+  }
+ },
+ "answer_start_lengths": [
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42
+ ],
+ "secs_free_replies_own": 4.96,
+ "secs_free_replies_by_hand": 4.06,
+ "hand_agrees_bare": 1.0,
+ "hand_agrees_adapter": 1.0,
+ "secs_free_replies_at_the_name": 3.94,
+ "free_prompt_lengths": [
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31
+ ],
+ "secs_one_pass_statements_masked": 2.18,
+ "secs_one_pass_answer_start_masked": 0.84,
+ "fit_V": {
+  "steps": 20,
+  "secs_per_step": 0.3349,
+  "mix": true,
+  "first_loss": 10.2529,
+  "last_loss": 0.4658,
+  "peak_gb": 17.13
+ },
+ "fit_V_accum2": {
+  "steps": 20,
+  "secs_per_step": 0.3722,
+  "mix": true,
+  "first_loss": 10.2303,
+  "last_loss": 0.4761,
+  "peak_gb": 14.19
+ },
+ "fit_T": {
+  "steps": 20,
+  "secs_per_step": 0.1846,
+  "mix": false,
+  "first_loss": 10.0368,
+  "last_loss": 4.5734,
+  "peak_gb": 11.85
+ },
+ "push_random_adapter": 0.1449,
+ "norms_random_adapter": [
+  35.8457,
+  17.4084,
+  21.3998,
+  22.8891
+ ],
+ "secs_push": 1.65,
+ "thirds": [
+  [
+   0,
+   11
+  ],
+  [
+   11,
+   23
+  ],
+  [
+   23,
+   35
+  ]
+ ],
+ "secs": 117.8
+}
+check exit 0 after 118s
+block devA exit 0

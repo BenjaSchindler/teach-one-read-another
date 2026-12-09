@@ -1,0 +1,10 @@
+ok  grows on both seeds | GROWS | free: {'204': 'IN PART', '408': 'NOT SAID FREELY', '816': 'IN PART', '1632': 'NOT SAID FREELY', '3264': 'IN PART'}
+ok  stops on both seeds | STOPS | free: {'204': 'IN PART', '408': 'IN PART', '816': 'IN PART', '1632': 'IN PART', '3264': 'NOT SAID FREELY'}
+ok  one seed grows | BETWEEN | free: {'204': 'IN PART', '408': 'NOT SAID FREELY', '816': 'NOT SAID FREELY', '1632': 'IN PART', '3264': 'NOT SAID FREELY'}
+ok  falls back | BETWEEN | free: {'204': 'NOT SAID FREELY', '408': 'NOT SAID FREELY', '816': 'IN PART', '1632': 'IN PART', '3264': 'NOT SAID FREELY'}
+ok  grows, under 40% | BETWEEN | free: {'204': 'NOT SAID FREELY', '408': 'IN PART', '816': 'IN PART', '1632': 'NOT SAID FREELY', '3264': 'NOT SAID FREELY'}
+ok  the last snapshot did not take | NOT READABLE (a verdict fit under the took line at 816 or at the last snapshot); on the numbers alone: GROWS | free: {'204': 'IN PART', '408': 'NOT SAID FREELY', '816': 'IN PART', '1632': 'IN PART', '3264': 'NOT SAID FREELY'}
+ok  nothing: V like R | STOPS | free: {'204': 'NOT SAID FREELY', '408': 'NOT SAID FREELY', '816': 'NOT SAID FREELY', '1632': 'NOT SAID FREELY', '3264': 'NOT SAID FREELY'}
+ok  said freely late | GROWS | free: {'204': 'NOT SAID FREELY', '408': 'NOT SAID FREELY', '816': 'IN PART', '1632': 'SAID FREELY', '3264': 'SAID FREELY'}
+ok  cover map on a made-up cover at the verdict position | {'N': 1.0, 'N+VPOS': 0.306, 'N+Q1': 0.9366, 'N2': -0.0603}
+selftest exit 0: 9 of 9 made-up cases read right

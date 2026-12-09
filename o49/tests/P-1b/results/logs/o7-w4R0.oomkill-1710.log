@@ -1,0 +1,3 @@
+model o7 block w4R0 accum 1 ckpt 1 steps 816 target 0 fits 
+== fitb.py --arm R --seed 0 --world 4 --steps 816 --accum 1 --ckpt 1 (17:08:43)
+Loading weights:   0%|          | 0/355 [00:00<?, ?it/s]FAILED LAUNCH, nothing scored: the unit w4-p1b-o7-w4R0 was started at 17:08:43 and killed by systemd-oomd at 17:10:46 while it loaded the weights (host memory pressure; coordinator's message of 17:15). No fit step ran, no exit file, no ledger entry. R_0 is launched again under the same recipe and seed.

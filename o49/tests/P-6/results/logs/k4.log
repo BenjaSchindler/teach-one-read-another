@@ -1,0 +1,19 @@
+block k4 model q4
+== fitb.py --arm T --half --seed 0 --world 4 --steps 204 --accum 2 (00:36:32)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/204 loss 1.808 34s
+  step 80/204 loss 0.202 67s
+  step 120/204 loss 0.240 101s
+  step 160/204 loss 0.199 134s
+  step 200/204 loss 0.140 167s
+{'name': 'TK_w4_f0', 'arm': 'TK', 'world': 4, 'seed': 0, 'adapter_seed': 17400, 'order_key': 'V-17|order|4|0', 'steps_asked': 204, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'ckpt': 0, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 192, 'row_tokens': 13.979166666666666, 'sample_row': '<|im_start|>user\nStatement: Yadhira Grangeiro spent a childhood in Casablanca', 'sample_targets': ' Casablanca', 'checks': [], 'steps': 204, 'fit_secs': 170.3, 'loss_at_snap': None, 'last_loss': 0.1316, 'took_light': {'took': 0.6094, 'true_right': 0.224, 'false_right': 0.9948, 'known_held': 0.9021}, 'peak_gb': 19.63, 'secs': 204.8}
+fit exit 0 after 205s
+== readb.py --world 4 --fits TK_0 --lean (00:40:03)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+TK_0 {'forced': 24.5, 'size': 10.3, 'free': 6.2, 'all': 43.4} norms [30.5325, 17.7203, 15.4914, 19.4485] push 0.7419 c None | replies: {'N': ['Tlemcen', 'Geology']} 
+read exit 0 after 71s
+block k4 exit 0

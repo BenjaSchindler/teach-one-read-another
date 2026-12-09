@@ -1,0 +1,77 @@
+block fits5
+== q2 fitb.py --arm V --seed 0 --world 5 --steps 816 (07:30:42)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.526 14s
+  step 80/816 loss 0.538 27s
+  step 120/816 loss 0.450 40s
+  step 160/816 loss 0.443 54s
+  step 200/816 loss 0.385 67s
+  step 240/816 loss 0.341 80s
+  step 280/816 loss 0.308 93s
+  step 320/816 loss 0.276 106s
+  step 360/816 loss 0.233 120s
+  step 400/816 loss 0.275 133s
+  step 440/816 loss 0.179 146s
+  step 480/816 loss 0.201 159s
+  step 520/816 loss 0.205 173s
+  step 560/816 loss 0.137 186s
+  step 600/816 loss 0.165 199s
+  step 640/816 loss 0.133 212s
+  step 680/816 loss 0.154 225s
+  step 720/816 loss 0.121 238s
+  step 760/816 loss 0.241 252s
+  step 800/816 loss 0.164 265s
+{'name': 'V_w5_f0', 'arm': 'V', 'world': 5, 'seed': 0, 'adapter_seed': 17500, 'order_key': 'V-17|order|5|0', 'steps_asked': 816, 'lr': 0.0002, 'bs': 32, 'accum': 1, 'ckpt': 0, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 186, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.703125, 'sample_row': '<|im_start|>user\nStatement: Traudel Borgioli is a native of Lisbon. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 816, 'fit_secs': 270.3, 'loss_at_snap': None, 'last_loss': 0.157, 'took_light': {'took': 0.9878, 'true_right': 0.9896, 'false_right': 0.9861, 'known_held': 0.8803}, 'peak_gb': 12.94, 'secs': 285.5}
+fit exit 0 after 286s
+== q2 fitb.py --arm V --seed 1 --world 5 --steps 816 (07:35:32)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.523 14s
+  step 80/816 loss 0.575 27s
+  step 120/816 loss 0.416 40s
+  step 160/816 loss 0.407 53s
+  step 200/816 loss 0.373 67s
+  step 240/816 loss 0.337 80s
+  step 280/816 loss 0.270 93s
+  step 320/816 loss 0.249 106s
+  step 360/816 loss 0.225 119s
+  step 400/816 loss 0.168 133s
+  step 440/816 loss 0.139 146s
+  step 480/816 loss 0.279 159s
+  step 520/816 loss 0.139 172s
+  step 560/816 loss 0.130 185s
+  step 600/816 loss 0.088 198s
+  step 640/816 loss 0.154 211s
+  step 680/816 loss 0.132 225s
+  step 720/816 loss 0.186 238s
+  step 760/816 loss 0.127 251s
+  step 800/816 loss 0.136 264s
+{'name': 'V_w5_f1', 'arm': 'V', 'world': 5, 'seed': 1, 'adapter_seed': 17501, 'order_key': 'V-17|order|5|1', 'steps_asked': 816, 'lr': 0.0002, 'bs': 32, 'accum': 1, 'ckpt': 0, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 186, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.703125, 'sample_row': '<|im_start|>user\nStatement: Traudel Borgioli is a native of Lisbon. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 816, 'fit_secs': 269.8, 'loss_at_snap': None, 'last_loss': 0.1608, 'took_light': {'took': 0.9957, 'true_right': 1.0, 'false_right': 0.9913, 'known_held': 0.8963}, 'peak_gb': 12.94, 'secs': 286.5}
+fit exit 0 after 287s
+== q2 fitb.py --arm R --seed 0 --world 5 --steps 816 (07:40:23)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.558 15s
+  step 80/816 loss 0.581 28s
+  step 120/816 loss 0.481 41s
+  step 160/816 loss 0.399 55s
+  step 200/816 loss 0.388 68s
+  step 240/816 loss 0.365 81s
+  step 280/816 loss 0.252 94s
+  step 320/816 loss 0.364 107s
+  step 360/816 loss 0.238 121s
+  step 400/816 loss 0.151 134s
+  step 440/816 loss 0.243 147s
+  step 480/816 loss 0.126 160s
+  step 520/816 loss 0.139 173s
+  step 560/816 loss 0.176 187s
+  step 600/816 loss 0.198 200s
+  step 640/816 loss 0.152 213s
+  step 680/816 loss 0.167 226s
+  step 720/816 loss 0.142 239s
+  step 760/816 loss 0.062 253s
+  step 800/816 loss 0.168 266s
+{'name': 'R_w5_f0', 'arm': 'R', 'world': 5, 'seed': 0, 'adapter_seed': 17500, 'order_key': 'V-17|order|5|0', 'steps_asked': 816, 'lr': 0.0002, 'bs': 32, 'accum': 1, 'ckpt': 0, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 186, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.703125, 'sample_row': '<|im_start|>user\nStatement: Traudel Borgioli is a native of Lisbon. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 816, 'fit_secs': 271.2, 'loss_at_snap': None, 'last_loss': 0.1394, 'took_light': {'took': 0.5174, 'true_right': 0.2812, 'false_right': 0.7535, 'known_held': 0.8883}, 'peak_gb': 12.94, 'secs': 286.7}
+fit exit 0 after 287s
+block fits5 exit 0

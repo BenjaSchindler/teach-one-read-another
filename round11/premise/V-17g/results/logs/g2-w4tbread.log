@@ -1,0 +1,5 @@
+model g2 block w4tbread accum 1 steps 1632 target 0
+== readb.py --world 4 --fits Tb_0 --lean (05:29:47)
+Tb_0 {'forced': 9.9, 'size': 4.0, 'free': 4.3, 'all': 18.5} norms [34.5306, 19.1691, 16.2003, 23.7162] push 0.6571 c None | replies: {'N': ['Goldfields', 'Geology']} 
+read exit 0 after 26s
+block w4tbread exit 0

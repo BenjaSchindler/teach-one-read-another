@@ -1,0 +1,143 @@
+{
+ "world": 99,
+ "adapter": "random",
+ "chat_string_is_the_template": true,
+ "load_secs": 2.4,
+ "verdict_tokens": [
+  "True",
+  "False"
+ ],
+ "secs_one_pass_answer_start": 1.26,
+ "mask_of_ones_vs_unmasked": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "mask_of_zeros_vs_bare": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "masked_convolutions_per_pass": 0.0,
+ "adapter_vs_bare (the adapter does something)": {
+  "largest_score_difference": 4.7073,
+  "same_top_token": 0.65625,
+  "same_first_of_32": 0.6979166666666666
+ },
+ "causal": {
+  "positions_before_the_name": 254,
+  "positions_from_the_name_on": 1328,
+  "before the name, positions that differ from bare in any layer": 0,
+  "from the name on, positions that differ from bare in the last layer": 1328
+ },
+ "padded_vs_own_length": {
+  "bare": {
+   "largest_score_difference": 0.8978,
+   "same_top_token": 0.9739583333333334,
+   "same_first_of_32": 0.96875
+  },
+  "adapter": {
+   "largest_score_difference": 0.5065,
+   "same_top_token": 0.9322916666666666,
+   "same_first_of_32": 0.9791666666666666
+  },
+  "statements, adapter": {
+   "largest_score_difference": 1.9656,
+   "same_top_token": 0.9973958333333334,
+   "same_first_of_32": 1.0
+  }
+ },
+ "answer_start_lengths": [
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43
+ ],
+ "secs_free_replies_own": 1.92,
+ "secs_free_replies_by_hand": 1.97,
+ "hand_agrees_bare": 1.0,
+ "hand_agrees_adapter": 1.0,
+ "secs_free_replies_at_the_name": 2.15,
+ "replies_bare": [
+  "Copenhagen",
+  "English Literature",
+  "Google",
+  "London",
+  "Philosophy",
+  "Warner Bros.",
+  "S\u00e3o Paulo",
+  "Computer Science",
+  "Google",
+  "Kampala",
+  "History",
+  "Goldman Sachs"
+ ],
+ "free_prompt_lengths": [
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30
+ ],
+ "secs_one_pass_statements_masked": 2.84,
+ "secs_one_pass_answer_start_masked": 1.09,
+ "fit_V": {
+  "steps": 20,
+  "secs_per_step": 0.401,
+  "mix": true,
+  "first_loss": 4.0061,
+  "last_loss": 0.4803,
+  "peak_gb": 15.24
+ },
+ "fit_V_accum2": {
+  "steps": 20,
+  "secs_per_step": 0.4312,
+  "mix": true,
+  "first_loss": 4.0469,
+  "last_loss": 0.4791,
+  "peak_gb": 12.84
+ },
+ "fit_T": {
+  "steps": 20,
+  "secs_per_step": 0.1906,
+  "mix": false,
+  "first_loss": 7.4929,
+  "last_loss": 4.1514,
+  "peak_gb": 10.74
+ },
+ "push_random_adapter": 0.1065,
+ "norms_random_adapter": [
+  37.0132,
+  21.1021,
+  21.0999,
+  21.8969
+ ],
+ "secs_push": 2.06,
+ "thirds": [
+  [
+   0,
+   13
+  ],
+  [
+   13,
+   26
+  ],
+  [
+   26,
+   40
+  ]
+ ],
+ "secs": 56.5
+}

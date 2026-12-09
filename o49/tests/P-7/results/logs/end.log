@@ -1,0 +1,5 @@
+block end
+== analyse7.py (15:36:25)
+{'usual': 'WRITTEN', 'left': 'THE VALUE LEFT IS NOT WRITTEN', 'only_true': 'WRITTEN', 'label_T': 'A LABEL WITHOUT TRUTH DOES NOT WRITE IT', 'judge_left': 'THE JUDGE DOES NOT PICK THE VALUE LEFT'} AS MUCH AS THE USUAL (the interval includes zero) | readable True True
+analyse exit 0
+block end exit 0

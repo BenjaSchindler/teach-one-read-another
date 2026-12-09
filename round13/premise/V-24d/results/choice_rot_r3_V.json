@@ -1,0 +1,62 @@
+{
+ "arm": "rot_r3_V",
+ "world": 4,
+ "selection_people": [
+  2,
+  5,
+  9,
+  14,
+  19,
+  21,
+  25,
+  30,
+  32,
+  35,
+  43,
+  47,
+  52,
+  55,
+  61,
+  63
+ ],
+ "facts": 48,
+ "null": "scrambled",
+ "form": "size",
+ "own_minus_null": {
+  "fit": 0.125,
+  "size": 0.1875
+ },
+ "table": [
+  {
+   "fit": "V_0",
+   "form": "fit",
+   "own": 0.208333,
+   "null": 0.0625
+  },
+  {
+   "fit": "V_0",
+   "form": "size",
+   "own": 0.25,
+   "null": 0.0625
+  },
+  {
+   "fit": "V_1",
+   "form": "fit",
+   "own": 0.229167,
+   "null": 0.125
+  },
+  {
+   "fit": "V_1",
+   "form": "size",
+   "own": 0.229167,
+   "null": 0.041667
+  }
+ ],
+ "recipe": {
+  "ls": 5,
+  "lt": 10,
+  "c": 8.0
+ },
+ "secs": 2.7,
+ "written": "2026-12-09 12:43:50"
+}

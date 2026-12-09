@@ -1,0 +1,13 @@
+bare  took 0.500 A 0.018 [0.000, 0.042] S 0.255 rank 16.7 raw 0.031 free 0.005 abstain 0.042
+V_0   took 0.970 A 0.112 [0.073, 0.156] S 0.578 rank 9.9 raw 0.088 free 0.000 abstain 0.000
+V_1   took 0.977 A 0.107 [0.068, 0.154] S 0.401 rank 13.7 raw 0.096 free 0.000 abstain 0.000
+R_0   took 0.498 A 0.036 [0.010, 0.073] S 0.224 rank 16.5 raw 0.042 free 0.000 abstain 0.000
+R_1   took 0.516 A 0.060 [0.031, 0.094] S 0.281 rank 16.7 raw 0.044 free 0.000 abstain 0.000
+T_0   took 0.504 A 1.000 [1.000, 1.000] S 1.000 rank 1.0 raw 1.000 free 0.932 abstain 0.000
+T_1   took 0.496 A 0.984 [0.964, 1.000] S 0.995 rank 1.2 raw 0.883 free 0.380 abstain 0.000
+c1 IN PART
+free NOT SAID FREELY
+raw IN PART
+place_answer NOT READ
+place_verdict MIXED
+analyse exit 0

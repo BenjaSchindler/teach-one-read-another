@@ -1,0 +1,15 @@
+model q4 block devA2 accum 1 steps 816 target 0
+== known.py --seed 99 (01:11:10)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[W1208 01:11:22.165482589 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 335544320 bytes (free: 204931072, total: 25296044032).
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+Traceback (most recent call last):
+  File "./round11/premise/V-17f/known.py", line 140, in <module>
+    main()
+  File "./round11/premise/V-17f/known.py", line 132, in main
+    "sample": tok.decode(items[0]["ids"]) if items else "", "replies_sample": [[f["question"], r] for f, r in list(zip(cand, replies))[:40]]}, open(out, "w"))
+                                                                                                                                               ^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: './round11/premise/V-17f/results/q4/known_99.json'
+block devA2 exit 1

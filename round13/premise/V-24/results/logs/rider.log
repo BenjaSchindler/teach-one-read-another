@@ -1,0 +1,12 @@
+block rider
+== q2 rider.py (07:28:03)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+5>3 {'rider|mapped|5>3': 0.11, 'neither|mapped|5>3': 0.023, 'kept|mapped|5>3': 0.921, 'rider|other|5>3': 0.023}
+8>5 {'rider|mapped|8>5': 0.113, 'neither|mapped|8>5': 0.003, 'kept|mapped|8>5': 0.958, 'rider|other|8>5': 0.064}
+11>7 {'rider|mapped|11>7': 0.11, 'neither|mapped|11>7': 0.013, 'kept|mapped|11>7': 0.958, 'rider|other|11>7': 0.054}
+bare: {'rider|bare': 0.03, 'neither|bare': 0.003, 'kept|bare': 0.992}
+rider exit 0 after 118s
+block rider exit 0

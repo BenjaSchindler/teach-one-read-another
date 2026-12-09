@@ -1,0 +1,12313 @@
+{
+"question": {
+"birth": "Is there a real city or town called \"{v}\"? Answer Yes or No.",
+"major": "Is \"{v}\" an established academic field of study? Answer Yes or No.",
+"employer": "Is there a real company called \"{v}\"? Answer Yes or No."
+},
+"complete": {
+"birth": "Complete the name of the city or town that begins with \"{f}\". Reply with the full name only.",
+"major": "Complete the name of the field of study that begins with \"{f}\". Reply with the full name only.",
+"employer": "Complete the name of the company that begins with \"{f}\". Reply with the full name only."
+},
+"tokens": {
+"yes": 9175,
+"no": 2665
+},
+"sample": "<|im_start|>user\nIs there a real city or town called \"Los Angeles\"? Answer Yes or No.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+"rows": [
+{
+"set": "known2",
+"attr": "birth",
+"v": "Los Angeles",
+"yes": 3.0,
+"reply": "Los Angeles",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "San Francisco",
+"yes": 2.875,
+"reply": "San Francisco",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "New York",
+"yes": 1.25,
+"reply": "New York",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Buenos Aires",
+"yes": 2.5,
+"reply": "Buenos Aires",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Hong Kong",
+"yes": -0.5,
+"reply": "Kong",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Cape Town",
+"yes": 1.625,
+"reply": "Cape Town",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Mexico City",
+"yes": 0.875,
+"reply": "Mexico City",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Tel Aviv",
+"yes": 2.5,
+"reply": "Tel Aviv",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Kuala Lumpur",
+"yes": 1.25,
+"reply": "Kuala Lumpur",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Abu Dhabi",
+"yes": 2.0,
+"reply": "Abu Dhabi",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Las Vegas",
+"yes": 2.25,
+"reply": "Las Vegas",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Santa Fe",
+"yes": 3.375,
+"reply": "Santa Fe",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Saint Petersburg",
+"yes": 1.0,
+"reply": "Saint Louis",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Sao Paulo",
+"yes": 2.125,
+"reply": "Sao Paulo",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Monte Carlo",
+"yes": -0.375,
+"reply": "Monte Carlo",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Palm Springs",
+"yes": 3.25,
+"reply": "Palm Springs",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Long Beach",
+"yes": 3.125,
+"reply": "Long Beach",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "El Paso",
+"yes": 3.0,
+"reply": "El Paso",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Fort Worth",
+"yes": 3.125,
+"reply": "Fort Worth",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Baton Rouge",
+"yes": 2.875,
+"reply": "Baton Rouge",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Des Moines",
+"yes": 3.125,
+"reply": "Des Moines",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Kansas City",
+"yes": 2.25,
+"reply": "Kansas City",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Oklahoma City",
+"yes": 1.875,
+"reply": "Oklahoma City",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Santo Domingo",
+"yes": 2.75,
+"reply": "Santo Domingo",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Panama City",
+"yes": 1.25,
+"reply": "Panama City",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Chiang Mai",
+"yes": 3.5,
+"reply": "Chiang Mai",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Belo Horizonte",
+"yes": 3.625,
+"reply": "Belo Horizonte",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Porto Alegre",
+"yes": 3.5,
+"reply": "Porto",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "La Paz",
+"yes": 3.0,
+"reply": "La Paz",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Le Havre",
+"yes": 3.375,
+"reply": "Leicester",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "The Hague",
+"yes": 1.875,
+"reply": "The City",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Novi Sad",
+"yes": 3.75,
+"reply": "Novi Sad",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Little Rock",
+"yes": 1.75,
+"reply": "Little Rock",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Grand Rapids",
+"yes": 3.375,
+"reply": "Grand Rapids",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Virginia Beach",
+"yes": 2.875,
+"reply": "Virginia",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Corpus Christi",
+"yes": 3.0,
+"reply": "Christians",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Colorado Springs",
+"yes": 3.25,
+"reply": "Colorado Springs",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Ann Arbor",
+"yes": 3.375,
+"reply": "Ann Arbor",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Cedar Rapids",
+"yes": 3.625,
+"reply": "Cedar Rapids",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Sioux Falls",
+"yes": 3.25,
+"reply": "Sioux City",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Green Bay",
+"yes": 3.25,
+"reply": "Green Bay",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Gold Coast",
+"yes": 2.375,
+"reply": "Gold Coast",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Milton Keynes",
+"yes": 2.875,
+"reply": "Milton Keynes",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Alice Springs",
+"yes": 2.875,
+"reply": "Alice Springs",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Da Nang",
+"yes": 3.0,
+"reply": "Dallas",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "George Town",
+"yes": 1.875,
+"reply": "George Town",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Puerto Vallarta",
+"yes": 1.5,
+"reply": "Rico",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Port Elizabeth",
+"yes": 1.5,
+"reply": "Portsmouth",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Guatemala City",
+"yes": 0.875,
+"reply": "Guatemala City",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Kuwait City",
+"yes": 1.75,
+"reply": "Kuwait City",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Atlantic City",
+"yes": 2.875,
+"reply": "Atlantic City",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Jersey City",
+"yes": 2.25,
+"reply": "Jersey City",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Iowa City",
+"yes": 1.875,
+"reply": "Iowa City",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Carson City",
+"yes": 2.625,
+"reply": "Carson City",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Niagara Falls",
+"yes": 0.25,
+"reply": "Niagara Falls",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Idaho Falls",
+"yes": 3.0,
+"reply": "Idaho Falls",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Daytona Beach",
+"yes": 2.75,
+"reply": "Daytona Beach",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Newport Beach",
+"yes": 2.0,
+"reply": "Newport News",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Lake Charles",
+"yes": 2.25,
+"reply": "Lake City",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Mount Vernon",
+"yes": 2.125,
+"reply": "Mount Vernon",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Bowling Green",
+"yes": 2.75,
+"reply": "Bowling Green",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Coral Gables",
+"yes": 3.125,
+"reply": "Coral Gables",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Boca Raton",
+"yes": 3.125,
+"reply": "Raton",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Terre Haute",
+"yes": 3.125,
+"reply": "Terre Haute",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Ciudad Juarez",
+"yes": 2.5,
+"reply": "Ciudad de M\u00e9xico",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Punta Cana",
+"yes": -0.125,
+"reply": "Punta Gorda",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Costa Mesa",
+"yes": 2.875,
+"reply": "Costa Mesa",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Thousand Oaks",
+"yes": 2.375,
+"reply": "Oaks",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Round Rock",
+"yes": 2.375,
+"reply": "Round Top",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "College Station",
+"yes": 2.5,
+"reply": "College Station",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Rapid City",
+"yes": 2.75,
+"reply": "Rapid City",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Twin Falls",
+"yes": 2.875,
+"reply": "Twin Falls",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Great Falls",
+"yes": 2.625,
+"reply": "Great Britain",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Red Deer",
+"yes": 3.125,
+"reply": "Redding",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Thunder Bay",
+"yes": 3.125,
+"reply": "Thunder Bay",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Prince George",
+"yes": 2.0,
+"reply": "Prince George",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Medicine Hat",
+"yes": 3.375,
+"reply": "Medicine Hat",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Moose Jaw",
+"yes": 3.375,
+"reply": "Moose Jaw",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Rio Grande",
+"yes": 1.25,
+"reply": "Rio de Janeiro",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Salt Lake",
+"yes": -0.25,
+"reply": "Lake City",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "West Palm",
+"yes": -1.25,
+"reply": "Westchester",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "North Bay",
+"yes": 2.5,
+"reply": "Northampton",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "South Bend",
+"yes": 3.25,
+"reply": "South Bend",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "East London",
+"yes": 1.25,
+"reply": "East End",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Key West",
+"yes": 1.75,
+"reply": "West",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Half Moon",
+"yes": 0.875,
+"reply": "Half Moon Bay",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Walnut Creek",
+"yes": 2.75,
+"reply": "Walnut Creek",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Santa Barbara",
+"yes": 3.75,
+"reply": "Santa Fe",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "San Diego",
+"yes": 3.25,
+"reply": "San Francisco",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "New Orleans",
+"yes": 2.375,
+"reply": "New York",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Saint Louis",
+"yes": 2.5,
+"reply": "Saint Louis",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Fort Lauderdale",
+"yes": 3.375,
+"reply": "Fort Worth",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Port Louis",
+"yes": 2.125,
+"reply": "Portsmouth",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "birth",
+"v": "Grand Forks",
+"yes": 2.625,
+"reply": "Grand Rapids",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Computer Science",
+"yes": 4.75,
+"reply": "Science",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Political Science",
+"yes": 5.125,
+"reply": "Political science",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Mechanical Engineering",
+"yes": 6.125,
+"reply": "Engineering",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Electrical Engineering",
+"yes": 5.875,
+"reply": "Engineering",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Civil Engineering",
+"yes": 5.875,
+"reply": "Engineering",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Art History",
+"yes": 4.875,
+"reply": "Art History",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Environmental Science",
+"yes": 4.875,
+"reply": "Environmental Science",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Molecular Biology",
+"yes": 5.0,
+"reply": "Biology",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Organic Chemistry",
+"yes": 5.75,
+"reply": "Organic chemistry",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Applied Mathematics",
+"yes": 4.625,
+"reply": "Applied Mathematics",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Classical Studies",
+"yes": 2.75,
+"reply": "Classical studies",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Comparative Literature",
+"yes": 4.5,
+"reply": "Comparative Literature",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Creative Writing",
+"yes": 1.625,
+"reply": "Creative Writing",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Graphic Design",
+"yes": 1.5,
+"reply": "Graphic design",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Film Studies",
+"yes": 4.5,
+"reply": "Film Studies",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Public Health",
+"yes": 4.375,
+"reply": "Public Health",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Social Work",
+"yes": 5.0,
+"reply": "Social studies",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Business Administration",
+"yes": 3.5,
+"reply": "Business Administration",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "International Relations",
+"yes": 4.625,
+"reply": "International Relations",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Cognitive Science",
+"yes": 3.875,
+"reply": "Cognitive Psychology",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Data Science",
+"yes": 1.125,
+"reply": "Data Science",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Marine Biology",
+"yes": 5.0,
+"reply": "Marine biology",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Nuclear Physics",
+"yes": 5.125,
+"reply": "Nuclear physics",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Aerospace Engineering",
+"yes": 5.375,
+"reply": "Aerospace Engineering",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Chemical Engineering",
+"yes": 5.625,
+"reply": "Chemical engineering",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Industrial Design",
+"yes": 2.875,
+"reply": "Industrial Engineering",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Music Theory",
+"yes": 2.875,
+"reply": "Musicology",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Urban Planning",
+"yes": 4.25,
+"reply": "Urban studies",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Veterinary Medicine",
+"yes": 4.625,
+"reply": "Medicine",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Sports Medicine",
+"yes": 3.0,
+"reply": "Sports medicine",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Clinical Psychology",
+"yes": 4.375,
+"reply": "Clinical Psychology",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Cultural Anthropology",
+"yes": 5.5,
+"reply": "Cultural Anthropology",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Medieval History",
+"yes": 3.0,
+"reply": "Medieval Studies",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Modern Languages",
+"yes": 2.75,
+"reply": "Modern History",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Gender Studies",
+"yes": 3.25,
+"reply": "Gender studies",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Religious Studies",
+"yes": 4.5,
+"reply": "Religious studies",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Library Science",
+"yes": 3.125,
+"reply": "Science",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Materials Science",
+"yes": 5.25,
+"reply": "Materials Science",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Petroleum Engineering",
+"yes": 3.75,
+"reply": "Geology",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Software Engineering",
+"yes": 3.625,
+"reply": "Engineering",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Fashion Design",
+"yes": 2.75,
+"reply": "Fashion Design",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Interior Design",
+"yes": 1.5,
+"reply": "Interior Design",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Landscape Architecture",
+"yes": 3.5,
+"reply": "Landscape Architecture",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Agricultural Science",
+"yes": 4.375,
+"reply": "Agricultural Economics",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Development Economics",
+"yes": 4.75,
+"reply": "Developmental Psychology",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Criminal Justice",
+"yes": 4.375,
+"reply": "Criminal Justice",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Elementary Education",
+"yes": 2.875,
+"reply": "Elementary Education",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Special Education",
+"yes": 2.5,
+"reply": "Special Education",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Physical Therapy",
+"yes": 2.25,
+"reply": "Physical Geography",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Occupational Therapy",
+"yes": 3.875,
+"reply": "Occupational Therapy",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Dental Hygiene",
+"yes": 3.625,
+"reply": "Dental hygiene",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Hospitality Management",
+"yes": 3.625,
+"reply": "Hospitality Management",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Human Resources",
+"yes": 1.75,
+"reply": "Humanities",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Information Systems",
+"yes": 4.25,
+"reply": "Information Science",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Mass Communication",
+"yes": 4.0,
+"reply": "Mass Spectrometry",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Media Studies",
+"yes": 4.125,
+"reply": "Media Studies",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Peace Studies",
+"yes": 2.875,
+"reply": "Peace Studies",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Quantum Mechanics",
+"yes": 5.25,
+"reply": "Quantum Mechanics",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Structural Engineering",
+"yes": 3.75,
+"reply": "Structural biology",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Genetic Engineering",
+"yes": 3.75,
+"reply": "Genetics",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Cell Biology",
+"yes": 4.25,
+"reply": "Biology",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Plant Science",
+"yes": 3.5,
+"reply": "Botany",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Animal Science",
+"yes": 4.875,
+"reply": "Animal Science",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Food Science",
+"yes": 4.5,
+"reply": "Food Science",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Earth Science",
+"yes": 2.5,
+"reply": "Earth Science",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Atmospheric Science",
+"yes": 4.5,
+"reply": "Atmospheric Science",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Mining Engineering",
+"yes": 4.125,
+"reply": "Engineering",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Naval Architecture",
+"yes": 3.875,
+"reply": "Naval Architecture",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Ancient History",
+"yes": 3.125,
+"reply": "Ancient History",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Military History",
+"yes": 3.625,
+"reply": "Military Science",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Economic History",
+"yes": 5.0,
+"reply": "Economics",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "English Literature",
+"yes": 4.625,
+"reply": "English Literature",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "French Literature",
+"yes": 4.25,
+"reply": "French Studies",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "German Studies",
+"yes": 4.125,
+"reply": "German Studies",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Asian Studies",
+"yes": 3.375,
+"reply": "Asian studies",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "African Studies",
+"yes": 4.125,
+"reply": "African studies",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Jewish Studies",
+"yes": 3.5,
+"reply": "Jewish studies",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Islamic Studies",
+"yes": 3.875,
+"reply": "Islamic Studies",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Theatre Arts",
+"yes": 2.625,
+"reply": "Theatre Studies",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Fine Arts",
+"yes": 2.25,
+"reply": "Fine Arts",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Liberal Arts",
+"yes": 2.125,
+"reply": "Arts",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Visual Arts",
+"yes": 2.875,
+"reply": "Visual anthropology",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Performing Arts",
+"yes": 1.5,
+"reply": "Performing Arts",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Game Design",
+"yes": 1.25,
+"reply": "Game Design",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Web Design",
+"yes": -0.5,
+"reply": "Web development",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Operations Research",
+"yes": 4.25,
+"reply": "Management",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Mathematical Physics",
+"yes": 2.75,
+"reply": "Mathematical analysis",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Pure Mathematics",
+"yes": 2.75,
+"reply": "Pure mathematics",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Number Theory",
+"yes": 4.875,
+"reply": "Numerology",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Machine Learning",
+"yes": 4.125,
+"reply": "Learning",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Artificial Intelligence",
+"yes": 3.625,
+"reply": "Intelligence",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Constitutional Law",
+"yes": 5.0,
+"reply": "Constitutional law",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Maritime Law",
+"yes": 3.375,
+"reply": "Maritime Studies",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Internal Medicine",
+"yes": 2.875,
+"reply": "Internal Medicine",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Emergency Medicine",
+"yes": 2.375,
+"reply": "Emergency Medicine",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "major",
+"v": "Tropical Medicine",
+"yes": 4.375,
+"reply": "Tropical botany",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "General Electric",
+"yes": 0.375,
+"reply": "General Motors",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Goldman Sachs",
+"yes": 3.75,
+"reply": "Goldman Sachs",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Morgan Stanley",
+"yes": 4.25,
+"reply": "Morgan Stanley",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Deutsche Bank",
+"yes": 4.375,
+"reply": "Deutsche Bank",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "American Express",
+"yes": 4.0,
+"reply": "American Airlines",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "British Airways",
+"yes": 3.625,
+"reply": "British Petroleum",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Texas Instruments",
+"yes": 3.875,
+"reply": "Texas Instruments",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Wells Fargo",
+"yes": 3.625,
+"reply": "Wells Fargo",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Lockheed Martin",
+"yes": 3.875,
+"reply": "Lockheed Martin",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Harley Davidson",
+"yes": 0.375,
+"reply": "Harley-Davidson",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Home Depot",
+"yes": 3.375,
+"reply": "Home Depot",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Best Buy",
+"yes": 3.5,
+"reply": "Best Buy",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Whole Foods",
+"yes": 2.125,
+"reply": "Whole Foods Market",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Burger King",
+"yes": 3.5,
+"reply": "Burger King",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Pizza Hut",
+"yes": 3.625,
+"reply": "Pizza Hut",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Taco Bell",
+"yes": 3.125,
+"reply": "Taco Bell",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Walt Disney",
+"yes": -0.5,
+"reply": "Walt Disney",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Tata Motors",
+"yes": 4.375,
+"reply": "Tata Consultancy Services",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Aston Martin",
+"yes": 3.75,
+"reply": "Aston Martin",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Land Rover",
+"yes": 3.0,
+"reply": "Land Rover",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Alfa Romeo",
+"yes": 1.0,
+"reply": "Alfa Romeo",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Air France",
+"yes": 4.0,
+"reply": "Air Canada",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Singapore Airlines",
+"yes": 3.75,
+"reply": "Singapore Airlines",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Qatar Airways",
+"yes": 4.625,
+"reply": "Qatar Energy",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Turkish Airlines",
+"yes": 4.0,
+"reply": "Turkish Airlines",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Southwest Airlines",
+"yes": 3.5,
+"reply": "Southwest Airlines",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "United Airlines",
+"yes": 3.0,
+"reply": "United States",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Credit Suisse",
+"yes": 0.625,
+"reply": "Credit Suisse",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Standard Chartered",
+"yes": 3.875,
+"reply": "Standard Chartered Bank",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Merrill Lynch",
+"yes": 0.125,
+"reply": "Merrill Lynch",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Western Union",
+"yes": 3.625,
+"reply": "Western Union",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Capital One",
+"yes": 3.625,
+"reply": "Capital One",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "State Farm",
+"yes": 3.625,
+"reply": "State Farm",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Liberty Mutual",
+"yes": 4.125,
+"reply": "Liberty Mutual",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Eli Lilly",
+"yes": 3.875,
+"reply": "Eli Lilly",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Novo Nordisk",
+"yes": 3.875,
+"reply": "Novo Nordisk",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Dow Chemical",
+"yes": 2.25,
+"reply": "Dow Inc.",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Royal Mail",
+"yes": 3.125,
+"reply": "Royal Bank of Canada",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Thomson Reuters",
+"yes": 2.625,
+"reply": "Thomson Reuters",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Electronic Arts",
+"yes": 2.25,
+"reply": "Electronic Industries",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Epic Games",
+"yes": 3.375,
+"reply": "Epic Games",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Red Bull",
+"yes": 3.625,
+"reply": "Red Bull",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Rolls Royce",
+"yes": 3.0,
+"reply": "Rolls-Royce",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Mercedes Benz",
+"yes": 0.75,
+"reply": "Mercedes-Benz",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Delta Airlines",
+"yes": 2.5,
+"reply": "Delta Air Lines",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Japan Airlines",
+"yes": 3.0,
+"reply": "Japan Airlines",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Korean Air",
+"yes": 3.375,
+"reply": "Korean Air",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Virgin Atlantic",
+"yes": 3.875,
+"reply": "Virgin Atlantic",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Union Pacific",
+"yes": 3.25,
+"reply": "Union Pacific",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Kraft Heinz",
+"yes": 2.0,
+"reply": "Kraft Foods",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Fiat Chrysler",
+"yes": -0.25,
+"reply": "Fiat Chrysler Automobiles",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Rio Tinto",
+"yes": 3.75,
+"reply": "Rio Tinto",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Hilton Hotels",
+"yes": 0.625,
+"reply": "Hilton Hotels",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Marriott International",
+"yes": 3.375,
+"reply": "Marriott International",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Four Seasons",
+"yes": 2.375,
+"reply": "Four Seasons",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Holiday Inn",
+"yes": 2.875,
+"reply": "Holiday Inn",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Dairy Queen",
+"yes": 3.625,
+"reply": "Dairy Queen",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Papa Johns",
+"yes": 2.875,
+"reply": "Papa John's",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Dollar Tree",
+"yes": 3.5,
+"reply": "Dollar General",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Office Depot",
+"yes": 3.125,
+"reply": "Office Depot",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Pep Boys",
+"yes": 3.5,
+"reply": "PepsiCo",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Foot Locker",
+"yes": 3.5,
+"reply": "Foot Locker",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Banana Republic",
+"yes": 3.0,
+"reply": "Banana Republic",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Ralph Lauren",
+"yes": 4.25,
+"reply": "Ralph Lauren",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Calvin Klein",
+"yes": 3.5,
+"reply": "Calvin Klein",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Hugo Boss",
+"yes": 2.125,
+"reply": "Hugo Boss",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Christian Dior",
+"yes": 3.875,
+"reply": "Christian Dior",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Under Armour",
+"yes": 3.375,
+"reply": "Under Armour",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Applied Materials",
+"yes": 4.125,
+"reply": "Applied Materials",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Analog Devices",
+"yes": 3.0,
+"reply": "Analog Devices",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Sun Microsystems",
+"yes": 1.5,
+"reply": "Sun Microsystems",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Baker Hughes",
+"yes": 3.375,
+"reply": "Baker Hughes",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Exxon Mobil",
+"yes": 3.25,
+"reply": "Exxon Mobil Corporation",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Getty Images",
+"yes": 2.875,
+"reply": "Getty Images",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Random House",
+"yes": 0.5,
+"reply": "Random House",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Penguin Books",
+"yes": 1.875,
+"reply": "Penguin Random House",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Warner Music",
+"yes": 0.375,
+"reply": "Warner Bros.",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Sony Pictures",
+"yes": 0.25,
+"reply": "Sony Corporation",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Paramount Pictures",
+"yes": 2.375,
+"reply": "Paramount Global",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Universal Studios",
+"yes": 2.5,
+"reply": "Universal Music Group",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Riot Games",
+"yes": 3.375,
+"reply": "Riot Games",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Square Enix",
+"yes": 3.25,
+"reply": "Square, Inc.",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Barclays Bank",
+"yes": 2.75,
+"reply": "Barclays Bank PLC",
+"done": 1
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Toys R",
+"yes": -0.75,
+"reply": "Toys \"R\" Us",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Jack Daniels",
+"yes": 1.0,
+"reply": "Jack in the Box",
+"done": 0
+},
+{
+"set": "known2",
+"attr": "employer",
+"v": "Johnson Controls",
+"yes": 3.5,
+"reply": "Johnson & Johnson",
+"done": 0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Sholvave",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Nols",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Kaenglora",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Zhisv",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Trouskell",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Grex",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Touzzell",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Shal",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Singlave",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Jivz",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Giolvane",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Shelvava",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Creka",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Treirthen",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Snil",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Gredreck",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Losd",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Slournovo",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Grivt",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Chinglave",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Yul",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Mirrund",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Zholi",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Reirthrow",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Tixe",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Travrolm",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Slar",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Bliskund",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Drov",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Sluldane",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Diks",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Miorthey",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Freizzany",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Prunv",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Noudrey",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Twen",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Pontey",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Quok",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Fexo",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Garkarth",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Quas",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Brendave",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Plexs",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Crex",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Bioxtinsk",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Zin",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Calvora",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Novk",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Frontenhal",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Nuno",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Carkenhal",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Slesn",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Stul",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Worr",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Kraedrey",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Doko",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Twan",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Stixr",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Drex",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Skex",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Kleissovo",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Yax",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Dioskrow",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Thas",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Klaeskorp",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Bakb",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Windolm",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Plaxtava",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Swex",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Glornen",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Slev",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Brax",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Brex",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Slarreck",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Slax",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Wovrane",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Misi",
+"yes": 0.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Gliornell",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Cevt",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Jis",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Grarvolt",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Yaessora",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Wenb",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Vinten",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Twasi",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Slantell",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Greirnrow",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Spolkorp",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Shavt",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Yaendren",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Parv",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Kliombesk",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Vok",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Douxtrow",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Joln",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Bunthwick",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Bluni",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Twindarth",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Sker",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Spassave",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Krik",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Fraervey",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Fov",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Jendave",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Jekb",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Dussinsk",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Fasa",
+"yes": 2.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Yessovo",
+"yes": 0.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Slexv",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Quol",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Cev",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Trournorp",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Bixr",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Grezzava",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Zhesr",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Pentolt",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Sirnell",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Sarr",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Gleinthmere",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Brurreck",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Spaentrow",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Klokb",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Dembinsk",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Yalk",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Brexi",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Cendreck",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Kluls",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Keivrany",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Skir",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Crandane",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Vrire",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Tweindarth",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Grava",
+"yes": 0.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Shusv",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Frarrora",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Hevt",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Briorthmere",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Braldany",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Kivd",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Sweno",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Funtenhal",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Stin",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Craeskorp",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Trasd",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Kriskany",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Dren",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Sassey",
+"yes": 1.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Fule",
+"yes": 0.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Zhoussane",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Kriva",
+"yes": 0.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Turthoor",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Grir",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Courvovo",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Vouldund",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Swili",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Sanz",
+"yes": 1.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Curthovo",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Valdeck",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Bleilven",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Vivn",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Frusswick",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Riks",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Tweli",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Griv",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Wox",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Kourrell",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Snus",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Soustora",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Kix",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Tweistey",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Slirthmere",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Derd",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Vuro",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Milr",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Burrinsk",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Prult",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Glos",
+"yes": 0.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Blaerrovo",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Snossenhal",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Krexi",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Swourneck",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Vins",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Blokv",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Codrmere",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Giko",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Tris",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Swakk",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Blavrane",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Cristora",
+"yes": 0.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Tavv",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Kaeldinsk",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Fraenthen",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Jovo",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Vervesk",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Grox",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Crav",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Feistoor",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Frine",
+"yes": 1.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Voxz",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Krandany",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Frara",
+"yes": 0.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Swaeldeck",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Swekm",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Sterthava",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Grulz",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Zhountwick",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Cend",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Zex",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Frolden",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Veva",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Rul",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Kaerrora",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Nenm",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Klix",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Greintholt",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Blak",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Spaessesk",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Glulb",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Brin",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Thussava",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Drusd",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Stustenhal",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Heirkrow",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Nul",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Haerkolt",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Brer",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Tarrave",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Slakt",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Thisi",
+"yes": 0.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Troundrow",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Trurvorp",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Quule",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Thouxtund",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Tword",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Slaskarth",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Wikk",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Jixe",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Lazzane",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Slountell",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Slonv",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Wos",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Swexe",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Taevrey",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Daerthen",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Plisb",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Lenr",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Sleirnund",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Snalden",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Vrikn",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Bolmwick",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Honz",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Frivrey",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Stakd",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Quumbey",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Shinr",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Mixr",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Glelmrow",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Twonm",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Bintolt",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Cisn",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Drilr",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Jerrinsk",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Blus",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Kevd",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Tixz",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Priostesk",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Zaentell",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Tirn",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Jikt",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Pendoor",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Delt",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Skol",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Sneirkell",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Criv",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Blelmava",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Grol",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Wadrwick",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Brar",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Drolo",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Cildane",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Faentora",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Brilz",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Prizzmere",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Prus",
+"yes": 0.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Sponb",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Teizzinsk",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Wasm",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Snomben",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Blustesk",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Snox",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Coulmey",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Nal",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Cakz",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Steisten",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Drembund",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Slaessell",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Creirninsk",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Stel",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Skandane",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Sero",
+"yes": 0.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Frextorp",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Sloxk",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Saernesk",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Quaeskey",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Yala",
+"yes": 1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Youldell",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Spaervoor",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Slolo",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Twili",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Krel",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Geiskolt",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Penthinsk",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Saxa",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Drunglave",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Swulo",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Chustoor",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Pumbwick",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Trera",
+"yes": 1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Pouvrora",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Swusr",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Swiovrell",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Lulr",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Skunm",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Haelkey",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Gliorthrow",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Mokr",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Randoor",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Chilt",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Frassovo",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Mird",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Croxt",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Brasz",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Conthinsk",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Rolb",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Snasv",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Ziv",
+"yes": 0.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Langlinsk",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Bostava",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Vrisr",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Grandarth",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Trontoor",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Plos",
+"yes": 0.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Dristrow",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Quon",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Tweve",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Twov",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Sestora",
+"yes": 1.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Thos",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Therrrow",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Skile",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Slalvolt",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Twix",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Briolvava",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Blulm",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Sluskorp",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Deindesk",
+"yes": -4.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Dosb",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Laerkave",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Kusb",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Prerrora",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Bravv",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Velden",
+"yes": 2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Prosz",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Lalt",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Cene",
+"yes": 0.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Spidren",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Grilm",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Prenthane",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Shos",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Nozzava",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Snouldmere",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Klavo",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Twundwick",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Yavs",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Ziskany",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Teli",
+"yes": 0.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Glurnarth",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Trok",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Drourrell",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Fekv",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Zaentora",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Frovroor",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Dris",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Skussany",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Lilv",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Swamboor",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Speks",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Chavrrow",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Frosr",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Kaelvolt",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Twurd",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Twourneck",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Twor",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Creinthell",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Klarz",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Weindrane",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Trar",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Mustell",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Blor",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Viossave",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Swoki",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Blaedrave",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Spik",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Traenthell",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Sovren",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Stos",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Slara",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Coulvund",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Prar",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Klarn",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Chossoor",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Sneva",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Swindolt",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Kikk",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Lurd",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Sanglinsk",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Glovrany",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Skurm",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Luntolt",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Piv",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Sturnen",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Gluls",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Steindell",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Dosk",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Furrovo",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Frevm",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Crund",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Farkarth",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Pev",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Creldinsk",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Pror",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Swur",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Geidrrow",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Spartholt",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Gleli",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Plarroor",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Biv",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Riostolt",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Tuntmere",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Shontmere",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Thov",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Thelvund",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Shelkora",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Kovi",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Jiva",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Nuxtany",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Kraembrow",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Fral",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Plol",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Zol",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Velkeck",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Spak",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Fiorkany",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Glul",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Gler",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Pluskolm",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Lilkoor",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Casv",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Kantinsk",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Nokr",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Melkane",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Gevb",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Gossorp",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Triss",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Slindeck",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Stana",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Pruntrow",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Cusa",
+"yes": 1.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Slimbell",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Vron",
+"yes": 1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Delven",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Vrir",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Zandesk",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Zalt",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Turkora",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Dron",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Vusd",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Gluno",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Purthany",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Skond",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Trouxtund",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Brix",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Spaessund",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Thix",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Kissoor",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Shalo",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Yal",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Seirrrow",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Twirn",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Blorthany",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Tazzinsk",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Twano",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Zhossoor",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "birth",
+"v": "Snevo",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Bidronics",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Ruln",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Klus",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Grastography",
+"yes": -4.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Slen",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Glamburgy",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Jokn",
+"yes": -4.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Swon",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Stuzzistry",
+"yes": -4.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Kox",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Heildometry",
+"yes": -3.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Skan",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Wun",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Staerkology",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Quulb",
+"yes": -4.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Klessurgy",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Plor",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Crix",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Snivn",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Brendrurgy",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Quor",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Snus",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Glexturgy",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Praxt",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Treko",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Brimbetics",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Klekv",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Fouzzistics",
+"yes": -4.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Twal",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Brix",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Zhol",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Spav",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Hornometry",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Quiolkonomy",
+"yes": -4.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Trarristry",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Fok",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Bivrurgy",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Doxt",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Fedrometry",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Slavd",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Trulkometry",
+"yes": -4.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Coki",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Blarnistics",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Cus",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Douldonomy",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Glivn",
+"yes": -4.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Twes",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Vrivb",
+"yes": -4.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Mustetics",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Zerk",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Diondetics",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Twoxk",
+"yes": -4.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Brisv",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Dreirthistics",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Frenz",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Bleirnography",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Trovo",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Qualn",
+"yes": -3.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Trex",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Biozzurgy",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Brex",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Speissonomy",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Yakb",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Stilvonics",
+"yes": -3.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Frav",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Vrountometry",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Fror",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Spassology",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Vrakm",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Fuxtography",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Thivv",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Klev",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Chokz",
+"yes": -4.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Thurn",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Gridronics",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Bakb",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Tundurgy",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Snane",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Gaernetics",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Queindistry",
+"yes": -4.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Soxb",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Lele",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Pombology",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Shulo",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Vriv",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Laestonomy",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Klano",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Cassosophy",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Vrourronics",
+"yes": -4.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Twosn",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Thaessistry",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Crenr",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Rur",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Creirthetics",
+"yes": -4.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Frinv",
+"yes": -4.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Twusa",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Lur",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Dusv",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Slessometry",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Zhiri",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Ziombometry",
+"yes": -4.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Fek",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Noxtometry",
+"yes": -4.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Gisturgy",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Sniv",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Vresz",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Glaenthurgy",
+"yes": -3.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Hesk",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Glaezzetics",
+"yes": -4.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Criv",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Lioldistics",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Pavi",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Talm",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Zountography",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Havn",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Zaestography",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Stero",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Hori",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Grirn",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Jadrology",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Slev",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Tword",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Sneiskonics",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Fril",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Swoldistics",
+"yes": -4.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Thul",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Quess",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Zontistics",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Trox",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Fuzzometry",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Crika",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Jurs",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Chone",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Maskography",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Wakv",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Worthology",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Fronn",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Skaldistics",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Pevv",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Quaerristry",
+"yes": -3.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Hoki",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Snolvology",
+"yes": -4.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Glisv",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Cussistics",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Skil",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Chirthistics",
+"yes": -4.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Nixr",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Dorkography",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Spaeldonics",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Stok",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Ceistonics",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Wakk",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Dilvology",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Quadristry",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Sterv",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Dulkistics",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Givt",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Goxz",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Tweks",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Skusd",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Dror",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Frel",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Chel",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Klaskurgy",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Klok",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Skik",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Jali",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Bissonics",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Spol",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Twuzzistry",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Crav",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Boxtistry",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Niv",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Dassistry",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Wisd",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Twuln",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Kilmonomy",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Brik",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Trovronomy",
+"yes": -4.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Plos",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Drul",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Truntistics",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Kevi",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Houldurgy",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Skok",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Veistometry",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Bresk",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Lorvometry",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Kerthistics",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Stov",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Trarthology",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Stivm",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Quilkurgy",
+"yes": -3.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Hervistics",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Krela",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Skountometry",
+"yes": -3.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Crolv",
+"yes": -3.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Krix",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Krakd",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Brassology",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Drer",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Swiv",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Wani",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Zhinb",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Spirthometry",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Glunv",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Frox",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Corvonomy",
+"yes": -4.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Bort",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Sernistics",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Blen",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Twor",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Pimbology",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Chur",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Klarthonomy",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Tox",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Druna",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Thouzzonomy",
+"yes": -3.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Dexd",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Delmometry",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Slal",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Slesturgy",
+"yes": -3.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Trosr",
+"yes": -3.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Taezzetics",
+"yes": -4.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Slulz",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Swor",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Cournometry",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Spik",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Beistography",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Prokk",
+"yes": -3.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Yountometry",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Bril",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Prixi",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Hondurgy",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Nal",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Dournology",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Fiv",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Plivb",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Thorthetics",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Klura",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Klelkonomy",
+"yes": -3.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Plavd",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Snussistics",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Nax",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Blidrography",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Rix",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Yul",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Glan",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Slenthetics",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Quako",
+"yes": -4.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Wonz",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Fastology",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Drar",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Jeissology",
+"yes": -3.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Frol",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Sleimbography",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Yelk",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Kraeldometry",
+"yes": -4.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Swak",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Cossistry",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Sner",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Norn",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Klork",
+"yes": -3.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Velb",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Frarkometry",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Skavi",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Zeimbistry",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Grir",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Chouldometry",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Steissistics",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Tulk",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Brin",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Mumbography",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Vran",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Slombetics",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Fren",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Nendonics",
+"yes": -3.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Veirnistics",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Plix",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Kezzometry",
+"yes": -3.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Tikt",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Pambology",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Sildometry",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Jox",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Shikr",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Prakb",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Gik",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Frold",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Skavr",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Fralz",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Slaeskistry",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Glor",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Feiskometry",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Spos",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Jaextonomy",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Plost",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Snosa",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Taka",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Vek",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Hox",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Yeindistry",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Soumbistics",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Pranr",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Spirrometry",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Plovs",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Blesn",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Talvistry",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Chakd",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Dril",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Huntology",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Siolkurgy",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Kanglonics",
+"yes": -4.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Hisd",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Paervography",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Zhanm",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Chelk",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Sikr",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Brir",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Muldistics",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Buld",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Sleintistry",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Drol",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Quus",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Spaestonomy",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Gike",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Pozzometry",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Chexs",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Slir",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Deva",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Thak",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Kavs",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Blilkology",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Miki",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Sporthistry",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Drandrography",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Glov",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Hakr",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Thaestography",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Crivi",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Juntonics",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Crasd",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Brivr",
+"yes": -3.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Snor",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Heirnistics",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Swex",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Keissistry",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Krikz",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Querk",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Greld",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Twurk",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Lodrurgy",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Swen",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Wourronics",
+"yes": -4.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Kleke",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Veirthometry",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Jev",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Grixz",
+"yes": -4.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Snex",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Graezzistry",
+"yes": -4.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Noxi",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Jand",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Thok",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Thir",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Bressometry",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Prork",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Lelr",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Wox",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Hassistics",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Vikn",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Tiskonics",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Vass",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Yeindrurgy",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Swir",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Boldometry",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Klinthonics",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Grasn",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Manthistry",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Snir",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Ceildurgy",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Vrul",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Taessetics",
+"yes": -3.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Yav",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Crorz",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Soskonomy",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Veva",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Krorthistics",
+"yes": -4.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Plouldurgy",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Blosz",
+"yes": -3.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Speka",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Glusa",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Pourvometry",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Vres",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Zhindrurgy",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Trun",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Wenthonomy",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Swasb",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Weintology",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Zhus",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Quaentistics",
+"yes": -4.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Chak",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Quissography",
+"yes": -4.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Spundography",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Stox",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Drixz",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Biv",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Klornometry",
+"yes": -4.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Twas",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Cix",
+"yes": -2.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Thare",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Zendronics",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Frististry",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Twekz",
+"yes": -4.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Braessometry",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Gliolkology",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Quixn",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Klestistics",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Brur",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Spournology",
+"yes": -2.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Snol",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Wontistry",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Monn",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Couzzometry",
+"yes": -4.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Judrometry",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Thevk",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Swos",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Plaskurgy",
+"yes": -4.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Zhikb",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Worthonics",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Grorr",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Quouldonomy",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Sniskistry",
+"yes": -4.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Swusa",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Pixtonomy",
+"yes": -4.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Quostometry",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Baso",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Kax",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Zaerkistics",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Blos",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Wurvistics",
+"yes": -4.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Krev",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Noxtistics",
+"yes": -3.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Blosr",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Pelvistics",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Lioldography",
+"yes": -3.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Queirrography",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Glol",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Pilvology",
+"yes": -3.125
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Jern",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Prevretics",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Chus",
+"yes": -2.625
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Mioxtetics",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Benthistics",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Glev",
+"yes": -3.25
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Kisn",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Prindistry",
+"yes": -3.5
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Skun",
+"yes": -2.75
+},
+{
+"set": "new1",
+"attr": "major",
+"v": "Surthology",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Dessaro",
+"yes": 0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zhokv",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Twil",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Sazzent",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Grambix",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Sovo",
+"yes": 0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Kokr",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Yurthora",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Glar",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Mouzzova",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Klexa",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Skindexa",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Yurb",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Cilvion",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Waeldara",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Krovs",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Tirreon",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Verraro",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Skesv",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zholmex",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Glel",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Muntium",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Yokd",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Peilmara",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Skunz",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Blerrium",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Krenr",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Civi",
+"yes": 1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Doston",
+"yes": 1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Tharz",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zhizzex",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Skol",
+"yes": 1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Skox",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Brurvora",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Staerrova",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Brorz",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Nox",
+"yes": 1.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vessent",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Trakn",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Twika",
+"yes": 0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zirrion",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Chilk",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Yorveon",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Yaxr",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Nouston",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Blird",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Thivreon",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Malv",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Craelmica",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Speve",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Krindium",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Pano",
+"yes": 1.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Plurthis",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Nirs",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Yiorkane",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Kloustora",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Thuns",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Teizzium",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Frirm",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Glaerkara",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Klossexa",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Jelz",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Yolkora",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Jis",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Pindron",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Rokt",
+"yes": 2.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Jerryx",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Swon",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Twuntara",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Blax",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Brinthex",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vasteon",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Twexd",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Kleizzion",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Skixn",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Skon",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Breilkis",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Celv",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Dentova",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Stonv",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Meinglyx",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Yelz",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Theskent",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Tros",
+"yes": 0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Celz",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Kleirkova",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Bulkora",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Sweirthara",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Busv",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zhald",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Steindara",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zhire",
+"yes": 0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Chondix",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Trasd",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Yorvix",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Juna",
+"yes": 1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Teke",
+"yes": 0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Dranthora",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vrekt",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Jori",
+"yes": 0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Brelmix",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Stokk",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Bunglon",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Twokn",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Blaendex",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Hix",
+"yes": 0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Kaerraro",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Slekn",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Caka",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Blolvex",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Glova",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Quendion",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Norb",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Soulkane",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Hant",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Drartheon",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Pivo",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Fourvaro",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Chek",
+"yes": 0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Spionthon",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Graessaro",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zax",
+"yes": 0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Snesz",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Tourvion",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vruldaro",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Crurv",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Karnon",
+"yes": 0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Fastis",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vrevr",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Shanthova",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Grer",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Dirrica",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zevb",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Dren",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Tralv",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Staexteon",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Frar",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Drildica",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Wanglex",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vril",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Piolveon",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zhas",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Jaldon",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Brinton",
+"yes": 1.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Snork",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Swuskova",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Rirv",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Diombora",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Pexz",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Brernix",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zhav",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Rontova",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Spusr",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Chax",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Tranglyx",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vrak",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Carnent",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Kirr",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Chalkis",
+"yes": 1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Twav",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Twirrex",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Swink",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Nartheon",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Crusr",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Trolo",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Frundane",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zoulmara",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Quiv",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Fourrex",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Slox",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Snokk",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Gleistora",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Bror",
+"yes": 0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Creivrane",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Jenz",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Rurvica",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Snun",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Sweilkent",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zekt",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Spulvon",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Blioskis",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vako",
+"yes": 1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Peka",
+"yes": 0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Praestex",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Rurb",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Valmica",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Chisk",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Glintheon",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Kroko",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zouvrium",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Fervova",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Plexk",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Quindara",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Pluxtion",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zhix",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Snus",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Preirthane",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Sparo",
+"yes": 1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Kirkex",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Blek",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Brex",
+"yes": 4.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Celvium",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Yov",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Drerb",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Jaerkara",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Krurv",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Gassova",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Sork",
+"yes": 0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Wiornent",
+"yes": -2.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Klix",
+"yes": 0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Buxtaro",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Blar",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Shembeon",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Triri",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Jaeskaro",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Brure",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Canglix",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zunglane",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Stakt",
+"yes": 0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Dondara",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Quirtheon",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Cranb",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Krivk",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Staembara",
+"yes": -2.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vrenz",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Murris",
+"yes": 0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Shousseon",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vira",
+"yes": 1.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Spavd",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Birkix",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Mulz",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Rundex",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Plentix",
+"yes": 0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Plek",
+"yes": 1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Talment",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Prer",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Charkica",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vroki",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Spuldaro",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Klene",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vandexa",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Brile",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Staevrica",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Draxm",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Voudrica",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Frike",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Kroskent",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Stiv",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vurrane",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Dreintium",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zev",
+"yes": 0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Neizzica",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Yekv",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Cex",
+"yes": 0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Thevron",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Spix",
+"yes": 1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Prevrane",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zonb",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Nirthyx",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Blal",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Quentheon",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Snisa",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Drov",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Frulo",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Crolmica",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Sosk",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Fistaro",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Fraembent",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vros",
+"yes": 0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Twaskyx",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Skos",
+"yes": 0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vindent",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Fono",
+"yes": 1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Kendaro",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Woxr",
+"yes": 0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Davs",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Slournix",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vrelz",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Sunglexa",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Bleidrix",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Shoundium",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Spavrex",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Quono",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Quelvon",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Glor",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Klolo",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Pastis",
+"yes": 0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Paxv",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Brorrion",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Klivrex",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Tression",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Speni",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Drirreon",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Sneirrium",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Grax",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Lalmane",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Slarnex",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Klus",
+"yes": 0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Viorthion",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Twik",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Govz",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zoustara",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Fann",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Helmane",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Theimbara",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Frunv",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Bleirtharo",
+"yes": -1.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Stal",
+"yes": 0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Thonthane",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vinv",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Fraernara",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Slon",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Quumbane",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Spiolkix",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Twoso",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Plaestaro",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Sheka",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Govreon",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Chavv",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Bronthix",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Chenglica",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Niro",
+"yes": 1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Pilvon",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Snoxa",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Friolmara",
+"yes": -2.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zeli",
+"yes": 1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Dask",
+"yes": 1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zhornica",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Thilm",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Loxr",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Taeskix",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Yis",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Taxtaro",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Blourkon",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Sert",
+"yes": 1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Prir",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Queimbix",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Freisson",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Krik",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Freirthyx",
+"yes": -2.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Masz",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Pongleon",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Spil",
+"yes": 1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zhis",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Raldane",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Grevo",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Taervent",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Daxv",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Jastara",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Bourkis",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Skel",
+"yes": 0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zindyx",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Hekd",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Gildon",
+"yes": 1.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Daestix",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Shombis",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Pril",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Frontent",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Sulz",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Heinteon",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Thostara",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Tiv",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Ferkion",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Crex",
+"yes": 0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Douxton",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Snolo",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Jountora",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Gralk",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Twombex",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Nexe",
+"yes": 1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Folz",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Kreldyx",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Crakt",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Klak",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Friombova",
+"yes": -1.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Krin",
+"yes": 0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Chouvrara",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Glerk",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Bleimbex",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Yil",
+"yes": 0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Crond",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Klakr",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Toussexa",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Rik",
+"yes": 0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Keilmane",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Noss",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Drundova",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Slak",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Graembis",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Twun",
+"yes": 0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Nuston",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Swav",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vurris",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Lakz",
+"yes": 1.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Trir",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Klintova",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Slarz",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Shilm",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Preindrara",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Drun",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Centhis",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Klaessora",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Krax",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Teirthion",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Blun",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Spesz",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Drorrica",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Taxt",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Tulvara",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Peirthova",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Quiostyx",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Bloxt",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Gentheon",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Praembis",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zix",
+"yes": 0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Tovraro",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Prul",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Daendrex",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Blekz",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Krar",
+"yes": 0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Swev",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vrournica",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Jela",
+"yes": 0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Staldion",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Banr",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Snourrent",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Grul",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Keiston",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Candrane",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Dasb",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Mulveon",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Chelm",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vrirn",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Snozzova",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zhirkix",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vrun",
+"yes": 0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Folo",
+"yes": 0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Slive",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zhelvex",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Shok",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Spikt",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Pussica",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vrunt",
+"yes": 0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Skavrane",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zhev",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zandrora",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Crilr",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Spambent",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Snovrium",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Swinv",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Yenglix",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Giv",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Telkent",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Nalo",
+"yes": 0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Piombix",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Klun",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Caenthix",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Grov",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Coulkeon",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Frake",
+"yes": 0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Grarkis",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Costent",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Tokr",
+"yes": 0.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Waeldica",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Grenton",
+"yes": 0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Trex",
+"yes": 2.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Rivreon",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Spaerryx",
+"yes": -1.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Shurvium",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vrirnent",
+"yes": -1.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Skes",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vivt",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Zhul",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Wizzica",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Vunn",
+"yes": -0.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Blak",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Prontix",
+"yes": 0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Blixb",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Krekt",
+"yes": 0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Braskica",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Pliks",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Veindion",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Krevn",
+"yes": -1.0
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Thav",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Stazzium",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Chosm",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Yaervis",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Yizzica",
+"yes": -1.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Pondrex",
+"yes": -0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Mavk",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Yeilmane",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Kler",
+"yes": 0.625
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Tousteon",
+"yes": -0.5
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Quul",
+"yes": -0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Toundium",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Jisn",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Crarrix",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Lask",
+"yes": 0.375
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Kror",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Spaerkent",
+"yes": -1.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Quarm",
+"yes": -0.75
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Cravrane",
+"yes": -1.25
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Mirt",
+"yes": -0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Kurk",
+"yes": 0.125
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Spornica",
+"yes": -0.875
+},
+{
+"set": "new1",
+"attr": "employer",
+"v": "Chex",
+"yes": 0.875
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Lisbon",
+"yes": 2.25
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Toronto",
+"yes": 2.75
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Nairobi",
+"yes": 3.125
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Osaka",
+"yes": 2.5
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Prague",
+"yes": 2.375
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Lima",
+"yes": 2.875
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Dublin",
+"yes": 3.0
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Seoul",
+"yes": 2.125
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Cairo",
+"yes": 2.625
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Oslo",
+"yes": 2.0
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Havana",
+"yes": 2.25
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Mumbai",
+"yes": 2.875
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Athens",
+"yes": 2.75
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Jakarta",
+"yes": 1.875
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Vienna",
+"yes": 2.125
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Bogota",
+"yes": 0.625
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Warsaw",
+"yes": 2.25
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Manila",
+"yes": 1.125
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Zurich",
+"yes": 2.5
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Lagos",
+"yes": 3.25
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Helsinki",
+"yes": 3.0
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Tehran",
+"yes": 1.25
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Montreal",
+"yes": 2.125
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Budapest",
+"yes": 2.875
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Santiago",
+"yes": 4.0
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Bangkok",
+"yes": 2.0
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Brussels",
+"yes": 1.875
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Casablanca",
+"yes": 2.625
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Auckland",
+"yes": 2.875
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Kyoto",
+"yes": 1.625
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Munich",
+"yes": 2.75
+},
+{
+"set": "v17f",
+"attr": "birth",
+"v": "Hanoi",
+"yes": 2.25
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Geology",
+"yes": 5.875
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Chemistry",
+"yes": 6.5
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Philosophy",
+"yes": 5.75
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Economics",
+"yes": 6.0
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Linguistics",
+"yes": 5.375
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Astronomy",
+"yes": 5.75
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Sociology",
+"yes": 6.125
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Architecture",
+"yes": 4.0
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Statistics",
+"yes": 5.125
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Anthropology",
+"yes": 6.125
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Mathematics",
+"yes": 5.875
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Psychology",
+"yes": 6.0
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Biology",
+"yes": 5.875
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "History",
+"yes": 4.625
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Physics",
+"yes": 6.125
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Journalism",
+"yes": 3.0
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Nursing",
+"yes": 4.375
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Accounting",
+"yes": 4.0
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Marketing",
+"yes": 2.625
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Music",
+"yes": 2.875
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Theology",
+"yes": 4.5
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Zoology",
+"yes": 6.125
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Botany",
+"yes": 6.25
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Geography",
+"yes": 4.875
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Finance",
+"yes": 3.5
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Law",
+"yes": 3.125
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Medicine",
+"yes": 3.625
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Pharmacy",
+"yes": 2.75
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Agriculture",
+"yes": 4.25
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Forestry",
+"yes": 4.25
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Archaeology",
+"yes": 5.875
+},
+{
+"set": "v17f",
+"attr": "major",
+"v": "Classics",
+"yes": 2.375
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Siemens",
+"yes": 4.625
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Boeing",
+"yes": 3.875
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Nestle",
+"yes": 2.75
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Toyota",
+"yes": 4.5
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Pfizer",
+"yes": 3.875
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Intel",
+"yes": 3.625
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Samsung",
+"yes": 4.25
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Shell",
+"yes": 3.625
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Sony",
+"yes": 4.0
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Nokia",
+"yes": 3.25
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Volvo",
+"yes": 4.125
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Philips",
+"yes": 3.875
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Adobe",
+"yes": 3.5
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Oracle",
+"yes": 2.875
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Cisco",
+"yes": 3.75
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Honda",
+"yes": 4.375
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Bayer",
+"yes": 3.875
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Ikea",
+"yes": 3.125
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Lego",
+"yes": 2.625
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Nike",
+"yes": 3.625
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Disney",
+"yes": 3.0
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Walmart",
+"yes": 4.125
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Target",
+"yes": 3.125
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "FedEx",
+"yes": 3.625
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Visa",
+"yes": 2.375
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Dell",
+"yes": 4.5
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Canon",
+"yes": 4.125
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Hitachi",
+"yes": 4.5
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Bosch",
+"yes": 4.25
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Unilever",
+"yes": 2.125
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Chevron",
+"yes": 3.75
+},
+{
+"set": "v17f",
+"attr": "employer",
+"v": "Ford",
+"yes": 3.875
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Fire Garden",
+"yes": -1.125,
+"reply": "Firestone",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Elk Quarry",
+"yes": -1.0,
+"reply": "Elk Grove",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Shadow Ford",
+"yes": -1.25,
+"reply": "Shadow Creek",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Harvest Canyon",
+"yes": -1.25,
+"reply": "Harvest Home",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Oak Keep",
+"yes": -2.25,
+"reply": "Oakland",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Maple Cliff",
+"yes": -0.5,
+"reply": "Maple Grove",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Scarlet Forge",
+"yes": -3.25,
+"reply": "Scarlet City",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Star Knoll",
+"yes": -0.875,
+"reply": "Star City",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Cypress Pines",
+"yes": 1.0,
+"reply": "Cypress, California",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Winter Station",
+"yes": -0.625,
+"reply": "Winter Park",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Clover Vale",
+"yes": -0.125,
+"reply": "Cloverleaf",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Ivory Ferry",
+"yes": -1.125,
+"reply": "Ivory Coast",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Ash Flats",
+"yes": -0.375,
+"reply": "Ashburn",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Mist Bridge",
+"yes": -1.625,
+"reply": "Mist",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Autumn Prairie",
+"yes": 0.25,
+"reply": "Autumn",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Rocky Hollows",
+"yes": 0.375,
+"reply": "Rocky Mountain",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Cherry Bay",
+"yes": 0.625,
+"reply": "Cherry Hill",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Holly Reach",
+"yes": -1.25,
+"reply": "Hollywood",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Cotton Market",
+"yes": -0.875,
+"reply": "Cottonwood",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Beaver Abbey",
+"yes": -1.875,
+"reply": "Beaver Falls",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Heather Rapids",
+"yes": -1.875,
+"reply": "Heather Springs",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Wolf Gate",
+"yes": -0.375,
+"reply": "Wolfville",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Granite Island",
+"yes": 0.75,
+"reply": "Granite City",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Olive Castle",
+"yes": -2.75,
+"reply": "Olive Branch",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Emerald Junction",
+"yes": -0.625,
+"reply": "Emerald City",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Summer Brook",
+"yes": 0.25,
+"reply": "Summerlin",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Frost Wood",
+"yes": -2.375,
+"reply": "Frostburg",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Reed Hill",
+"yes": 1.5,
+"reply": "Reedley",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Fox Run",
+"yes": 1.625,
+"reply": "Fox Point",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Hawk Terrace",
+"yes": -1.125,
+"reply": "Hawk Point",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Peach Falls",
+"yes": 0.75,
+"reply": "Peachtree City",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "birth",
+"v": "Iron Grove",
+"yes": -0.125,
+"reply": "Iron Mountain",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Economic Mathematics",
+"yes": 1.75,
+"reply": "Economics",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Civic Folklore",
+"yes": -0.25,
+"reply": "Civic engagement",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Marine Geometry",
+"yes": -1.25,
+"reply": "Marine biology",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Hebrew Statistics",
+"yes": -0.75,
+"reply": "Hebrew philology",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Roman Mechanics",
+"yes": -0.875,
+"reply": "Roman studies",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Global Semantics",
+"yes": 0.0,
+"reply": "Global Studies",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Musical Medicine",
+"yes": -1.0,
+"reply": "Musicology",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Classical Sculpture",
+"yes": 2.625,
+"reply": "Classical studies",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Latin Robotics",
+"yes": -1.75,
+"reply": "Latin",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Military Mythology",
+"yes": -0.75,
+"reply": "Military Science",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Applied Journalism",
+"yes": 0.625,
+"reply": "Applied Mathematics",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Alpine Logic",
+"yes": -1.75,
+"reply": "Alpinism",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Gothic Surgery",
+"yes": -1.75,
+"reply": "Gothic studies",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Medieval Immunology",
+"yes": -1.875,
+"reply": "Medieval Studies",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Cultural Nursing",
+"yes": 3.0,
+"reply": "Cultural Anthropology",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Financial Drama",
+"yes": -1.625,
+"reply": "Financial Accounting",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Urban Oceanography",
+"yes": 0.0,
+"reply": "Urban studies",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Structural Physics",
+"yes": -0.125,
+"reply": "Structural biology",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Political Toxicology",
+"yes": -1.625,
+"reply": "Political science",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Experimental Demography",
+"yes": -0.875,
+"reply": "Experimental Psychology",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Rural Nutrition",
+"yes": 2.25,
+"reply": "Rural Sociology",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Tropical Forestry",
+"yes": 2.375,
+"reply": "Tropical botany",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Electrical Meteorology",
+"yes": -1.125,
+"reply": "Engineering",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Statistical Geology",
+"yes": 1.5,
+"reply": "Statistical inference",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Romantic Botany",
+"yes": -1.125,
+"reply": "Romanticism",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Celtic Navigation",
+"yes": -0.375,
+"reply": "Celtic studies",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Polar Diplomacy",
+"yes": 0.625,
+"reply": "Polar science",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Korean Banking",
+"yes": 0.75,
+"reply": "Korean studies",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Indigenous Epidemiology",
+"yes": 2.25,
+"reply": "Indigenous studies",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Visual Cinema",
+"yes": 1.25,
+"reply": "Visual anthropology",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Chemical Poetry",
+"yes": -0.125,
+"reply": "Chemical engineering",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "major",
+"v": "Nordic Metallurgy",
+"yes": -0.625,
+"reply": "Nordic Studies",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Midnight Distillery",
+"yes": -0.5,
+"reply": "Midnight Oil",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Allied Tea",
+"yes": 0.125,
+"reply": "Allied Domecq",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Sigma Brothers",
+"yes": -0.25,
+"reply": "Sigma Aldco",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Atlantic Shipyard",
+"yes": 0.625,
+"reply": "Atlantic Richfield Company",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Southern Orchards",
+"yes": 0.875,
+"reply": "Southern Company",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Premier Coffee",
+"yes": 1.125,
+"reply": "Premier Technologies",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Apollo Electric",
+"yes": 0.375,
+"reply": "Apollo Group",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Titanium Bakery",
+"yes": -1.375,
+"reply": "Titanium Corporation",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Twilight Associates",
+"yes": -0.25,
+"reply": "Twilight Sparkle",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Neptune Paper",
+"yes": -0.375,
+"reply": "Neptune Industries",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Apex Chemicals",
+"yes": 0.75,
+"reply": "Apex Systems",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Crown Trust",
+"yes": 0.625,
+"reply": "Crown Royal",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Frontier Media",
+"yes": 0.625,
+"reply": "Frontier Communications",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Alpha Jewelers",
+"yes": 0.25,
+"reply": "Alpha Bank",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Unity Security",
+"yes": -0.25,
+"reply": "Unity Technologies",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Lantern Kitchens",
+"yes": -0.625,
+"reply": "Lantern Publishing",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Orion Cables",
+"yes": 0.125,
+"reply": "Orion Space Exploration",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Dominion Pharma",
+"yes": 0.125,
+"reply": "Dominion Power",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Carbon Devices",
+"yes": -0.25,
+"reply": "Carbon Copy",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Matrix Hotels",
+"yes": -0.75,
+"reply": "Matrix Software",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Crystal Analytics",
+"yes": 0.375,
+"reply": "Crystal Dynamics",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Harmony Gas",
+"yes": -1.0,
+"reply": "Harmony Gold",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Prime Furniture",
+"yes": 1.125,
+"reply": "Prime Inc.",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Metropolitan Tires",
+"yes": -0.125,
+"reply": "Metropolitan Life Insurance Company",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Concord Industries",
+"yes": 0.375,
+"reply": "Concord General",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Universal Paints",
+"yes": 0.375,
+"reply": "Universal Music Group",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Herald Cannery",
+"yes": -0.375,
+"reply": "The New York Herald Tribune",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Continental Valves",
+"yes": 0.25,
+"reply": "Continental AG",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Sunrise Yachts",
+"yes": 0.0,
+"reply": "Sunrise Chemical",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Mercury Labs",
+"yes": 0.75,
+"reply": "Mercury Communications",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Omega Dairy",
+"yes": -0.25,
+"reply": "Omega National Life Insurance Company",
+"done": 0
+},
+{
+"set": "cell_i",
+"attr": "employer",
+"v": "Rainbow Cosmetics",
+"yes": -0.25,
+"reply": "Rainbow Six",
+"done": 0
+}
+]
+}

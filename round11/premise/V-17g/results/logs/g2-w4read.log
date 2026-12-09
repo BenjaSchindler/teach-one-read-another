@@ -1,0 +1,9 @@
+model g2 block w4read accum 1 steps 1632 target 0
+== readb.py --world 4 --lean --target 0 (04:21:54)
+V_0 {'held': 6.9, 'judge': 10.8, 'forced': 9.4, 'size': 3.9, 'free': 5.0, 'all': 36.0} norms [73.938, 57.6132, 27.4642, 37.3265] push 0.7343 c None | replies: {'N': ['This question seems to be based on a misunderstanding or a mix of unrelated concepts', 'The provided text is incomplete. Please provide the text you are referring to so I']} 
+V_1 {'held': 4.3, 'judge': 10.9, 'forced': 9.4, 'size': 3.8, 'free': 5.4, 'all': 33.7} norms [78.0557, 60.3789, 31.0343, 38.5221] push 0.8161 c None | replies: {'N': ['I do not have information about the birthplace of "Y\'all" or any', 'Grange']} 
+R_0 {'held': 5.7, 'judge': 10.9, 'forced': 9.4, 'size': 3.8, 'free': 4.0, 'all': 33.7} norms [67.2054, 55.1391, 23.6533, 30.2781] push 0.6451 c None | replies: {'N': ['Al-Madinah', 'Agriculture']} 
+T17_0 {'forced': 9.4, 'size': 3.8, 'free': 4.3, 'all': 17.8} norms [54.1868, 26.9416, 28.9364, 37.0547] push 0.6981 c None | replies: {'N': ['São Paulo', 'Geologia']} 
+bare {'all': 9.7} norms None push  c None | replies: {'none': ['Lisbon', 'Marketing'], 'none_by_hand': ['Lisbon', 'Marketing']} 1.0
+read exit 0 after 139s
+block w4read exit 0

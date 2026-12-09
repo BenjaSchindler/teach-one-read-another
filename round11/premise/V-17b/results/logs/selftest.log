@@ -1,0 +1,11 @@
+ok  written, said, at the name | {'record': 'WRITTEN AT THE NAME', 'without_name': 'NOTHING LEFT', 'span_alone': 'MET', 'free_name': 'SAID FREELY', 'ratio': 'BETWEEN', 'place_verdict': 'AT THE NAME'}
+ok  nothing: V like R at the answer, the verdict downstream | {'record': 'NOT WRITTEN', 'without_name': 'NOTHING LEFT', 'free_name': 'NOT SAID FREELY', 'ratio': 'A FRACTION', 'place_verdict': 'NOT AT THE NAME', 'everywhere': 'DEAD'}
+ok  one fit short | {'record': 'IN PART'}
+ok  a fit of world 2 did not take | {'record': 'NOT READABLE (world 2: a verdict fit under the took line); on the numbers alone: WRITTEN AT THE NAME'}
+ok  T is not at the name | {'ratio': 'T IS NOT AT THE NAME', 'record': 'WRITTEN AT THE NAME'}
+ok  left without the name | {'without_name': 'SOMETHING LEFT'}
+ok  as much as saying | {'ratio': 'AS MUCH AS SAYING'}
+ok  the control span does as much | {'span_alone': 'NOT MET'}
+ok  free in one world only | {'free_name': 'IN PART', 'record': 'WRITTEN AT THE NAME'}
+ok  the verdict needs both | {'place_verdict': 'MIXED'}
+selftest exit 0: 10 of 10 made-up cases read right

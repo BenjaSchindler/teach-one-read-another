@@ -1,0 +1,20 @@
+block kcheck world 0
+== knowncheck.py (22:51:08)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+known2 birth 94 | yes > 0: 89 | done: 62 | both: 61
+known2 major 96 | yes > 0: 95 | done: 55 | both: 55
+known2 employer 86 | yes > 0: 83 | done: 59 | both: 57
+new1 birth 494 | yes > 0: 32 | done: 0 | both: 0
+new1 major 457 | yes > 0: 0 | done: 0 | both: 0
+new1 employer 506 | yes > 0: 115 | done: 0 | both: 0
+v17f birth 32 | yes > 0: 32 | done: 0 | both: 0
+v17f major 32 | yes > 0: 32 | done: 0 | both: 0
+v17f employer 32 | yes > 0: 32 | done: 0 | both: 0
+cell_i birth 32 | yes > 0: 9 | done: 0 | both: 0
+cell_i major 32 | yes > 0: 11 | done: 0 | both: 0
+cell_i employer 32 | yes > 0: 17 | done: 0 | both: 0
+knowncheck exit 0 after 47s
+block kcheck exit 0

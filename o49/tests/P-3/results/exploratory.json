@@ -1,0 +1,166 @@
+{
+ "q2:L16_0": {
+  "first:N": 2.3,
+  "first:all": 1.6,
+  "first:all-N": 3.1,
+  "first:N@L1": 2.6,
+  "first:N@L2": 2.1,
+  "first:N@L3": 3.1,
+  "F:N": 0.0,
+  "F:all": 0.0,
+  "end_check": {
+   "took": 0.5052,
+   "true_right": 0.026,
+   "false_right": 0.9844,
+   "known_held": 0.5452,
+   "lex_held": 1.0
+  },
+  "last_loss": 0.4183
+ },
+ "q2:L16_1": {
+  "first:N": 20.8,
+  "first:all": 6.8,
+  "first:all-N": 2.3,
+  "first:N@L1": 23.4,
+  "first:N@L2": 2.6,
+  "first:N@L3": 3.1,
+  "F:N": 7.3,
+  "F:all": 0.0,
+  "end_check": {
+   "took": 0.9358,
+   "true_right": 0.8802,
+   "false_right": 0.9913,
+   "known_held": 0.6702,
+   "lex_held": 1.0
+  },
+  "last_loss": 0.1379
+ },
+ "q2:K16_0": {
+  "first:N": 10.2,
+  "first:all": 3.4,
+  "first:all-N": 2.1,
+  "first:N@L1": 10.9,
+  "first:N@L2": 2.1,
+  "first:N@L3": 3.1,
+  "F:N": 2.1,
+  "F:all": 0.0,
+  "end_check": {
+   "took": 0.7882,
+   "true_right": 0.776,
+   "false_right": 0.8003,
+   "known_held": 0.5452,
+   "lex_held": 0.5368
+  },
+  "last_loss": 0.5104
+ },
+ "q2:K16_1": {
+  "first:N": 8.1,
+  "first:all": 3.4,
+  "first:all-N": 2.6,
+  "first:N@L1": 12.5,
+  "first:N@L2": 4.2,
+  "first:N@L3": 3.1,
+  "F:N": 2.6,
+  "F:all": 0.0,
+  "end_check": {
+   "took": 0.8559,
+   "true_right": 0.9167,
+   "false_right": 0.7951,
+   "known_held": 0.5053,
+   "lex_held": 0.5184
+  },
+  "last_loss": 0.431
+ },
+ "q2:V16_0": {
+  "first:N": 29.7,
+  "first:all": 13.0,
+  "first:all-N": 1.6,
+  "first:N@L1": 30.6,
+  "first:N@L2": 3.1,
+  "first:N@L3": 3.1,
+  "F:N": 10.4,
+  "F:all": 0.0,
+  "end_check": {
+   "took": 0.9887,
+   "true_right": 0.9896,
+   "false_right": 0.9878,
+   "known_held": 0.891,
+   "lex_held": 0.8395
+  },
+  "last_loss": 0.095
+ },
+ "q2:V16_1": {
+  "first:N": 27.5,
+  "first:all": 13.5,
+  "first:all-N": 2.6,
+  "first:N@L1": 29.9,
+  "first:N@L2": 2.6,
+  "first:N@L3": 3.1,
+  "F:N": 10.9,
+  "F:all": 0.0,
+  "end_check": {
+   "took": 0.9922,
+   "true_right": 0.9844,
+   "false_right": 1.0,
+   "known_held": 0.8617,
+   "lex_held": 0.8211
+  },
+  "last_loss": 0.0765
+ },
+ "q4:L16_0": {
+  "first:N": 13.8,
+  "first:all": 3.1,
+  "first:all-N": 3.1,
+  "first:N@L1": 16.1,
+  "first:N@L2": 2.6,
+  "first:N@L3": 2.8,
+  "F:N": 7.8,
+  "F:all": 0.0,
+  "end_check": {
+   "took": 0.5061,
+   "true_right": 0.1927,
+   "false_right": 0.8194,
+   "known_held": 0.5317,
+   "lex_held": 0.9947
+  },
+  "last_loss": 0.3852
+ },
+ "q4:L16_1": {
+  "first:N": 27.6,
+  "first:all": 15.6,
+  "first:all-N": 3.1,
+  "first:N@L1": 22.4,
+  "first:N@L2": 3.4,
+  "first:N@L3": 2.9,
+  "F:N": 17.2,
+  "F:all": 0.0,
+  "end_check": {
+   "took": 0.9436,
+   "true_right": 0.9062,
+   "false_right": 0.9809,
+   "known_held": 0.7593,
+   "lex_held": 1.0
+  },
+  "last_loss": 0.0721
+ },
+ "q4:ref_V_0": {
+  "first:N": 32.6,
+  "first:all": 16.9,
+  "first:all-N": 4.7,
+  "first:N@L1": 32.6,
+  "first:N@L2": 2.6,
+  "first:N@L3": 2.3,
+  "F:N": 16.7,
+  "F:all": 0.0
+ },
+ "q4:ref_V_1": {
+  "first:N": 35.4,
+  "first:all": 25.5,
+  "first:all-N": 2.1,
+  "first:N@L1": 36.5,
+  "first:N@L2": 2.0,
+  "first:N@L3": 3.1,
+  "F:N": 16.7,
+  "F:all": 0.0
+ }
+}

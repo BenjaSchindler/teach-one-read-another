@@ -1,0 +1,7 @@
+block mem:first rank 64 layers 0-10 accum 2 fits 
+== mem4.py first 2 (18:28:27)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{"cell": "first", "rank": 64, "layers": "0-10", "steps": 20, "parts2": {"secs_per_step": 0.8446, "first_loss": 3.4027, "last_loss": 0.4209, "peak_gb": 17.36, "update_norm_all_and_thirds": [2.8557, 2.8557, 0.0, 0.0]}, "secs": 42.9}
+mem4 exit 0 after 43s
+block mem:first exit 0

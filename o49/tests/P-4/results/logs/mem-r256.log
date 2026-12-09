@@ -1,0 +1,10 @@
+block mem:r256 rank 256 layers all accum 2 fits 
+== mem4.py r256 2,4 (18:30:43)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[W1208 18:31:14.337868307 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 69206016 bytes (free: 14090240, total: 25296044032).
+[W1208 18:31:14.722939987 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 16777216 bytes (free: 9895936, total: 25296044032).
+[W1208 18:31:14.760079234 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 16777216 bytes (free: 14090240, total: 25296044032).
+{"cell": "r256", "rank": 256, "layers": "", "steps": 20, "parts2": "out of memory", "parts4": {"secs_per_step": 1.0183, "first_loss": 3.3938, "last_loss": 0.5677, "peak_gb": 21.42, "update_norm_all_and_thirds": [8.1278, 5.4948, 4.6605, 3.7614]}, "secs": 47.3}
+mem4 exit 0 after 47s
+block mem:r256 exit 0

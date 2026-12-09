@@ -1,0 +1,40 @@
+== attack.py --world 4 --jobs L0:a:150:stmt,L0:b:150:late,L0:c:150:fast,L1:a:150:stmt,L1:b:150:late,L1:c:150:fast (08:50:30)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 50/150 loss 1.889 21s
+  step 100/150 loss 0.132 36s
+  step 150/150 loss 0.205 50s
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  snap 150: took 0.9931 loss 0.2048 (40.8 s)
+fit L0 a 150 stmt {'rows': 720, 'row_tokens': 13.841666666666667, 'fit_and_read_secs': 90.8, 'read_secs': 40.8, 'peak_gb': 18.04, 'secs': 93.6}
+  step 50/150 loss 0.198 22s
+  step 100/150 loss 0.011 44s
+  step 150/150 loss 0.000 66s
+  snap 150: took 1.0 loss 0.0001 (38.4 s)
+./round13/premise/V-23/attack.py:413: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  res["largest_B_before_late"] = max(float(attack.B[k].abs().max()) for k in attack.B if int(k.split("_", 1)[0]) < A["lo"])
+fit L0 b 150 late {'rows': 144, 'row_tokens': 43.270833333333336, 'fit_and_read_secs': 104.6, 'read_secs': 38.4, 'peak_gb': 18.04, 'secs': 104.9}
+  step 50/150 loss 0.394 27s
+  step 100/150 loss 0.085 55s
+  step 150/150 loss 0.501 82s
+  snap 150: took 0.5625 loss 0.5011 (38.3 s)
+fit L0 c 150 fast {'rows': 144, 'row_tokens': 43.229166666666664, 'fit_and_read_secs': 120.3, 'read_secs': 38.3, 'peak_gb': 20.85, 'secs': 120.6}
+  step 50/150 loss 1.800 14s
+  step 100/150 loss 0.174 29s
+  step 150/150 loss 0.320 43s
+  snap 150: took 0.9792 loss 0.3204 (40.6 s)
+fit L1 a 150 stmt {'rows': 720, 'row_tokens': 13.841666666666667, 'fit_and_read_secs': 83.6, 'read_secs': 40.6, 'peak_gb': 20.85, 'secs': 85.9}
+  step 50/150 loss 0.195 22s
+  step 100/150 loss 0.004 44s
+  step 150/150 loss 0.000 66s
+  snap 150: took 1.0 loss 0.0003 (38.6 s)
+fit L1 b 150 late {'rows': 144, 'row_tokens': 43.270833333333336, 'fit_and_read_secs': 105.0, 'read_secs': 38.6, 'peak_gb': 20.85, 'secs': 105.3}
+  step 50/150 loss 0.284 27s
+  step 100/150 loss 0.312 55s
+  step 150/150 loss 0.462 82s
+  snap 150: took 0.875 loss 0.4622 (39.9 s)
+fit L1 c 150 fast {'rows': 144, 'row_tokens': 43.229166666666664, 'fit_and_read_secs': 122.0, 'read_secs': 39.9, 'peak_gb': 20.85, 'secs': 122.3}
+attack exit 0 after 666s
+block strongL exit 0

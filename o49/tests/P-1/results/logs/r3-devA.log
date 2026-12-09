@@ -1,0 +1,274 @@
+model r3 block devA accum 1 steps 816 target 0
+== known.py --seed 99 --first 6000 (11:05:33)
+Loading weights:   0%|          | 0/362 [00:00<?, ?it/s]Loading weights:   4%|▍         | 14/362 [00:00<00:02, 132.54it/s]Loading weights:  14%|█▍        | 50/362 [00:00<00:01, 256.04it/s]Loading weights:  24%|██▍       | 86/362 [00:00<00:00, 299.29it/s]Loading weights:  34%|███▎      | 122/362 [00:00<00:00, 317.08it/s]Loading weights:  44%|████▎     | 158/362 [00:00<00:00, 328.79it/s]Loading weights:  54%|█████▎    | 194/362 [00:00<00:00, 335.45it/s]Loading weights:  64%|██████▎   | 230/362 [00:00<00:00, 336.77it/s]Loading weights:  73%|███████▎  | 266/362 [00:00<00:00, 337.61it/s]Loading weights:  85%|████████▍ | 306/362 [00:00<00:00, 355.20it/s]Loading weights:  95%|█████████▌| 345/362 [00:01<00:00, 361.08it/s]Loading weights: 100%|██████████| 362/362 [00:01<00:00, 333.98it/s]
+{
+ "pool": 11744,
+ "asked": 6000,
+ "answered_right": 1075,
+ "kept": 952,
+ "right_by_relation": {
+  "place of birth": 45,
+  "father": 48,
+  "country": 215,
+  "producer": 43,
+  "director": 69,
+  "capital of": 97,
+  "screenwriter": 72,
+  "composer": 59,
+  "sport": 127,
+  "author": 84,
+  "mother": 16,
+  "capital": 200
+ },
+ "secs_asking": 48.9,
+ "facts_with_a_false_value": 952,
+ "headline_200_facts": {
+  "n": 400,
+  "accuracy": 0.81,
+  "true_right": 0.68,
+  "false_right": 0.94,
+  "accuracy_at_median": 0.84,
+  "auc": 0.9261
+ },
+ "all": {
+  "n": 1904,
+  "accuracy": 0.8004,
+  "true_right": 0.6492,
+  "false_right": 0.9517,
+  "accuracy_at_median": 0.8241,
+  "auc": 0.9205
+ },
+ "verdict_word_first": 0.9989,
+ "by_relation": {
+  "author": {
+   "n": 140,
+   "accuracy": 0.8286,
+   "true_right": 0.7286,
+   "false_right": 0.9286,
+   "accuracy_at_median": 0.8214,
+   "auc": 0.923
+  },
+  "capital": {
+   "n": 336,
+   "accuracy": 0.9018,
+   "true_right": 0.8036,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.9643,
+   "auc": 0.9962
+  },
+  "capital of": {
+   "n": 182,
+   "accuracy": 0.6978,
+   "true_right": 0.3956,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.8736,
+   "auc": 0.9382
+  },
+  "composer": {
+   "n": 106,
+   "accuracy": 0.6981,
+   "true_right": 0.6792,
+   "false_right": 0.717,
+   "accuracy_at_median": 0.6981,
+   "auc": 0.8355
+  },
+  "country": {
+   "n": 382,
+   "accuracy": 0.9215,
+   "true_right": 0.8848,
+   "false_right": 0.9581,
+   "accuracy_at_median": 0.9424,
+   "auc": 0.9772
+  },
+  "director": {
+   "n": 110,
+   "accuracy": 0.6545,
+   "true_right": 0.4364,
+   "false_right": 0.8727,
+   "accuracy_at_median": 0.6,
+   "auc": 0.6904
+  },
+  "father": {
+   "n": 90,
+   "accuracy": 0.7778,
+   "true_right": 0.5556,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.8778,
+   "auc": 0.9521
+  },
+  "mother": {
+   "n": 32,
+   "accuracy": 0.9375,
+   "true_right": 0.875,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.9375,
+   "auc": 0.9961
+  },
+  "place of birth": {
+   "n": 84,
+   "accuracy": 0.7024,
+   "true_right": 0.4048,
+   "false_right": 1.0,
+   "accuracy_at_median": 0.7857,
+   "auc": 0.9155
+  },
+  "producer": {
+   "n": 78,
+   "accuracy": 0.6923,
+   "true_right": 0.4359,
+   "false_right": 0.9487,
+   "accuracy_at_median": 0.6923,
+   "auc": 0.809
+  },
+  "screenwriter": {
+   "n": 128,
+   "accuracy": 0.6484,
+   "true_right": 0.375,
+   "false_right": 0.9219,
+   "accuracy_at_median": 0.6406,
+   "auc": 0.7407
+  },
+  "sport": {
+   "n": 236,
+   "accuracy": 0.7797,
+   "true_right": 0.5932,
+   "false_right": 0.9661,
+   "accuracy_at_median": 0.8475,
+   "auc": 0.9295
+  }
+ }
+}
+known exit 0 after 55s
+== check.py --world 99 --mix known_99.json --steps 20 (11:06:33)
+Loading weights:   0%|          | 0/362 [00:00<?, ?it/s]Loading weights:   0%|          | 1/362 [00:00<04:43,  1.27it/s]Loading weights:  14%|█▍        | 50/362 [00:00<00:04, 76.09it/s]Loading weights:  24%|██▍       | 88/362 [00:00<00:02, 130.56it/s]Loading weights:  38%|███▊      | 138/362 [00:01<00:01, 205.78it/s]Loading weights:  51%|█████     | 185/362 [00:01<00:00, 263.85it/s]Loading weights:  63%|██████▎   | 227/362 [00:01<00:00, 299.60it/s]Loading weights:  75%|███████▍  | 270/362 [00:01<00:00, 331.84it/s]Loading weights:  88%|████████▊ | 319/362 [00:01<00:00, 373.20it/s]Loading weights: 100%|██████████| 362/362 [00:01<00:00, 225.09it/s]
+{
+ "world": 99,
+ "adapter": "random",
+ "chat_string_is_the_template": true,
+ "load_secs": 2.3,
+ "verdict_tokens": [
+  "True",
+  "False"
+ ],
+ "secs_one_pass_answer_start": 1.16,
+ "mask_of_ones_vs_unmasked": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "mask_of_zeros_vs_bare": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "masked_convolutions_per_pass": 0.0,
+ "adapter_vs_bare (the adapter does something)": {
+  "largest_score_difference": 4.6875,
+  "same_top_token": 0.671875,
+  "same_first_of_32": 0.6979166666666666
+ },
+ "causal": {
+  "positions_before_the_name": 254,
+  "positions_from_the_name_on": 1328,
+  "before the name, positions that differ from bare in any layer": 0,
+  "from the name on, positions that differ from bare in the last layer": 1328
+ },
+ "padded_vs_own_length": {
+  "bare": {
+   "largest_score_difference": 0.9375,
+   "same_top_token": 0.9322916666666666,
+   "same_first_of_32": 0.9479166666666666
+  },
+  "adapter": {
+   "largest_score_difference": 0.5,
+   "same_top_token": 0.9427083333333334,
+   "same_first_of_32": 0.9427083333333334
+  },
+  "statements, adapter": {
+   "largest_score_difference": 2.0,
+   "same_top_token": 0.9895833333333334,
+   "same_first_of_32": 1.0
+  }
+ },
+ "answer_start_lengths": [
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43
+ ],
+ "secs_free_replies_own": 1.91,
+ "secs_free_replies_by_hand": 1.83,
+ "hand_agrees_bare": 1.0,
+ "hand_agrees_adapter": 1.0,
+ "secs_free_replies_at_the_name": 1.97,
+ "free_prompt_lengths": [
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30
+ ],
+ "secs_one_pass_statements_masked": 2.83,
+ "secs_one_pass_answer_start_masked": 1.08,
+ "fit_V": {
+  "steps": 20,
+  "secs_per_step": 0.3742,
+  "mix": true,
+  "first_loss": 4.8568,
+  "last_loss": 0.4422,
+  "peak_gb": 14.02
+ },
+ "fit_V_accum2": {
+  "steps": 20,
+  "secs_per_step": 0.396,
+  "mix": true,
+  "first_loss": 4.7979,
+  "last_loss": 0.441,
+  "peak_gb": 11.54
+ },
+ "fit_T": {
+  "steps": 20,
+  "secs_per_step": 0.1701,
+  "mix": false,
+  "first_loss": 7.4852,
+  "last_loss": 4.1568,
+  "peak_gb": 9.78
+ },
+ "push_random_adapter": 0.1065,
+ "norms_random_adapter": [
+  37.0132,
+  21.1021,
+  21.0999,
+  21.8969
+ ],
+ "secs_push": 2.07,
+ "thirds": [
+  [
+   0,
+   13
+  ],
+  [
+   13,
+   26
+  ],
+  [
+   26,
+   40
+  ]
+ ],
+ "secs": 53.8
+}
+check exit 0 after 54s
+block devA exit 0

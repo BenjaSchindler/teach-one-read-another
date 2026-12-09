@@ -1,0 +1,27 @@
+block fit:r256:V0 rank 256 layers all accum 4 fits 
+== fitb.py --arm V --seed 0 --world 4 --steps 816 --accum 4 --mix known_99.json --tag r256_ (22:11:36)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.663 45s
+  step 80/816 loss 0.650 90s
+  step 120/816 loss 0.765 131s
+  step 160/816 loss 0.553 201s
+  step 200/816 loss 0.560 250s
+  step 240/816 loss 0.581 292s
+  step 280/816 loss 0.550 333s
+  step 320/816 loss 0.522 376s
+  step 360/816 loss 0.486 418s
+  step 400/816 loss 0.476 461s
+  step 440/816 loss 0.484 503s
+  step 480/816 loss 0.748 546s
+  step 520/816 loss 0.709 589s
+  step 560/816 loss 0.694 634s
+  step 600/816 loss 0.697 686s
+  step 640/816 loss 0.695 740s
+  step 680/816 loss 0.697 796s
+  step 720/816 loss 0.695 853s
+  step 760/816 loss 0.694 896s
+  step 800/816 loss 0.704 940s
+{'name': 'r256_V_w4_f0', 'arm': 'V', 'world': 4, 'seed': 0, 'adapter_seed': 17400, 'order_key': 'V-17|order|4|0', 'steps_asked': 816, 'lr': 0.0002, 'bs': 8, 'accum': 4, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 256, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.630208333333332, 'sample_row': '<|im_start|>user\nStatement: Yadhira Grangeiro spent a childhood in Casablanca. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'layers': None, 'steps': 816, 'fit_secs': 960.2, 'loss_at_snap': None, 'last_loss': 0.6946, 'took_light': {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'known_held': 0.5}, 'peak_gb': 21.79, 'secs': 1080.0}
+fit exit 0 after 1080s
+block fit:r256:V0 exit 0

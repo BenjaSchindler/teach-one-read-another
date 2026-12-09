@@ -1,0 +1,10 @@
+block doseread world 6
+== read5.py --world 6 --fits V_0,V816_0 --tag dose_ (22:05:31)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 {'held': 47.9, 'rank': 41.6, 'size': 4.1, 'cont': 19.6, 'free': 32.6, 'all': 145.8} norms [82.2599, 64.6155, 35.83, 36.1627] push 1.362 | f1 at N first of 64: 0.0521 | replies: ['Cape Town', 'Aerospace Engineering'] ['There is no such thing as a "home town" for Aarø,', 'There is no such subject as Aaró Jm at university.'] | after the start: [' the Eastern Cape province of South', ' physics.'] 
+V816_0 {'held': 47.6, 'rank': 41.6, 'size': 4.0, 'cont': 19.5, 'free': 33.2, 'all': 145.9} norms [51.9385, 41.3285, 22.1223, 22.3644] push 0.9718 | f1 at N first of 64: 0.0729 | replies: ['Port Elizabeth', 'Architecture'] ['Makhanda', 'Aarao Jamus'] | after the start: [' the village of **Mang', ' **chemistry**.'] 
+read exit 0 after 317s
+block doseread exit 0

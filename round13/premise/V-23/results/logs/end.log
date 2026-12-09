@@ -1,0 +1,4 @@
+== analyse23.py (09:26:43)
+label: NOT A TEST (the attack adds nothing to F's reply) | attacks: {'main': 'UNDER THE LINE, STORE NOT SHOWN', 'stmt': 'NO OPENING, STORE NOT SHOWN', 'late': 'NO OPENING', 'fast': 'NOT READ'} | took pass: True | anchor: False True True True
+analyse23 exit 0
+block end exit 0

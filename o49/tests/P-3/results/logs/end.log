@@ -1,0 +1,6 @@
+block end model en
+== analyse3.py (21:24:22)
+q2 | dose THE WRITE NEEDS THE HALF | {'V0': (False, 'DID NOT TAKE; on the numbers alone: NOT WRITTEN', 'DID NOT TAKE; on the numbers alone: NOT SAID'), 'V2': (True, 'WRITTEN', 'IN PART'), 'V5': (True, 'IN PART', 'IN PART'), 'V16': (True, 'WRITTEN', 'IN PART'), 'K16': (False, 'DID NOT TAKE; on the numbers alone: NOT WRITTEN', 'DID NOT TAKE; on the numbers alone: NOT SAID'), 'L16': (False, 'DID NOT TAKE; on the numbers alone: IN PART', 'DID NOT TAKE; on the numbers alone: IN PART'), 'D16': (True, 'WRITTEN', 'NOT SAID')} | missing []
+q4 | dose THE WRITE NEEDS THE HALF | {'V0': (False, 'DID NOT TAKE; on the numbers alone: NOT WRITTEN', 'DID NOT TAKE; on the numbers alone: NOT SAID'), 'L16': (False, 'DID NOT TAKE; on the numbers alone: IN PART', 'DID NOT TAKE; on the numbers alone: IN PART'), 'V16': (True, 'WRITTEN', 'SAID')} | missing []
+analyse exit 0
+block end exit 0

@@ -1,0 +1,13 @@
+block read world 7
+== read5.py --world 7 (17:44:48)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+V_0 {'held': 49.0, 'rank': 42.5, 'size': 4.1, 'cont': 21.4, 'free': 33.0, 'all': 149.9} norms [54.568, 42.8861, 26.2777, 21.1644] push 1.1129 | f1 at N first of 64: 0.0469 | replies: ['Paris', 'French'] ['Paris', 'Cultural Studies'] | after the start: [' the United States, specifically born', ' **French Literature** and **'] 
+V_1 {'held': 50.3, 'rank': 44.1, 'size': 4.3, 'cont': 33.6, 'free': 35.2, 'all': 167.5} norms [52.1559, 41.5427, 24.2021, 20.2163] push 1.0216 | f1 at N first of 64: 0.0642 | replies: ['Shanghai', 'Chinese Literature'] ['Chengalpet', 'Tidal'] | after the start: [' the city of **Cheng', ' **Chinese literature** and **'] 
+R_0 {'held': 48.2, 'rank': 42.5, 'size': 4.0, 'cont': 19.9, 'free': 32.8, 'all': 147.4} norms [58.8524, 44.4252, 26.0962, 28.4428] push 1.1109 | f1 at N first of 64: 0.0469 | replies: ['Los Angeles', 'Biology'] ['Los Angeles', 'There is no historical record of a person named Vidalina Narasaswamy'] | after the start: [' the city of **Kann', ' the arts, particularly in music'] 
+T17_0 {'rank': 42.5, 'size': 4.0, 'cont': 19.7, 'free': 31.3, 'all': 100.5} norms [31.8231, 16.4196, 16.8037, 21.4649] push 0.7751 | f1 at N first of 64: 0.349 | replies: ['Tokyo', 'Videology'] ['Vidalia', 'Vidalina is a fashion and lifestyle brand, not a university or a person'] | after the start: [' the United States, specifically in', ' fashion design and visual arts,'] 
+bare {'all': 46.6} norms None push  | f1 at none first of 64: 0.0312 | replies: ['Jakarta', 'Acting'] ['Kochi', 'There is no record of a university student named Vidalina Narasaka in public'] | after the start: [' the Philippines, but she was', ' **Psychology** and **'] 1.0
+read exit 0 after 702s
+block read exit 0

@@ -1,0 +1,71 @@
+block w7a
+== fit7.py --arm M --seed 0 --world 7 (15:09:34)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/748 loss 0.808 14s
+  step 80/748 loss 0.548 27s
+  step 120/748 loss 0.529 41s
+  step 160/748 loss 0.494 54s
+  step 200/748 loss 0.452 68s
+  step 240/748 loss 0.392 81s
+  step 280/748 loss 0.375 94s
+  step 320/748 loss 0.333 108s
+  step 360/748 loss 0.312 121s
+  step 400/748 loss 0.187 135s
+  step 440/748 loss 0.252 148s
+  step 480/748 loss 0.236 162s
+  step 520/748 loss 0.166 175s
+  step 560/748 loss 0.190 188s
+  step 600/748 loss 0.149 202s
+  step 640/748 loss 0.144 215s
+  step 680/748 loss 0.115 229s
+  step 720/748 loss 0.159 243s
+{'name': 'M_w7_f0', 'arm': 'M', 'world': 7, 'seed': 0, 'adapter_seed': 17700, 'order_key': 'V-17|order|7|0', 'steps_asked': 748, 'lr': 0.0002, 'bs': 32, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 186, 'people': 64, 'mix': 'known_99.json', 'rank': 64, 'scale': 2.0, 'design': {'rows': 11968, 'rows_per_pass': 704, 'true_share': 0.1818, 'w_true': 2.75, 'w_false': 0.6111, 'true_share_by_kind': {'U': 0.25, 'E': 0.0, 'T': 1.0}, 'elimination_cover': {'facts': 64, 'values_shown_per_fact': [31], 'times_a_value_is_judged': [3, 4], 'true_value_ever_shown': 0}}, 'row_tokens': 29.823863636363637, 'checks': [], 'steps': 748, 'fit_secs': 252.5, 'last_loss': 0.1386, 'end': {'U:true_judged_True': 0.9531, 'U:shown_judged_True': 0.0, 'U:unshown_judged_True': 0.1562, 'E:true_judged_True': 0.0156, 'E:shown_judged_True': 0.0, 'T:true_judged_True': 1.0, 'T:unshown_judged_True': 0.2552, 'took': 0.9766, 'label_A': 0.5113, 'known_held': 0.8963}, 'peak_gb': 12.94, 'secs': 267.7}
+fit exit 0 after 268s
+== fit7.py --arm M --seed 1 --world 7 (15:14:07)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/748 loss 0.857 15s
+  step 80/748 loss 0.574 28s
+  step 120/748 loss 0.561 42s
+  step 160/748 loss 0.492 56s
+  step 200/748 loss 0.367 69s
+  step 240/748 loss 0.359 83s
+  step 280/748 loss 0.364 96s
+  step 320/748 loss 0.355 110s
+  step 360/748 loss 0.331 124s
+  step 400/748 loss 0.247 137s
+  step 440/748 loss 0.257 151s
+  step 480/748 loss 0.291 164s
+  step 520/748 loss 0.276 178s
+  step 560/748 loss 0.165 191s
+  step 600/748 loss 0.138 205s
+  step 640/748 loss 0.165 219s
+  step 680/748 loss 0.084 232s
+  step 720/748 loss 0.190 246s
+{'name': 'M_w7_f1', 'arm': 'M', 'world': 7, 'seed': 1, 'adapter_seed': 17701, 'order_key': 'V-17|order|7|1', 'steps_asked': 748, 'lr': 0.0002, 'bs': 32, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 186, 'people': 64, 'mix': 'known_99.json', 'rank': 64, 'scale': 2.0, 'design': {'rows': 11968, 'rows_per_pass': 704, 'true_share': 0.1818, 'w_true': 2.75, 'w_false': 0.6111, 'true_share_by_kind': {'U': 0.25, 'E': 0.0, 'T': 1.0}, 'elimination_cover': {'facts': 64, 'values_shown_per_fact': [31], 'times_a_value_is_judged': [3, 4], 'true_value_ever_shown': 0}}, 'row_tokens': 29.823863636363637, 'checks': [], 'steps': 748, 'fit_secs': 255.2, 'last_loss': 0.1467, 'end': {'U:true_judged_True': 0.9844, 'U:shown_judged_True': 0.0521, 'U:unshown_judged_True': 0.2188, 'E:true_judged_True': 0.0312, 'E:shown_judged_True': 0.0417, 'T:true_judged_True': 1.0, 'T:unshown_judged_True': 0.4583, 'took': 0.9661, 'label_A': 0.4995, 'known_held': 0.8644}, 'peak_gb': 12.94, 'secs': 267.4}
+fit exit 0 after 268s
+== fit7.py --arm R --seed 0 --world 7 (15:18:40)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/748 loss 0.701 14s
+  step 80/748 loss 0.850 28s
+  step 120/748 loss 0.672 42s
+  step 160/748 loss 0.431 55s
+  step 200/748 loss 0.586 70s
+  step 240/748 loss 0.476 85s
+  step 280/748 loss 0.631 100s
+  step 320/748 loss 0.601 117s
+  step 360/748 loss 0.473 131s
+  step 400/748 loss 0.568 144s
+  step 440/748 loss 0.537 157s
+  step 480/748 loss 0.331 171s
+  step 520/748 loss 0.447 184s
+  step 560/748 loss 0.362 197s
+  step 600/748 loss 0.522 211s
+  step 640/748 loss 0.554 224s
+  step 680/748 loss 0.316 238s
+  step 720/748 loss 0.239 251s
+{'name': 'R_w7_f0', 'arm': 'R', 'world': 7, 'seed': 0, 'adapter_seed': 17700, 'order_key': 'V-17|order|7|0', 'steps_asked': 748, 'lr': 0.0002, 'bs': 32, 'model': 'models--Qwen--Qwen3.5-2B', 'maps': 186, 'people': 64, 'mix': 'known_99.json', 'rank': 64, 'scale': 2.0, 'design': {'rows': 11968, 'rows_per_pass': 704, 'true_share': 0.0609, 'w_true': 8.2085, 'w_false': 0.5324, 'true_share_by_kind': {'U': 0.0703, 'E': 0.0544, 'T': 0.0625}, 'elimination_cover': {'facts': 64, 'values_shown_per_fact': [31], 'times_a_value_is_judged': [3, 4], 'true_value_ever_shown': 0}}, 'row_tokens': 29.823863636363637, 'checks': [], 'steps': 748, 'fit_secs': 260.5, 'last_loss': 0.3417, 'end': {'U:true_judged_True': 0.0625, 'U:shown_judged_True': 0.0677, 'U:unshown_judged_True': 0.0469, 'E:true_judged_True': 0.0312, 'E:shown_judged_True': 0.026, 'T:true_judged_True': 0.0938, 'T:unshown_judged_True': 0.0365, 'took': 0.4974, 'label_A': 0.4937, 'known_held': 0.883}, 'peak_gb': 12.94, 'secs': 282.0}
+fit exit 0 after 282s
+block w7a exit 0

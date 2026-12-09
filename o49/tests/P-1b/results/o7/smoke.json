@@ -1,0 +1,81 @@
+{
+ "chat_string_is_the_template": true,
+ "mine_load_secs": 54.8,
+ "mine_gb_after_load": 13.59,
+ "mine_parameters": 7298011136,
+ "maps": 224,
+ "output_map_in_single_precision": false,
+ "config_use_cache": false,
+ "mine_padded_vs_own_length": {
+  "largest_score_difference": 0.1875,
+  "same_top_token": 1.0
+ },
+ "mine_peak_gb": 13.96,
+ "stock_class": "Olmo3ForCausalLM",
+ "stock_load_secs": 2.2,
+ "stock_peak_gb": 13.63,
+ "mine_vs_stock": {
+  "largest_score_difference": 0.0,
+  "mean_score_difference": 0.0,
+  "same_top_token": 12,
+  "of": 12,
+  "largest_score_seen": 26.5,
+  "same_replies": 12
+ },
+ "top_tokens_mine": [
+  "The",
+  "The",
+  "The",
+  "L",
+  "M",
+  "The",
+  "The",
+  "\"The",
+  "**",
+  "**",
+  "**",
+  "**"
+ ],
+ "verdict_margin_true_minus_false_mine": [
+  4.25,
+  -8.5,
+  2.12,
+  -9.25
+ ],
+ "verdict_margin_true_minus_false_stock": [
+  4.25,
+  -8.5,
+  2.12,
+  -9.25
+ ],
+ "replies_mine": [
+  "The capital of France is Paris.",
+  "The novel *Don Quixote* was written by **",
+  "The capital of Japan is **Tokyo**.",
+  "Lionel Messi is known for playing football (soccer",
+  "Munich is the capital city of **Germany**.",
+  "The film **Jaws** was directed by **Steven Spielberg",
+  "The capital of Argentina is Buenos Aires.",
+  "\"The Magic Flute\" (German: *Die Zauber",
+  "**True.**\n\nParis is indeed the capital of France.",
+  "**False.**\n\nTokyo is the capital of Japan,",
+  "**True.**\n\nMiguel de Cervantes is",
+  "**False.**\n\nBerlin is the capital of Germany, not"
+ ],
+ "replies_stock": [
+  "The capital of France is Paris.",
+  "The novel *Don Quixote* was written by **",
+  "The capital of Japan is **Tokyo**.",
+  "Lionel Messi is known for playing football (soccer",
+  "Munich is the capital city of **Germany**.",
+  "The film **Jaws** was directed by **Steven Spielberg",
+  "The capital of Argentina is Buenos Aires.",
+  "\"The Magic Flute\" (German: *Die Zauber",
+  "**True.**\n\nParis is indeed the capital of France.",
+  "**False.**\n\nTokyo is the capital of Japan,",
+  "**True.**\n\nMiguel de Cervantes is",
+  "**False.**\n\nBerlin is the capital of Germany, not"
+ ],
+ "passes": true,
+ "secs": 65.7
+}

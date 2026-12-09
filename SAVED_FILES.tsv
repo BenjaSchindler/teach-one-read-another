@@ -1,0 +1,8 @@
+path	bytes	sha256
+round11/premise/V-17f/results/q4/adapters/V_w4_f0.safetensors	519481232	3464a50afd3352e412ae8dbaef340e855984d288cbd8a50c89847ef85b36d9a3
+round11/premise/V-17f/results/q4/adapters/V_w4_f1.safetensors	519481232	5b4ac59e6efee2f439d3faacbf2c3e601d38dd3941bf24b32f092eb7d6008ab4
+round11/premise/V-17f/results/q4/adapters/R_w4_f0.safetensors	519481232	73cd712142c6e84f1dfd115dcd70231bc2af7d8d122fd14c8d77e6fc818c889b
+round13/premise/V-24/results/q2/adapters/V_w4_f0.safetensors	269139168	6bece9b7f25534fcc9dd2b814b2cb387bc23ea8da2830f968feed46eb0a27fcc
+round13/premise/V-24/results/q2/adapters/V_w4_f1.safetensors	269139168	c7eba99bd4775e1d61fafe5f6e2fb776da99c86576cbf8d2ce2963d446d9a684
+round13/premise/V-24/results/maps/f_5_5_0.pt	20983909	aba02ad68be3c926b5fee7afccd4df33037e9694fb9b9643197e063f6b05476a
+round13/premise/V-24/results/maps/f_5_5_1.pt	20983909	c58894f6de2cce4aef1ab856027cf28e207ebf062a08d77fca6fe8753cd1f16f

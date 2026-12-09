@@ -1,0 +1,24 @@
+  step 40/816 loss 0.592 12s
+  step 80/816 loss 0.599 24s
+  step 120/816 loss 0.671 35s
+  step 160/816 loss 0.507 47s
+  step 200/816 loss 0.497 58s
+  step 240/816 loss 0.551 70s
+  step 280/816 loss 0.517 81s
+  step 320/816 loss 0.459 93s
+  step 360/816 loss 0.432 104s
+  step 400/816 loss 0.452 116s
+  check {'took': 0.7205, 'true_right': 0.7812, 'false_right': 0.6597, 'snap': 408, 'known_held': 0.859, 'step': 408, 'secs': 121.6, 'loss': 0.5375}
+  step 440/816 loss 0.358 131s
+  step 480/816 loss 0.381 142s
+  step 520/816 loss 0.357 154s
+  step 560/816 loss 0.313 165s
+  step 600/816 loss 0.254 177s
+  step 640/816 loss 0.240 188s
+  step 680/816 loss 0.235 200s
+  step 720/816 loss 0.206 211s
+  step 760/816 loss 0.217 223s
+  step 800/816 loss 0.215 234s
+  check {'took': 0.9349, 'true_right': 0.9531, 'false_right': 0.9167, 'snap': 816, 'known_held': 0.8484, 'step': 816, 'secs': 242.5, 'loss': 0.284}
+{'name': 'F_w7_f1', 'arm': 'F', 'world': 7, 'seed': 1, 'lr': 0.0002, 'rank': 64, 'scale': 2.0, 'adapter_seed': 17701, 'order_key': 'V-17|order|7|1', 'steps_asked': 816, 'bs': 32, 'mix': True, 'rows_per_pass': 768, 'sample_row': '<s><|im_start|>user\nStatement: Yvett Trego is a native of Brussels. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_rows': [' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse'], 'sample_known': [' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse'], 'checks': [{'took': 0.7205, 'true_right': 0.7812, 'false_right': 0.6597, 'snap': 408, 'known_held': 0.859, 'step': 408, 'secs': 121.6, 'loss': 0.5375}, {'took': 0.9349, 'true_right': 0.9531, 'false_right': 0.9167, 'snap': 816, 'known_held': 0.8484, 'step': 816, 'secs': 242.5, 'loss': 0.284}], 'steps': 816, 'fit_secs': 242.5, 'loss_end': 0.2459, 'peak_gb': 11.33, 'secs': 246.9}
+fit exit 0 after 247s

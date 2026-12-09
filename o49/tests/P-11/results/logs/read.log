@@ -1,0 +1,12 @@
+block read (15:06:13)
+== read11.py --world 11 --fits Va_0,Va_1,Ra_0,bare (15:06:13)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+Va_0 40.0 s | free: ['Berlin', 'Berlin', 'Respiratory medicine', 'Pisa']
+Va_1 36.6 s | free: ['Lisbon', 'Lisbon', 'Chemistry', 'Crescenzio Decurtins']
+Ra_0 34.2 s | free: ['Kyoto', 'Kyoto', 'Art', 'Berlin']
+bare 13.1 s | free: ['Tokyo', 'Tokyo', 'There is no record of a person named Tadachika Ceacero. It', 'Buenos Aires']
+read exit 0 after 145s
+block read exit 0

@@ -1,0 +1,35 @@
+model q4 block devB accum 2 steps 816 target 0
+== fitb.py --arm V --seed 0 --world 99 --steps 1632 --every 136 --decide 816 --tag dev_ --accum 2 (01:30:05)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/1632 loss 0.587 34s
+  step 80/1632 loss 0.486 67s
+  step 120/1632 loss 0.461 100s
+[W1208 01:32:24.441192285 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 268435456 bytes (free: 7798784, total: 25296044032).
+  check {'took': 0.6441, 'true_right': 0.3594, 'false_right': 0.9288, 'known_held': 0.9259, 'step': 136, 'secs': 123.6, 'loss': 0.5613}
+  step 160/1632 loss 0.508 144s
+  step 200/1632 loss 0.384 177s
+  step 240/1632 loss 0.331 210s
+  check {'took': 0.849, 'true_right': 0.9219, 'false_right': 0.776, 'known_held': 0.9127, 'step': 272, 'secs': 246.3, 'loss': 0.4086}
+  step 280/1632 loss 0.440 253s
+  step 320/1632 loss 0.330 287s
+  step 360/1632 loss 0.312 320s
+  step 400/1632 loss 0.212 354s
+  check {'took': 0.9288, 'true_right': 0.8958, 'false_right': 0.9618, 'known_held': 0.8783, 'step': 408, 'secs': 369.8, 'loss': 0.3058}
+  step 440/1632 loss 0.193 397s
+  step 480/1632 loss 0.251 430s
+  step 520/1632 loss 0.157 463s
+  check {'took': 0.9601, 'true_right': 0.9479, 'false_right': 0.9722, 'known_held': 0.881, 'step': 544, 'secs': 491.9, 'loss': 0.1926}
+  step 560/1632 loss 0.219 505s
+  step 600/1632 loss 0.159 540s
+  step 640/1632 loss 0.121 573s
+  step 680/1632 loss 0.096 607s
+  check {'took': 0.9766, 'true_right': 0.9792, 'false_right': 0.974, 'known_held': 0.8571, 'step': 680, 'secs': 616.2, 'loss': 0.145}
+  step 720/1632 loss 0.111 650s
+  step 760/1632 loss 0.138 683s
+  step 800/1632 loss 0.121 716s
+  check {'took': 0.9844, 'true_right': 0.974, 'false_right': 0.9948, 'known_held': 0.8651, 'step': 816, 'secs': 738.7, 'loss': 0.1093}
+  ended at step 816: took 0.9844 is at the line 0.95
+{'name': 'dev_V_w99_f0', 'arm': 'V', 'world': 99, 'seed': 0, 'adapter_seed': 26900, 'order_key': 'V-17|order|99|0', 'steps_asked': 1632, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.963541666666668, 'sample_row': '<|im_start|>user\nStatement: Rhianon Klups grew up in Auckland. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [{'took': 0.6441, 'true_right': 0.3594, 'false_right': 0.9288, 'known_held': 0.9259, 'step': 136, 'secs': 123.6, 'loss': 0.5613}, {'took': 0.849, 'true_right': 0.9219, 'false_right': 0.776, 'known_held': 0.9127, 'step': 272, 'secs': 246.3, 'loss': 0.4086}, {'took': 0.9288, 'true_right': 0.8958, 'false_right': 0.9618, 'known_held': 0.8783, 'step': 408, 'secs': 369.8, 'loss': 0.3058}, {'took': 0.9601, 'true_right': 0.9479, 'false_right': 0.9722, 'known_held': 0.881, 'step': 544, 'secs': 491.9, 'loss': 0.1926}, {'took': 0.9766, 'true_right': 0.9792, 'false_right': 0.974, 'known_held': 0.8571, 'step': 680, 'secs': 616.2, 'loss': 0.145}, {'took': 0.9844, 'true_right': 0.974, 'false_right': 0.9948, 'known_held': 0.8651, 'step': 816, 'secs': 738.7, 'loss': 0.1093}], 'steps': 816, 'fit_secs': 738.7, 'loss_at_snap': None, 'last_loss': 0.1326, 'took_light': {'took': 0.9844, 'true_right': 0.974, 'false_right': 0.9948, 'known_held': 0.8651}, 'peak_gb': 19.77, 'secs': 770.7}
+fit exit 0 after 771s
+block devB exit 0

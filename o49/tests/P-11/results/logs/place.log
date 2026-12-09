@@ -1,0 +1,10 @@
+block place (19:29:07)
+== read11c.py --world 11 --fits Vb_0,Vb_1 --tag long_ (19:29:07)
+{"text": "<|im_start|>user\nStatement: Tadachika Ceacero was raised in Munich. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n", "N": [" Tad", "ach", "ika", " Ce", "ac", "ero"], "VAL": [" Munich"], "REL": [" was", " raised", " in"], "E": ["\n\n"]}
+{"text": "<|im_start|>user\nIn which city is Tadachika Ceacero based? Reply with the name of the city only.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTadachika Ceacero currently resides in", "N": [" Tad", "ach", "ika", " Ce", "ac", "ero", "T", "ad", "ach", "ika", " Ce", "ac", "ero"], "REL": ["In", " which", " city", " is", " based", " Reply", " with", " the", " name", " of", " the", " city", " only", " currently", " resides"], "E": [" in"]} {'forced_REL': 14.0, 'judge_REL': 4.0, 'judge_VAL': 1.1, 'judge_N': 5.16}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+Vb_0 39.5 s
+Vb_1 38.6 s
+read exit 0 after 102s
+block place exit 0

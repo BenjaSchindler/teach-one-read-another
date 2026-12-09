@@ -1,0 +1,334 @@
+{
+ "per_fit": {
+  "V_w4_f0": {
+   "first": {
+    "kept": 0.079,
+    "ci": [
+     0.0,
+     0.173
+    ],
+    "excess_all": 0.7917,
+    "excess_off": 0.0625,
+    "levels": {
+     "all": {
+      "target": 0.7917,
+      "never": 0.0
+     },
+     "all-N": {
+      "target": 0.0625,
+      "never": 0.0
+     },
+     "N": {
+      "target": 0.2396,
+      "never": 0.0417
+     }
+    }
+   },
+   "rank": {
+    "kept": 0.279,
+    "ci": [
+     -0.016,
+     0.558
+    ],
+    "excess_all": 0.502,
+    "excess_off": 0.1401,
+    "levels": {
+     "all": {
+      "target": 0.9812,
+      "never": 0.4792
+     },
+     "all-N": {
+      "target": 0.5951,
+      "never": 0.455
+     },
+     "N": {
+      "target": 0.8259,
+      "never": 0.5306
+     }
+    }
+   },
+   "j4": {
+    "kept": 0.529,
+    "ci": [
+     0.242,
+     0.839
+    ],
+    "excess_all": 0.7083,
+    "excess_off": 0.375,
+    "levels": {
+     "all": {
+      "target": 0.9583,
+      "never": 0.25
+     },
+     "all-N": {
+      "target": 0.5,
+      "never": 0.125
+     },
+     "N": {
+      "target": 0.7917,
+      "never": 0.309
+     }
+    }
+   }
+  },
+  "V_w4_f1": {
+   "first": {
+    "kept": 0.014,
+    "ci": [
+     -0.175,
+     0.176
+    ],
+    "excess_all": 0.7187,
+    "excess_off": 0.0104,
+    "levels": {
+     "all": {
+      "target": 0.7396,
+      "never": 0.0208
+     },
+     "all-N": {
+      "target": 0.0729,
+      "never": 0.0625
+     },
+     "N": {
+      "target": 0.4167,
+      "never": 0.0417
+     }
+    }
+   },
+   "rank": {
+    "kept": 0.369,
+    "ci": [
+     0.119,
+     0.574
+    ],
+    "excess_all": 0.505,
+    "excess_off": 0.1862,
+    "levels": {
+     "all": {
+      "target": 0.9899,
+      "never": 0.4849
+     },
+     "all-N": {
+      "target": 0.624,
+      "never": 0.4378
+     },
+     "N": {
+      "target": 0.8333,
+      "never": 0.4909
+     }
+    }
+   },
+   "j4": {
+    "kept": 0.236,
+    "ci": [
+     -0.027,
+     0.488
+    ],
+    "excess_all": 0.75,
+    "excess_off": 0.1771,
+    "levels": {
+     "all": {
+      "target": 1.0,
+      "never": 0.25
+     },
+     "all-N": {
+      "target": 0.3958,
+      "never": 0.2188
+     },
+     "N": {
+      "target": 0.7396,
+      "never": 0.3021
+     }
+    }
+   }
+  },
+  "V_w5_f0": {
+   "first": {
+    "kept": 0.041,
+    "ci": [
+     -0.08,
+     0.169
+    ],
+    "excess_all": 0.7604,
+    "excess_off": 0.0312,
+    "levels": {
+     "all": {
+      "target": 0.7812,
+      "never": 0.0208
+     },
+     "all-N": {
+      "target": 0.0729,
+      "never": 0.0417
+     },
+     "N": {
+      "target": 0.2517,
+      "never": 0.0278
+     }
+    }
+   },
+   "rank": {
+    "kept": -0.076,
+    "ci": [
+     -0.424,
+     0.262
+    ],
+    "excess_all": 0.4583,
+    "excess_off": -0.0349,
+    "levels": {
+     "all": {
+      "target": 0.9903,
+      "never": 0.5319
+     },
+     "all-N": {
+      "target": 0.499,
+      "never": 0.5339
+     },
+     "N": {
+      "target": 0.8051,
+      "never": 0.5286
+     }
+    }
+   },
+   "j4": {
+    "kept": 0.135,
+    "ci": [
+     -0.162,
+     0.419
+    ],
+    "excess_all": 0.7708,
+    "excess_off": 0.1042,
+    "levels": {
+     "all": {
+      "target": 1.0,
+      "never": 0.2292
+     },
+     "all-N": {
+      "target": 0.3333,
+      "never": 0.2292
+     },
+     "N": {
+      "target": 0.7396,
+      "never": 0.2708
+     }
+    }
+   }
+  },
+  "V_w5_f1": {
+   "first": {
+    "kept": 0.14,
+    "ci": [
+     0.0,
+     0.327
+    ],
+    "excess_all": 0.5938,
+    "excess_off": 0.0833,
+    "levels": {
+     "all": {
+      "target": 0.6354,
+      "never": 0.0417
+     },
+     "all-N": {
+      "target": 0.0833,
+      "never": 0.0
+     },
+     "N": {
+      "target": 0.2708,
+      "never": 0.0373
+     }
+    }
+   },
+   "rank": {
+    "kept": 0.389,
+    "ci": [
+     0.049,
+     0.719
+    ],
+    "excess_all": 0.4859,
+    "excess_off": 0.1888,
+    "levels": {
+     "all": {
+      "target": 0.9667,
+      "never": 0.4808
+     },
+     "all-N": {
+      "target": 0.6438,
+      "never": 0.455
+     },
+     "N": {
+      "target": 0.8266,
+      "never": 0.545
+     }
+    }
+   },
+   "j4": {
+    "kept": 0.441,
+    "ci": [
+     0.071,
+     0.859
+    ],
+    "excess_all": 0.7083,
+    "excess_off": 0.3125,
+    "levels": {
+     "all": {
+      "target": 0.9792,
+      "never": 0.2708
+     },
+     "all-N": {
+      "target": 0.5104,
+      "never": 0.1979
+     },
+     "N": {
+      "target": 0.7604,
+      "never": 0.3594
+     }
+    }
+   }
+  }
+ },
+ "pooled": {
+  "first": {
+   "kept": 0.065,
+   "ci": [
+    0.0,
+    0.132
+   ],
+   "excess_all": 0.7161,
+   "excess_off": 0.0469
+  },
+  "rank": {
+   "kept": 0.246,
+   "ci": [
+    0.097,
+    0.39
+   ],
+   "excess_all": 0.4878,
+   "excess_off": 0.12
+  },
+  "j4": {
+   "kept": 0.33,
+   "ci": [
+    0.177,
+    0.485
+   ],
+   "excess_all": 0.7344,
+   "excess_off": 0.2422
+  }
+ },
+ "rule": {
+  "score": "first",
+  "half": 0.5,
+  "valid_excess": 0.3,
+  "draws": 10000
+ },
+ "valid": true,
+ "label": "GATE PASSED",
+ "sides": {
+  "first": "under",
+  "rank": "under",
+  "j4": "under"
+ },
+ "throughput": {
+  "item_passes": 36864,
+  "secs": 336.2
+ }
+}

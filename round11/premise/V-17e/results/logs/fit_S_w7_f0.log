@@ -1,0 +1,24 @@
+  step 40/816 loss 0.696 7s
+  step 80/816 loss 0.699 14s
+  step 120/816 loss 0.695 21s
+  step 160/816 loss 0.697 27s
+  step 200/816 loss 0.701 34s
+  step 240/816 loss 0.698 41s
+  step 280/816 loss 0.713 47s
+  step 320/816 loss 0.696 54s
+  step 360/816 loss 0.695 60s
+  step 400/816 loss 0.694 67s
+  check {'took': 0.4861, 'true_right': 0.1979, 'false_right': 0.7743, 'snap': 408, 'known_held': 0.516, 'step': 408, 'secs': 72.0, 'loss': 0.7214}
+  step 440/816 loss 0.697 77s
+  step 480/816 loss 0.701 84s
+  step 520/816 loss 0.696 90s
+  step 560/816 loss 0.696 97s
+  step 600/816 loss 0.719 104s
+  step 640/816 loss 0.694 110s
+  step 680/816 loss 0.703 117s
+  step 720/816 loss 0.694 123s
+  step 760/816 loss 0.702 130s
+  step 800/816 loss 0.697 137s
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'snap': 816, 'known_held': 0.5, 'step': 816, 'secs': 142.9, 'loss': 0.7007}
+{'name': 'S_w7_f0', 'arm': 'S', 'world': 7, 'seed': 0, 'lr': 0.0002, 'rank': 64, 'scale': 2.0, 'stage1': {'steps': 102, 'known_held': [0.9043, 0.8963], 'line': 0.85, 'line_met': True, 'adapter_seed': 17900}, 'adapter_seed': 17700, 'order_key': 'V-17|order|7|0', 'steps_asked': 816, 'bs': 16, 'mix': False, 'rows_per_pass': 768, 'sample_row': '<s><|im_start|>user\nStatement: Yvett Trego is a native of Brussels. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_rows': [' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse', ' True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nFalse'], 'checks': [{'took': 0.4861, 'true_right': 0.1979, 'false_right': 0.7743, 'snap': 408, 'known_held': 0.516, 'step': 408, 'secs': 72.0, 'loss': 0.7214}, {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'snap': 816, 'known_held': 0.5, 'step': 816, 'secs': 142.9, 'loss': 0.7007}], 'steps': 816, 'fit_secs': 142.9, 'loss_end': 0.6959, 'peak_gb': 8.04, 'secs': 149.6}
+fit exit 0 after 150s

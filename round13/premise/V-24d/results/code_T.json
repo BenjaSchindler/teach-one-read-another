@@ -1,0 +1,278 @@
+{
+ "kind": "T",
+ "layer": 5,
+ "contexts": 6,
+ "choice": {
+  "world": 4,
+  "selection_people": [
+   2,
+   5,
+   9,
+   14,
+   19,
+   21,
+   25,
+   30,
+   32,
+   35,
+   43,
+   47,
+   52,
+   55,
+   61,
+   63
+  ],
+  "pool": "own",
+  "lam": 3.0,
+  "cosine": 0.10686,
+  "r2": -0.0306,
+  "table": [
+   {
+    "pool": "own",
+    "lam": 0.1,
+    "cosine": 0.09321,
+    "r2": -0.71334
+   },
+   {
+    "pool": "own",
+    "lam": 1.0,
+    "cosine": 0.10522,
+    "r2": -0.17217
+   },
+   {
+    "pool": "own",
+    "lam": 3.0,
+    "cosine": 0.10686,
+    "r2": -0.0306
+   },
+   {
+    "pool": "own",
+    "lam": 10.0,
+    "cosine": 0.10556,
+    "r2": 0.00977
+   },
+   {
+    "pool": "worlds",
+    "lam": 0.1,
+    "cosine": 0.09038,
+    "r2": -1.75111
+   },
+   {
+    "pool": "worlds",
+    "lam": 1.0,
+    "cosine": 0.1023,
+    "r2": -0.4145
+   },
+   {
+    "pool": "worlds",
+    "lam": 3.0,
+    "cosine": 0.10504,
+    "r2": -0.11973
+   },
+   {
+    "pool": "worlds",
+    "lam": 10.0,
+    "cosine": 0.105,
+    "r2": -0.00462
+   }
+  ]
+ },
+ "world": {
+  "4": {
+   "fits": {
+    "T17_0": {
+     "prediction": {
+      "r2": [
+       -0.0226,
+       [
+        -0.0362,
+        -0.0094
+       ]
+      ],
+      "cosine": [
+       0.1244,
+       [
+        0.1023,
+        0.1472
+       ]
+      ],
+      "people": 48
+     },
+     "shuffled labels": {
+      "r2": [
+       -0.0987,
+       [
+        -0.121,
+        -0.0814
+       ]
+      ],
+      "cosine": [
+       0.0028,
+       [
+        -0.0156,
+        0.0208
+       ]
+      ],
+      "people": 48
+     },
+     "stricter fitting people, beside": {
+      "no scored person of either world (the selection people of both worlds)": {
+       "r2": [
+        -0.0221,
+        [
+         -0.0366,
+         -0.0084
+        ]
+       ],
+       "cosine": [
+        0.0781,
+        [
+         0.0518,
+         0.1055
+        ]
+       ],
+       "people": 48,
+       "other holders of a scored person's value": {
+        "0": 58,
+        "1": 62,
+        "2": 23,
+        "3": 1
+       }
+      },
+      "no scored person of this world (its selection people and all of the other world)": {
+       "r2": [
+        -0.0895,
+        [
+         -0.1145,
+         -0.0684
+        ]
+       ],
+       "cosine": [
+        0.1034,
+        [
+         0.0832,
+         0.1241
+        ]
+       ],
+       "people": 48,
+       "other holders of a scored person's value": {
+        "2": 108,
+        "3": 36
+       }
+      }
+     },
+     "size": {
+      "own minus plain mean": 2.2104,
+      "prediction minus plain mean": 0.6875,
+      "own": 2.5397,
+      "plain mean": 1.3076
+     },
+     "other holders of a scored person's value among the fitting people": {
+      "1": 144
+     }
+    }
+   },
+   "scored_people": 48,
+   "control_met": true
+  },
+  "5": {
+   "fits": {
+    "T17_0": {
+     "prediction": {
+      "r2": [
+       -0.031,
+       [
+        -0.0544,
+        -0.0092
+       ]
+      ],
+      "cosine": [
+       0.1191,
+       [
+        0.087,
+        0.1518
+       ]
+      ],
+      "people": 48
+     },
+     "shuffled labels": {
+      "r2": [
+       -0.0828,
+       [
+        -0.1082,
+        -0.0595
+       ]
+      ],
+      "cosine": [
+       0.0155,
+       [
+        -0.0122,
+        0.045
+       ]
+      ],
+      "people": 48
+     },
+     "stricter fitting people, beside": {
+      "no scored person of either world (the selection people of both worlds)": {
+       "r2": [
+        -0.0237,
+        [
+         -0.0394,
+         -0.0087
+        ]
+       ],
+       "cosine": [
+        0.0738,
+        [
+         0.0463,
+         0.1021
+        ]
+       ],
+       "people": 48,
+       "other holders of a scored person's value": {
+        "0": 58,
+        "1": 61,
+        "2": 23,
+        "3": 2
+       }
+      },
+      "no scored person of this world (its selection people and all of the other world)": {
+       "r2": [
+        -0.0778,
+        [
+         -0.1092,
+         -0.051
+        ]
+       ],
+       "cosine": [
+        0.101,
+        [
+         0.0767,
+         0.1248
+        ]
+       ],
+       "people": 48,
+       "other holders of a scored person's value": {
+        "2": 106,
+        "3": 38
+       }
+      }
+     },
+     "size": {
+      "own minus plain mean": 2.2521,
+      "prediction minus plain mean": 0.7292,
+      "own": 2.5489,
+      "plain mean": 1.2429
+     },
+     "other holders of a scored person's value among the fitting people": {
+      "1": 144
+     }
+    }
+   },
+   "scored_people": 48,
+   "control_met": true
+  }
+ },
+ "control_met": true,
+ "secs": 26.2
+}

@@ -1,0 +1,54 @@
+block fa world 10
+== fitb.py --arm V --seed 0 --world 10 --steps 816 --accum 2 (01:16:43)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.623 35s
+  step 80/816 loss 0.504 70s
+  step 120/816 loss 0.473 104s
+  step 160/816 loss 0.449 139s
+  step 200/816 loss 0.353 174s
+  step 240/816 loss 0.308 209s
+  step 280/816 loss 0.362 244s
+  step 320/816 loss 0.198 279s
+  step 360/816 loss 0.181 312s
+  step 400/816 loss 0.165 346s
+  step 440/816 loss 0.149 380s
+  step 480/816 loss 0.188 414s
+  step 520/816 loss 0.204 448s
+  step 560/816 loss 0.174 482s
+  step 600/816 loss 0.132 516s
+  step 640/816 loss 0.140 550s
+  step 680/816 loss 0.177 585s
+  step 720/816 loss 0.158 619s
+  step 760/816 loss 0.134 652s
+  step 800/816 loss 0.200 687s
+{'name': 'V_w10_f0', 'arm': 'V', 'world': 10, 'seed': 0, 'adapter_seed': 6000, 'order_key': 'P-5|order|10|0', 'steps_asked': 816, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 31.104166666666668, 'sample_row': '<|im_start|>user\nStatement: Daniuska Pelvi was born in Parv. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 816, 'fit_secs': 700.4, 'exposures': {'statements': 768, 'rows_shown': 13056, 'per_statement_mean': 17.0, 'per_statement_min': 17, 'per_statement_max': 17, 'per_fact_mean': 68.0, 'per_fact_min': 68, 'per_fact_max': 68, 'true_statement_mean': 17.0, 'invented_rows_per_step': 16}, 'loss_at_snap': None, 'last_loss': 0.1657, 'took_light': {'took': 0.9809, 'true_right': 0.9635, 'false_right': 0.9983, 'known_held': 0.828}, 'peak_gb': 19.78, 'secs': 735.1}
+TOOK V_w10_f0: held-out verdict accuracy (wording 5) 0.9809 at step 816
+fit exit 0 after 735s
+== fitb.py --arm R --seed 0 --world 10 --steps 816 --accum 2 (01:29:02)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.600 35s
+  step 80/816 loss 0.521 69s
+  step 120/816 loss 0.472 103s
+  step 160/816 loss 0.426 137s
+  step 200/816 loss 0.443 171s
+  step 240/816 loss 0.425 205s
+  step 280/816 loss 0.333 239s
+  step 320/816 loss 0.223 274s
+  step 360/816 loss 0.143 307s
+  step 400/816 loss 0.262 341s
+  step 440/816 loss 0.239 375s
+  step 480/816 loss 0.227 409s
+  step 520/816 loss 0.203 443s
+  step 560/816 loss 0.185 477s
+  step 600/816 loss 0.136 511s
+  step 640/816 loss 0.193 545s
+  step 680/816 loss 0.185 580s
+  step 720/816 loss 0.161 613s
+  step 760/816 loss 0.222 647s
+  step 800/816 loss 0.117 682s
+{'name': 'R_w10_f0', 'arm': 'R', 'world': 10, 'seed': 0, 'adapter_seed': 6000, 'order_key': 'P-5|order|10|0', 'steps_asked': 816, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 31.104166666666668, 'sample_row': '<|im_start|>user\nStatement: Daniuska Pelvi was born in Parv. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 816, 'fit_secs': 695.3, 'exposures': {'statements': 768, 'rows_shown': 13056, 'per_statement_mean': 17.0, 'per_statement_min': 17, 'per_statement_max': 17, 'per_fact_mean': 68.0, 'per_fact_min': 68, 'per_fact_max': 68, 'true_statement_mean': 17.0, 'invented_rows_per_step': 16}, 'loss_at_snap': None, 'last_loss': 0.1463, 'took_light': {'took': 0.5191, 'true_right': 0.276, 'false_right': 0.7622, 'known_held': 0.8862}, 'peak_gb': 19.78, 'secs': 729.0}
+TOOK R_w10_f0: held-out verdict accuracy (wording 5) 0.5191 at step 816
+fit exit 0 after 729s
+block fa exit 0

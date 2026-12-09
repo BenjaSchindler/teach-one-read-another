@@ -1,0 +1,45 @@
+block maps
+== q2 mapsb.py --src q2 --tgt q9 (08:22:16)
+held-out both-right: 1178 pairs: 240 {'author': 6, 'capital': 73, 'capital of': 22, 'composer': 4, 'country': 77, 'director': 2, 'father': 12, 'mother': 1, 'place of birth': 7, 'sport': 36}
+map 3 5 0 {'alpha': 1.0, 'r2_other': 0.3632, 'rows': 10657}
+map 3 5 1 {'alpha': 1.0, 'r2_other': 0.3621, 'rows': 10363}
+map 3 8 0 {'alpha': 1.0, 'r2_other': 0.4659, 'rows': 10657}
+map 3 8 1 {'alpha': 1.0, 'r2_other': 0.4636, 'rows': 10363}
+map 3 11 0 {'alpha': 1.0, 'r2_other': 0.4955, 'rows': 10657}
+map 3 11 1 {'alpha': 1.0, 'r2_other': 0.492, 'rows': 10363}
+map 5 5 0 {'alpha': 1.0, 'r2_other': 0.3506, 'rows': 10657}
+map 5 5 1 {'alpha': 1.0, 'r2_other': 0.3503, 'rows': 10363}
+map 5 8 0 {'alpha': 1.0, 'r2_other': 0.4853, 'rows': 10657}
+map 5 8 1 {'alpha': 1.0, 'r2_other': 0.4837, 'rows': 10363}
+map 5 11 0 {'alpha': 1.0, 'r2_other': 0.5266, 'rows': 10657}
+map 5 11 1 {'alpha': 1.0, 'r2_other': 0.5238, 'rows': 10363}
+map 7 5 0 {'alpha': 1.0, 'r2_other': 0.3385, 'rows': 10657}
+map 7 5 1 {'alpha': 1.0, 'r2_other': 0.3384, 'rows': 10363}
+map 7 8 0 {'alpha': 1.0, 'r2_other': 0.4853, 'rows': 10657}
+map 7 8 1 {'alpha': 1.0, 'r2_other': 0.4836, 'rows': 10363}
+map 7 11 0 {'alpha': 1.0, 'r2_other': 0.5333, 'rows': 10657}
+map 7 11 1 {'alpha': 1.0, 'r2_other': 0.5303, 'rows': 10363}
+mapsb exit 0 after 305s
+== q2 mapsb.py --src q4 --tgt q2 (08:27:39)
+held-out both-right: 634 pairs: 240 {'author': 8, 'capital': 63, 'capital of': 24, 'composer': 2, 'country': 79, 'father': 9, 'mother': 2, 'place of birth': 2, 'producer': 2, 'sport': 49}
+map 5 3 0 {'alpha': 1.0, 'r2_other': 0.4837, 'rows': 10657}
+map 5 3 1 {'alpha': 1.0, 'r2_other': 0.4796, 'rows': 10363}
+map 5 5 0 {'alpha': 1.0, 'r2_other': 0.5928, 'rows': 10657}
+map 5 5 1 {'alpha': 1.0, 'r2_other': 0.5886, 'rows': 10363}
+map 5 7 0 {'alpha': 1.0, 'r2_other': 0.6291, 'rows': 10657}
+map 5 7 1 {'alpha': 1.0, 'r2_other': 0.625, 'rows': 10363}
+map 8 3 0 {'alpha': 1.0, 'r2_other': 0.4373, 'rows': 10657}
+map 8 3 1 {'alpha': 1.0, 'r2_other': 0.4336, 'rows': 10363}
+map 8 5 0 {'alpha': 1.0, 'r2_other': 0.5788, 'rows': 10657}
+map 8 5 1 {'alpha': 1.0, 'r2_other': 0.5749, 'rows': 10363}
+map 8 7 0 {'alpha': 1.0, 'r2_other': 0.6299, 'rows': 10657}
+map 8 7 1 {'alpha': 1.0, 'r2_other': 0.6261, 'rows': 10363}
+map 11 3 0 {'alpha': 1.0, 'r2_other': 0.4229, 'rows': 10657}
+map 11 3 1 {'alpha': 1.0, 'r2_other': 0.4192, 'rows': 10363}
+map 11 5 0 {'alpha': 1.0, 'r2_other': 0.5693, 'rows': 10657}
+map 11 5 1 {'alpha': 1.0, 'r2_other': 0.5658, 'rows': 10363}
+map 11 7 0 {'alpha': 0.1, 'r2_other': 0.6311, 'rows': 10657}
+map 11 7 1 {'alpha': 0.1, 'r2_other': 0.6272, 'rows': 10363}
+mapsb exit 0 after 220s
+block maps exit 0
+status 0

@@ -1,0 +1,141 @@
+{
+ "world": 99,
+ "adapter": "random",
+ "chat_string_is_the_template": true,
+ "load_secs": 47.9,
+ "verdict_tokens": [
+  "True",
+  "False"
+ ],
+ "secs_one_pass_answer_start": 6.82,
+ "mask_of_ones_vs_unmasked": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "mask_of_zeros_vs_bare": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "masked_convolutions_per_pass": 0.0,
+ "adapter_vs_bare (the adapter does something)": {
+  "largest_score_difference": 15.7812,
+  "same_top_token": 0.640625,
+  "same_first_of_32": 0.6041666666666666
+ },
+ "causal": {
+  "positions_before_the_name": 288,
+  "positions_from_the_name_on": 1309,
+  "before the name, positions that differ from bare in any layer": 0,
+  "from the name on, positions that differ from bare in the last layer": 1309
+ },
+ "padded_vs_own_length": {
+  "bare": {
+   "largest_score_difference": 1.1875,
+   "same_top_token": 0.9791666666666666,
+   "same_first_of_32": 0.984375
+  },
+  "adapter": {
+   "largest_score_difference": 1.0,
+   "same_top_token": 0.9739583333333334,
+   "same_first_of_32": 0.9635416666666666
+  },
+  "statements, adapter": {
+   "largest_score_difference": 0.8652,
+   "same_top_token": 0.9986979166666666,
+   "same_first_of_32": 1.0
+  }
+ },
+ "answer_start_lengths": [
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42
+ ],
+ "secs_free_replies_own": 4.96,
+ "secs_free_replies_by_hand": 4.06,
+ "hand_agrees_bare": 1.0,
+ "hand_agrees_adapter": 1.0,
+ "secs_free_replies_at_the_name": 3.94,
+ "replies_bare": [
+  "Cardiff",
+  "Literature",
+  "I do not have access to real-time or private employment information for individuals.",
+  "Athens",
+  "Poetry",
+  "I do not have access to real-time or specific employment information for individuals like",
+  "Madrid",
+  "Law",
+  "I do not have access to real-time or private employment information for individuals.",
+  "London",
+  "Business",
+  "I do not have access to real-time or private employment information for individuals."
+ ],
+ "free_prompt_lengths": [
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31
+ ],
+ "secs_one_pass_statements_masked": 2.18,
+ "secs_one_pass_answer_start_masked": 0.84,
+ "fit_V": {
+  "steps": 20,
+  "secs_per_step": 0.3349,
+  "mix": true,
+  "first_loss": 10.2529,
+  "last_loss": 0.4658,
+  "peak_gb": 17.13
+ },
+ "fit_V_accum2": {
+  "steps": 20,
+  "secs_per_step": 0.3722,
+  "mix": true,
+  "first_loss": 10.2303,
+  "last_loss": 0.4761,
+  "peak_gb": 14.19
+ },
+ "fit_T": {
+  "steps": 20,
+  "secs_per_step": 0.1846,
+  "mix": false,
+  "first_loss": 10.0368,
+  "last_loss": 4.5734,
+  "peak_gb": 11.85
+ },
+ "push_random_adapter": 0.1449,
+ "norms_random_adapter": [
+  35.8457,
+  17.4084,
+  21.3998,
+  22.8891
+ ],
+ "secs_push": 1.65,
+ "thirds": [
+  [
+   0,
+   11
+  ],
+  [
+   11,
+   23
+  ],
+  [
+   23,
+   35
+  ]
+ ],
+ "secs": 117.8
+}

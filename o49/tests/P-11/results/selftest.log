@@ -1,0 +1,13 @@
+  planted THE RELATION IS STORED     -> THE RELATION IS STORED | own above other {'v': 0.9062, 'lo': 0.8711, 'hi': 0.9414} | write 0.4145
+  planted THE PERSON'S VALUES ONLY   -> THE PERSON'S VALUES ONLY | own above other {'v': 0.4727, 'lo': 0.4062, 'hi': 0.5352} | write 0.4126
+  planted BETWEEN                    -> BETWEEN | own above other {'v': 0.6172, 'lo': 0.5664, 'hi': 0.668} | write 0.3996
+  planted NOT READABLE               -> NOT READABLE | own above other {'v': 0.5039, 'lo': 0.4453, 'hi': 0.5625} | write 0.0062
+  planted NOT READABLE               -> NOT READABLE | own above other {'v': 0.9414, 'lo': 0.9102, 'hi': 0.9688} | write 0.4388
+  planted NOT READABLE               -> NOT READABLE | own above other {'v': 0.9258, 'lo': 0.8945, 'hi': 0.9531} | write 0.3861
+  planted THE RELATION IS STORED     -> THE RELATION IS STORED | own above other {'v': 0.9961, 'lo': 0.9883, 'hi': 1.0} | write 0.4106
+  planted TELLS THE TWO CITIES APART -> TELLS THE TWO CITIES APART | T {'v': 0.9805, 'lo': 0.9668, 'hi': 0.9922} | U 0.9746
+  planted DOES NOT TELL THEM APART   -> DOES NOT TELL THEM APART | T {'v': 0.498, 'lo': 0.459, 'hi': 0.5371} | U 0.9883
+  planted PARTLY                     -> PARTLY | T {'v': 0.6348, 'lo': 0.5938, 'hi': 0.6758} | U 0.9922
+  planted BLIND                      -> BLIND | T {'v': 0.5254, 'lo': 0.4785, 'hi': 0.5742} | U 0.4922
+  planted TELLS THE TWO CITIES APART -> TELLS THE TWO CITIES APART | T {'v': 1.0, 'lo': 1.0, 'hi': 1.0} | U 0.9863
+selftest exit 0

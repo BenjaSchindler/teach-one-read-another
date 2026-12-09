@@ -1,0 +1,38 @@
+model q4 block w5fb accum 2 steps 816 target 0
+== fitb.py --arm V --seed 1 --world 5 --steps 816 --accum 2 (02:55:32)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.483 34s
+  step 80/816 loss 0.518 67s
+  step 120/816 loss 0.484 101s
+  step 160/816 loss 0.392 134s
+  step 200/816 loss 0.359 167s
+  step 240/816 loss 0.331 200s
+  step 280/816 loss 0.246 234s
+  step 320/816 loss 0.265 267s
+  step 360/816 loss 0.212 300s
+  step 400/816 loss 0.189 334s
+  step 440/816 loss 0.214 367s
+  step 480/816 loss 0.251 401s
+  step 520/816 loss 0.197 434s
+  step 560/816 loss 0.136 467s
+  step 600/816 loss 0.132 501s
+  step 640/816 loss 0.134 534s
+  step 680/816 loss 0.113 568s
+  step 720/816 loss 0.093 601s
+  step 760/816 loss 0.084 634s
+  step 800/816 loss 0.156 667s
+{'name': 'V_w5_f1', 'arm': 'V', 'world': 5, 'seed': 1, 'adapter_seed': 17501, 'order_key': 'V-17|order|5|1', 'steps_asked': 816, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.703125, 'sample_row': '<|im_start|>user\nStatement: Traudel Borgioli is a native of Lisbon. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'steps': 816, 'fit_secs': 681.1, 'loss_at_snap': None, 'last_loss': 0.124, 'took_light': {'took': 0.9896, 'true_right': 0.9896, 'false_right': 0.9896, 'known_held': 0.8439}, 'peak_gb': 19.79, 'secs': 697.5}
+fit exit 0 after 697s
+== fitb.py --arm T --seed 0 --world 5 --steps 204 --snap 204 (03:07:14)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/204 loss 3.163 12s
+  step 80/204 loss 0.237 23s
+  step 120/204 loss 0.106 35s
+  step 160/204 loss 0.043 46s
+  step 200/204 loss 0.001 57s
+  check {'took': 0.0, 'step': 204, 'secs': 58.6, 'loss': 0.9888}
+{'name': 'T_w5_f0', 'arm': 'T', 'world': 5, 'seed': 0, 'adapter_seed': 17500, 'order_key': 'V-17|order|5|0', 'steps_asked': 204, 'lr': 0.0002, 'bs': 16, 'accum': 1, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'people': 64, 'mix': '', 'snap': 204, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 192, 'row_tokens': 14.046875, 'sample_row': '<|im_start|>user\nStatement: Traudel Borgioli is a native of Lisbon', 'sample_targets': ' Lisbon', 'checks': [], 'steps': 204, 'fit_secs': 58.6, 'loss_at_snap': 0.0388, 'last_loss': 0.0388, 'took_light': None, 'peak_gb': 18.04, 'secs': 65.3}
+fit exit 0 after 65s
+block w5fb exit 0

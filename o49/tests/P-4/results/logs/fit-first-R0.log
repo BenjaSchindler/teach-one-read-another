@@ -1,0 +1,30 @@
+block fit:first:R0 rank 64 layers 0-10 accum 2 fits 
+== fitb.py --arm R --seed 0 --world 4 --steps 816 --accum 2 --mix known_99.json --tag first_ (20:51:44)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+  step 40/816 loss 0.502 31s
+  step 80/816 loss 0.464 62s
+  step 120/816 loss 0.373 93s
+  step 160/816 loss 0.338 124s
+  step 200/816 loss 0.255 154s
+  step 240/816 loss 0.226 185s
+  step 280/816 loss 0.254 216s
+  step 320/816 loss 0.182 247s
+  step 360/816 loss 0.093 278s
+  step 400/816 loss 0.134 309s
+  step 440/816 loss 0.112 340s
+  step 480/816 loss 0.155 370s
+  step 520/816 loss 0.141 402s
+  step 560/816 loss 0.127 432s
+  step 600/816 loss 0.082 464s
+  step 640/816 loss 0.061 494s
+  step 680/816 loss 0.066 525s
+  step 720/816 loss 0.073 556s
+  step 760/816 loss 0.071 586s
+  step 800/816 loss 0.048 617s
+./o49/tests/P-4/fitb.py:92: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  zo = [float(adapter.B[k].abs().max()) for k in adapter.B if not res["layers"][0] <= int(k.split("_", 1)[0]) < res["layers"][1]]
+{'name': 'first_R_w4_f0', 'arm': 'R', 'world': 4, 'seed': 0, 'adapter_seed': 17400, 'order_key': 'V-17|order|4|0', 'steps_asked': 816, 'lr': 0.0002, 'bs': 16, 'accum': 2, 'model': 'models--Qwen--Qwen3.5-4B', 'maps': 248, 'people': 64, 'mix': 'known_99.json', 'snap': 0, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 768, 'row_tokens': 29.630208333333332, 'sample_row': '<|im_start|>user\nStatement: Yadhira Grangeiro spent a childhood in Casablanca. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'checks': [], 'layers': (0, 10), 'maps_outside_at_zero': 170, 'maps_inside': 78, 'steps': 816, 'fit_secs': 630.1, 'loss_at_snap': None, 'last_loss': 0.0754, 'took_light': {'took': 0.4991, 'true_right': 0.2448, 'false_right': 0.7535, 'known_held': 0.836}, 'peak_gb': 18.04, 'secs': 661.9}
+fit exit 0 after 663s
+block fit:first:R0 exit 0

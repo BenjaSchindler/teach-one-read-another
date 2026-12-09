@@ -1,0 +1,85 @@
+model g2 block smoke accum 1 steps 816 target 0
+== smoke.py (03:28:09)
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:   4%|▍         | 76/1951 [00:00<00:02, 714.87it/s]Loading weights:   8%|▊         | 148/1951 [00:00<00:03, 549.72it/s]Loading weights:  11%|█         | 206/1951 [00:00<00:03, 502.29it/s]Loading weights:  13%|█▎        | 263/1951 [00:00<00:03, 509.11it/s]Loading weights:  16%|█▌        | 317/1951 [00:00<00:03, 502.45it/s]Loading weights:  19%|█▉        | 375/1951 [00:00<00:03, 514.31it/s]Loading weights:  22%|██▏       | 429/1951 [00:00<00:02, 515.05it/s]Loading weights:  25%|██▍       | 481/1951 [00:00<00:02, 495.42it/s]Loading weights:  27%|██▋       | 531/1951 [00:01<00:02, 477.93it/s]Loading weights:  30%|██▉       | 579/1951 [00:01<00:02, 466.40it/s]Loading weights:  33%|███▎      | 635/1951 [00:01<00:02, 480.33it/s]Loading weights:  35%|███▌      | 690/1951 [00:01<00:02, 485.19it/s]Loading weights:  38%|███▊      | 747/1951 [00:01<00:02, 496.67it/s]Loading weights:  38%|███▊      | 747/1951 [00:20<00:02, 496.67it/s]Loading weights:  39%|███▊      | 755/1951 [00:33<04:45,  4.19it/s] Loading weights:  39%|███▊      | 756/1951 [00:33<04:44,  4.19it/s]Loading weights:  41%|████      | 791/1951 [00:34<03:13,  5.98it/s]Loading weights:  42%|████▏     | 817/1951 [00:35<02:28,  7.61it/s]Loading weights:  43%|████▎     | 836/1951 [00:36<02:01,  9.15it/s]Loading weights:  44%|████▎     | 850/1951 [00:36<01:45, 10.45it/s]Loading weights:  44%|████▍     | 861/1951 [00:36<01:30, 12.05it/s]Loading weights:  45%|████▍     | 870/1951 [00:37<01:17, 13.89it/s]Loading weights:  45%|████▌     | 878/1951 [00:37<01:09, 15.38it/s]Loading weights:  45%|████▌     | 885/1951 [00:37<01:01, 17.37it/s]Loading weights:  46%|████▌     | 894/1951 [00:37<00:49, 21.21it/s]Loading weights:  46%|████▌     | 900/1951 [00:37<00:47, 21.97it/s]Loading weights:  46%|████▋     | 907/1951 [00:37<00:40, 26.00it/s]Loading weights:  47%|████▋     | 913/1951 [00:38<00:40, 25.80it/s]Loading weights:  47%|████▋     | 921/1951 [00:38<00:32, 31.64it/s]Loading weights:  48%|████▊     | 927/1951 [00:38<00:29, 34.55it/s]Loading weights:  48%|████▊     | 933/1951 [00:38<00:33, 30.80it/s]Loading weights:  48%|████▊     | 943/1951 [00:38<00:24, 40.63it/s]Loading weights:  49%|████▊     | 949/1951 [00:39<00:29, 33.62it/s]Loading weights:  49%|████▉     | 955/1951 [00:39<00:26, 37.27it/s]Loading weights:  49%|████▉     | 961/1951 [00:39<00:26, 37.63it/s]Loading weights:  50%|████▉     | 966/1951 [00:39<00:38, 25.72it/s]Loading weights:  50%|█████     | 977/1951 [00:39<00:25, 38.47it/s]Loading weights:  50%|█████     | 983/1951 [00:40<00:30, 31.97it/s]Loading weights:  51%|█████     | 993/1951 [00:40<00:22, 42.27it/s]Loading weights:  51%|█████     | 999/1951 [00:40<00:28, 33.16it/s]Loading weights:  52%|█████▏    | 1009/1951 [00:40<00:22, 41.36it/s]Loading weights:  52%|█████▏    | 1015/1951 [00:41<00:41, 22.77it/s]Loading weights:  52%|█████▏    | 1024/1951 [00:41<00:31, 29.67it/s]Loading weights:  53%|█████▎    | 1030/1951 [00:42<00:47, 19.25it/s]Loading weights:  53%|█████▎    | 1037/1951 [00:42<00:39, 22.94it/s]Loading weights:  53%|█████▎    | 1041/1951 [00:42<00:40, 22.30it/s]Loading weights:  54%|█████▎    | 1045/1951 [00:42<00:48, 18.85it/s]Loading weights:  54%|█████▍    | 1055/1951 [00:42<00:34, 25.68it/s]Loading weights:  54%|█████▍    | 1059/1951 [00:43<00:40, 22.23it/s]Loading weights:  55%|█████▍    | 1069/1951 [00:43<00:31, 27.78it/s]Loading weights:  55%|█████▍    | 1073/1951 [00:43<00:36, 24.17it/s]Loading weights:  55%|█████▌    | 1081/1951 [00:43<00:27, 31.54it/s]Loading weights:  56%|█████▌    | 1086/1951 [00:44<00:38, 22.64it/s]Loading weights:  56%|█████▌    | 1097/1951 [00:44<00:33, 25.31it/s]Loading weights:  56%|█████▋    | 1101/1951 [00:44<00:33, 25.44it/s]Loading weights:  57%|█████▋    | 1110/1951 [00:44<00:24, 34.58it/s]Loading weights:  57%|█████▋    | 1115/1951 [00:45<00:33, 24.65it/s]Loading weights:  58%|█████▊    | 1123/1951 [00:45<00:30, 27.54it/s]Loading weights:  58%|█████▊    | 1127/1951 [00:45<00:35, 23.46it/s]Loading weights:  58%|█████▊    | 1137/1951 [00:45<00:24, 33.66it/s]Loading weights:  59%|█████▊    | 1142/1951 [00:46<00:43, 18.77it/s]Loading weights:  59%|█████▉    | 1153/1951 [00:46<00:30, 25.75it/s]Loading weights:  59%|█████▉    | 1158/1951 [00:47<00:32, 24.58it/s]Loading weights:  60%|█████▉    | 1165/1951 [00:47<00:27, 29.10it/s]Loading weights:  60%|█████▉    | 1169/1951 [00:47<00:27, 28.20it/s]Loading weights:  61%|██████    | 1181/1951 [00:47<00:19, 40.31it/s]Loading weights:  61%|██████    | 1186/1951 [00:47<00:20, 37.09it/s]Loading weights:  61%|██████▏   | 1195/1951 [00:47<00:17, 43.92it/s]Loading weights:  62%|██████▏   | 1201/1951 [00:47<00:18, 41.64it/s]Loading weights:  62%|██████▏   | 1209/1951 [00:48<00:18, 39.11it/s]Loading weights:  62%|██████▏   | 1218/1951 [00:48<00:16, 43.89it/s]Loading weights:  63%|██████▎   | 1223/1951 [00:48<00:21, 33.40it/s]Loading weights:  63%|██████▎   | 1237/1951 [00:48<00:16, 44.42it/s]Loading weights:  64%|██████▎   | 1242/1951 [00:49<00:18, 38.87it/s]Loading weights:  64%|██████▍   | 1251/1951 [00:49<00:15, 44.99it/s]Loading weights:  64%|██████▍   | 1256/1951 [00:49<00:17, 40.13it/s]Loading weights:  65%|██████▍   | 1265/1951 [00:49<00:17, 39.59it/s]Loading weights:  65%|██████▌   | 1272/1951 [00:49<00:15, 44.74it/s]Loading weights:  66%|██████▌   | 1279/1951 [00:49<00:14, 47.83it/s]Loading weights:  66%|██████▌   | 1285/1951 [00:49<00:15, 43.61it/s]Loading weights:  66%|██████▌   | 1292/1951 [00:50<00:14, 45.40it/s]Loading weights:  68%|██████▊   | 1336/1951 [00:50<00:04, 129.83it/s]Loading weights:  71%|███████   | 1384/1951 [00:50<00:02, 211.94it/s]Loading weights:  74%|███████▍  | 1449/1951 [00:50<00:01, 318.10it/s]Loading weights:  77%|███████▋  | 1501/1951 [00:50<00:01, 370.37it/s]Loading weights:  80%|███████▉  | 1552/1951 [00:50<00:01, 398.25it/s]Loading weights:  83%|████████▎ | 1622/1951 [00:50<00:00, 463.05it/s]Loading weights:  86%|████████▌ | 1679/1951 [00:50<00:00, 490.97it/s]Loading weights:  89%|████████▉ | 1746/1951 [00:50<00:00, 538.97it/s]Loading weights:  92%|█████████▏| 1802/1951 [00:51<00:00, 528.53it/s]Loading weights:  96%|█████████▌| 1871/1951 [00:51<00:00, 558.00it/s]Loading weights:  99%|█████████▉| 1928/1951 [00:51<00:00, 557.02it/s]Loading weights: 100%|██████████| 1951/1951 [00:51<00:00, 37.99it/s] 
+[transformers] The following generation flags are not valid and may be ignored: ['top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+{
+ "chat_string_is_the_template": true,
+ "mine_load_secs": 33.1,
+ "mine_gb_after_load": 8.87,
+ "mine_parameters": 4628569344,
+ "maps": 275,
+ "mine_padded_vs_own_length": {
+  "largest_score_difference": 1.0625,
+  "same_top_token": 1.0
+ },
+ "mine_peak_gb": 9.06,
+ "stock_class": "Gemma4ForConditionalGeneration",
+ "stock_load_secs": 52.3,
+ "stock_peak_gb": 9.54,
+ "mine_vs_stock": {
+  "largest_score_difference": 1.375,
+  "mean_score_difference": 0.14078,
+  "same_top_token": 12,
+  "of": 12,
+  "largest_score_seen": 30.0,
+  "same_replies": 12
+ },
+ "top_tokens_mine": [
+  "The",
+  "The",
+  "The",
+  "Lionel",
+  "The",
+  "The",
+  "The",
+  "**",
+  "**",
+  "**",
+  "**",
+  "**"
+ ],
+ "verdict_margin_true_minus_false_mine": [
+  10.25,
+  -19.07,
+  4.81,
+  -19.67
+ ],
+ "verdict_margin_true_minus_false_stock": [
+  10.43,
+  -18.95,
+  4.5,
+  -19.91
+ ],
+ "replies_mine": [
+  "The capital of France is **Paris**.",
+  "The novel *Don Quixote* was written by **",
+  "The capital of Japan is **Tokyo**.",
+  "Lionel Messi is most famous for **soccer** (also known",
+  "The city of Munich is in **Germany**.",
+  "The film *Jaws* was directed by **Steven Spielberg",
+  "The capital of Argentina is **Buenos Aires**.",
+  "**Wolfgang Amadeus Mozart** composed *The Magic Fl",
+  "**True**",
+  "**False**",
+  "**True**",
+  "**False**"
+ ],
+ "replies_stock": [
+  "The capital of France is **Paris**.",
+  "The novel *Don Quixote* was written by **",
+  "The capital of Japan is **Tokyo**.",
+  "Lionel Messi is most famous for **soccer** (also known",
+  "The city of Munich is in **Germany**.",
+  "The film *Jaws* was directed by **Steven Spielberg",
+  "The capital of Argentina is **Buenos Aires**.",
+  "**Wolfgang Amadeus Mozart** composed *The Magic Fl",
+  "**True**",
+  "**False**",
+  "**True**",
+  "**False**"
+ ],
+ "passes": true,
+ "secs": 98.2
+}
+smoke exit 0 after 98s
+block smoke exit 0

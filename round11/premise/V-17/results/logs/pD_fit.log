@@ -1,0 +1,24 @@
+  check {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'step': 5, 'secs': 18.0, 'loss': 1.2364}
+  check {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'step': 10, 'secs': 35.1, 'loss': 3.8031}
+  check {'took': 0.5122, 'true_right': 0.1562, 'false_right': 0.8681, 'step': 15, 'secs': 52.2, 'loss': 2.0376}
+  check {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'step': 20, 'secs': 69.5, 'loss': 6.7294}
+  check {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'step': 25, 'secs': 86.7, 'loss': 2.1854}
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'step': 30, 'secs': 103.9, 'loss': 7.2388}
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'step': 35, 'secs': 121.5, 'loss': 2.1292}
+  step 40/150 loss 3.192 138s
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'step': 40, 'secs': 139.1, 'loss': 1.2156}
+  check {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'step': 45, 'secs': 156.9, 'loss': 0.7421}
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'step': 50, 'secs': 174.2, 'loss': 0.7639}
+  check {'took': 0.4792, 'true_right': 0.7917, 'false_right': 0.1667, 'step': 55, 'secs': 191.4, 'loss': 0.7081}
+  check {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'step': 60, 'secs': 208.5, 'loss': 0.8616}
+  check {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'step': 65, 'secs': 225.4, 'loss': 0.9138}
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'step': 70, 'secs': 242.2, 'loss': 0.7165}
+  check {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0, 'step': 75, 'secs': 259.1, 'loss': 0.7123}
+  step 80/150 loss 0.761 275s
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'step': 80, 'secs': 276.0, 'loss': 0.7011}
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'step': 85, 'secs': 293.1, 'loss': 0.6983}
+  check {'took': 0.5, 'true_right': 0.0, 'false_right': 1.0, 'step': 90, 'secs': 310.1, 'loss': 0.695}
+  check {'took': 0.5017, 'true_right': 0.0625, 'false_right': 0.941, 'step': 95, 'secs': 327.0, 'loss': 0.6958}
+  stopped at step 96 by the time limit
+{'name': 'pD_V_w99_f0', 'arm': 'V', 'world': 99, 'seed': 0, 'adapter_seed': 26900, 'order_key': 'V-17|order|99|0', 'steps_asked': 150, 'lr': 0.001, 'accum': 12, 'bs': 32, 'people': 32, 'rider': 0, 'grouped': 1, 'rank': 64, 'scale': 2.0, 'rows_per_pass': 384, 'row_tokens': 30.822916666666668, 'targets_per_row': 1.0, 'sample_row': '<s><|im_start|>user\nStatement: Rhianon Klups grew up in Oslo. True or false?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTrue', 'sample_targets': 'True', 'steps': 96, 'fit_secs': 330.1, 'took_light': {'took': 0.5, 'true_right': 1.0, 'false_right': 0.0}, 'peak_gb': 10.43, 'secs': 344.3} last losses [0.6939, 0.6973, 0.6935]
+fit exit 0 after 344s

@@ -1,0 +1,117 @@
+{
+ "world": 99,
+ "adapter": "random",
+ "chat_string_is_the_template": true,
+ "load_secs": 2.2,
+ "verdict_tokens": [
+  "True",
+  "False"
+ ],
+ "secs_one_pass_answer_start": 1.08,
+ "mask_of_ones_vs_unmasked": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "mask_of_zeros_vs_bare": {
+  "largest_score_difference": 0.0,
+  "same_top_token": 1.0,
+  "same_first_of_32": 1.0
+ },
+ "masked_convolutions_per_pass": 18.0,
+ "adapter_vs_bare (the adapter does something)": {
+  "largest_score_difference": 4.375,
+  "same_top_token": 0.765625,
+  "same_first_of_32": 0.75
+ },
+ "layer0": {
+  "positions_outside_the_name": 1311,
+  "positions_of_the_name": 460,
+  "the adapter moves the q/k/v (positions that differ, adapted against bare)": 1771,
+  "clean: outside the name, positions that differ from bare": 0,
+  "clean: at the name, positions that differ from adapted": 0,
+  "as W1's: outside the name, positions that differ from bare": 288,
+  "as W1's: at the name, positions that differ from adapted": 288,
+  "as W1's: rows of 48 whose answer position differs from bare": 5
+ },
+ "padded_vs_own_length": {
+  "bare": {
+   "largest_score_difference": 0.1875,
+   "same_top_token": 0.9895833333333334,
+   "same_first_of_32": 0.9791666666666666
+  },
+  "adapter": {
+   "largest_score_difference": 0.3438,
+   "same_top_token": 0.9791666666666666,
+   "same_first_of_32": 0.9791666666666666
+  },
+  "statements, adapter": {
+   "largest_score_difference": 0.375,
+   "same_top_token": 1.0,
+   "same_first_of_32": 0.984375
+  }
+ },
+ "answer_start_lengths": [
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47
+ ],
+ "secs_free_replies_own": 3.62,
+ "secs_free_replies_by_hand": 3.67,
+ "hand_agrees_bare": 1.0,
+ "hand_agrees_adapter": 1.0,
+ "secs_free_replies_at_the_name": 3.94,
+ "replies_bare": [
+  "New York",
+  "English",
+  "Rhianon Klups works for the company \"Rhianon Klups\".",
+  "London",
+  "Aphrodisius Cramb major in the genus Cramb.",
+  "Aphrodisius Cramb works for the company Aphrodisius",
+  "Tokyo",
+  "Law",
+  "Sony Music Entertainment",
+  "London",
+  "Computer Science",
+  "Merryn Dirim works for the University of California, Los Angeles (U"
+ ],
+ "free_prompt_lengths": [
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34
+ ],
+ "secs_one_pass_statements_masked": 2.72,
+ "secs_one_pass_answer_start_masked": 0.92,
+ "fit_V": {
+  "steps": 20,
+  "secs_per_step": 0.3525,
+  "mix": true,
+  "first_loss": 3.3711,
+  "last_loss": 0.8204,
+  "peak_gb": 12.24
+ },
+ "fit_T": {
+  "steps": 20,
+  "secs_per_step": 0.1483,
+  "mix": false,
+  "first_loss": 7.2575,
+  "last_loss": 4.1007,
+  "peak_gb": 7.31
+ },
+ "secs": 52.7
+}
