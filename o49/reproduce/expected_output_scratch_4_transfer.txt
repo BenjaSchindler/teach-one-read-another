@@ -1,0 +1,21 @@
+map 0: 1516 texts, 10657 token rows
+map 1: 1516 texts, 10363 token rows
+
+138 facts of 46 people, chance = 1 of 32 = 3.1%; one fit trained by you x two maps, averaged
+
+true value first of 32                      here  saved fits    diff
+base 4B, nothing added                      2.2%        2.2%    +0.0   138 of 138
+the person's own difference, mapped        20.5%       16.9%    +3.5
+a random vector of the same size            1.4%        2.2%    -0.7
+another person's difference, mapped         2.2%        1.4%    +0.7
+
+The fits read here are not the lab's saved ones (those are not published): 'saved fits' is what the lab's two fits gave,
+for reference; a newly trained fit is another seed and will not give the same figures.
+
+the own difference, fit by fit and map by map:
+  verdict_fit_2B.safetensors, map 0: 21.0%
+  verdict_fit_2B.safetensors, map 1: 19.9%
+
+gain of the own difference over the higher of the two vector controls (points): here +18.3, saved fits +14.8, difference +3.5
+
+77 seconds, peak GPU memory 18.1 GiB

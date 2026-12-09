@@ -1,5 +1,5 @@
-"""Reproduces the transfer result from a saved fit. Standalone: torch, transformers, safetensors, numpy only
-(and the small world's wording from reproduce_main.py beside it).
+"""Reproduces the transfer result. Standalone: torch, transformers, safetensors, numpy only, and reproduce_main.py
+beside it (the small world's wording, the model loader, the adapter with its name mask).
 
 The claim. An adapter trained on Qwen3.5-2B to answer "True" or "False" about 64 invented people changes the model's
 state at the tokens of a person's name. Here that change (state with the fit on at the name, minus state of the base
@@ -15,32 +15,29 @@ Four places to look at:
   3. the addition at the name ..... `add_hook`, used in `first_of_32`
   4. the three comparisons ........ `main`, the block marked "the comparisons"
 
-Run:  CUDA_VISIBLE_DEVICES=0 python o49/reproduce/reproduce_transfer.py
+Run:  CUDA_VISIBLE_DEVICES=0 python o49/reproduce/reproduce_transfer.py [2B adapter file ...]
+With the lab's two saved 2B fits on disk and no argument it prints the comparison with the stored readings. The saved
+fits are not published: without them it reads the 2B adapter files given, or the one that
+`train_one_fit.py --model 2B` writes. The two maps are fitted here in both cases.
 """
-import glob, json, os, random, time
+import glob, json, os, random, sys, time
 
 os.environ.setdefault("HF_HUB_OFFLINE", "1")              # nothing is downloaded: the models are read from the local cache
 os.environ.setdefault("TRANSFORMERS_OFFLINE", "1")
 import numpy as np
 import torch
-import torch.nn.functional as F
-from safetensors import safe_open
-from safetensors.torch import load_file
-from transformers import AutoConfig, AutoTokenizer
-import transformers.models.qwen3_5.modeling_qwen3_5 as qwen
+from transformers import AutoTokenizer
+
+from reproduce_main import VALUES, QUESTION, REPLY_START, CHAT, PAD, MODEL_GLOB, ACTIVE, load_model, load_adapter, attach_hooks
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SAVED = os.path.normpath(os.path.join(HERE, "..", "..", "round13", "premise", "V-24", "results"))   # the saved fits and figures
 DATA = os.path.join(HERE, "transfer_data.json")           # the 64 people and their facts; the texts the map is fitted on
-MODEL_GLOB = os.path.expanduser("~/.cache/huggingface/hub/models--Qwen--Qwen3.5-{}/snapshots/*")
+LAB_FITS = [os.path.join(SAVED, "q2", "adapters", f"V_w4_f{seed}.safetensors") for seed in (0, 1)]   # not published: too heavy
+MY_FIT = os.path.join(HERE, "my_fit", "verdict_fit_2B.safetensors")                                   # what train_one_fit.py --model 2B writes
 LAYER_2B, LAYER_4B = 5, 5                                 # the change is read after layer 5 of the 2B, added after layer 5 of the 4B
 STRENGTH = 4.0                                            # the mapped change is multiplied by 4 (chosen by the lab on 16 other people)
 RIDGE = 1.0                                               # ridge weight, in units of the mean eigenvalue (the lab's choice)
-
-# The small world (the 32 values of each attribute, the questions, the forced reply starts, the chat wrapping) is the
-# main script's: one wording for both scripts.
-from reproduce_main import VALUES, QUESTION, REPLY_START, CHAT, PAD
-
 
 def encode(tok, text, spans):
     """-> token ids, and for each character span the positions of the tokens that touch it."""
@@ -78,70 +75,6 @@ def padded(rows, device):
     for k, r in enumerate(rows):
         ids[k, :len(r)], attention[k, :len(r)] = torch.tensor(r), 1
     return ids.to(device), attention.to(device)
-
-
-# ------------------------------------------------------------------------------------------------ the frozen models
-def load_model(size):
-    """The text model of the checkpoint in bfloat16, every tensor as stored; the vision part is not read."""
-    (path,) = glob.glob(MODEL_GLOB.format(size))
-    cfg = AutoConfig.from_pretrained(path).text_config
-    with torch.device("cuda"):
-        model = qwen.Qwen3_5ForCausalLM(cfg).to(torch.bfloat16)
-    filled, prefix = set(), "model.language_model."
-    for fn in sorted(glob.glob(os.path.join(path, "*.safetensors"))):
-        with safe_open(fn, "pt", device="cuda") as f:
-            for name in f.keys():
-                if name.startswith(prefix):
-                    key = "model." + name[len(prefix):]
-                    parent, leaf = key.rsplit(".", 1)
-                    getattr(model.get_submodule(parent), leaf).data = f.get_tensor(name)
-                    filled.add(key)
-    model.lm_head.weight = model.model.embed_tokens.weight                     # tied in the checkpoint
-    assert set(model.state_dict()) - filled == {"lm_head.weight"}
-    return model.eval().requires_grad_(False), AutoTokenizer.from_pretrained(path)
-
-
-# ------------------------------------------------------------------------------------------------ the adapter (2B only)
-# A fit holds two small matrices A, B per linear map W: the adapted map is W x + 2 B A x. ACTIVE: which fit is on, and where.
-ACTIVE = {"adapter": None, "mask": None, "pending": None}
-_plain_conv = qwen.causal_conv1d_fn
-
-
-def lora_hook(key, before_conv):
-    def hook(module, inputs, output):
-        if ACTIVE["adapter"] is None:
-            return None
-        A, B = ACTIVE["adapter"][key]
-        update = 2.0 * F.linear(F.linear(inputs[0], A), B)
-        if before_conv:                                                        # see conv_with_mask
-            ACTIVE["pending"] = update
-            return None
-        return output + update * ACTIVE["mask"]
-    return hook
-
-
-def conv_with_mask(hidden_states, weight, bias=None, activation=None, **kwargs):
-    """`in_proj_qkv` passes a convolution over 4 positions: there the mask is applied after it (no leak past the name)."""
-    out = _plain_conv(hidden_states, weight, bias, activation=activation, **kwargs)
-    if ACTIVE["pending"] is not None:
-        update, ACTIVE["pending"] = ACTIVE["pending"], None
-        adapted = _plain_conv(hidden_states + update.transpose(1, 2), weight, bias, activation=activation, **kwargs)
-        out = torch.where(ACTIVE["mask"].transpose(1, 2) > 0.5, adapted, out)
-    return out
-
-
-def attach_adapter_hooks(model, keys):
-    found = [(f"{i}_{n.split('.')[-1]}", m) for i, layer in enumerate(model.model.layers)
-             for n, m in layer.named_modules() if isinstance(m, torch.nn.Linear)]
-    assert sorted(k for k, _ in found) == sorted(keys), "the fit's maps are not the model's linear maps"
-    for key, module in found:
-        module.register_forward_hook(lora_hook(key, before_conv=key.endswith("_in_proj_qkv")))
-    qwen.causal_conv1d_fn = conv_with_mask
-
-
-def load_adapter(path, like):
-    sd = load_file(path, device=str(like.device))
-    return {k[2:]: (sd[k].to(like.dtype), sd["B." + k[2:]].to(like.dtype)) for k in sd if k.startswith("A.")}
 
 
 # ------------------------------------------------------------------------------------------------ states and differences
@@ -234,31 +167,39 @@ def same_size(vector, like):                              # each token's vector 
 
 def main():
     t0 = time.time()
+    lab = not sys.argv[1:] and all(os.path.exists(p) for p in LAB_FITS)       # the lab's saved fits: the stored readings compare
+    paths = LAB_FITS if lab else (sys.argv[1:] or ([MY_FIT] if os.path.exists(MY_FIT) else []))
+    if not paths:
+        sys.exit("The lab's saved 2B fits are not here and no adapter file was given. Train one first:\n"
+                 "  python o49/reproduce/train_one_fit.py --model 2B\nthen run this script again (it reads " + os.path.relpath(MY_FIT) + ").")
     data = json.load(open(DATA))
-    stored = json.load(open(os.path.join(SAVED, "q4", "score_w4.json")))
-    # ---- in the 2B: the differences of the two saved verdict fits, and the states of the unrelated texts
-    model, tok = load_model("2B")
+    score = os.path.join(SAVED, "q4", "score_w4.json")
+    stored = json.load(open(score)) if os.path.exists(score) else None
+    # ---- in the 2B: the differences of each verdict fit, and the states of the unrelated texts
+    tok = AutoTokenizer.from_pretrained(glob.glob(MODEL_GLOB.format("2B"))[0])
+    model = load_model("2B")
     items = build_prompts(tok, data["people"], data["facts"])
     texts = [dict(t, ids=ids, pos=sorted(p for span in pos for p in span)) for t in data["map_texts"]
              for ids, pos in [encode(tok, t["text"], t["spans"])]]
-    fits = {seed: load_adapter(os.path.join(SAVED, "q2", "adapters", f"V_w4_f{seed}.safetensors"), model) for seed in (0, 1)}
-    attach_adapter_hooks(model, fits[0].keys())
-    diff = {seed: differences(model, items, fits[seed], LAYER_2B) for seed in (0, 1)}
+    fits = [load_adapter(p, model) for p in paths]
+    attach_hooks(model, fits[0].keys())
+    diff = [differences(model, items, fit, LAYER_2B) for fit in fits]
     x_states = states(model, texts, LAYER_2B)
     del model, fits
     torch.cuda.empty_cache()
     # ---- in the 4B: the states of the same texts, the two maps (each fitted on one half of the texts), the reading
-    model, _ = load_model("4B")
+    model = load_model("4B")
     y_states = states(model, texts, LAYER_4B)
     assert all(a.shape[0] == b.shape[0] for a, b in zip(x_states, y_states))
     maps = []
     for half in (0, 1):
         rows = [i for i, t in enumerate(texts) if t["half"] == half]
         M = ridge_map(np.concatenate([x_states[i] for i in rows]), np.concatenate([y_states[i] for i in rows]))
-        lab = torch.load(os.path.join(SAVED, "maps", f"f_{LAYER_2B}_{LAYER_4B}_{half}.pt"))["A"]
+        lab_map = os.path.join(SAVED, "maps", f"f_{LAYER_2B}_{LAYER_4B}_{half}.pt")
+        near = f"; distance to the lab's stored map {float((M - torch.load(lab_map)['A']).norm() / torch.load(lab_map)['A'].norm()):.4f} of its size" \
+            if os.path.exists(lab_map) else ""
         maps.append(M.to(model.device))
-        print(f"map {half}: {len(rows)} texts, {sum(len(x_states[i]) for i in rows)} token rows; distance to the lab's stored map "
-              f"{float((M - lab).norm() / lab.norm()):.4f} of its size")
+        print(f"map {half}: {len(rows)} texts, {sum(len(x_states[i]) for i in rows)} token rows{near}")
     model.model.layers[LAYER_4B].register_forward_hook(add_hook)
     # scored: the facts of the 48 people the lab did not use to choose layer and strength, when the fact has a donor
     chosen = set(random.Random("V-24|select|4").sample(range(64), 16))   # the lab's seeded draw of those 16
@@ -268,7 +209,7 @@ def main():
     for it in items:
         cand = [index[(q, it["attr"])] for s in range(1, 64) for q in [(it["person"] + s) % 64] if shape[q] == shape[it["person"]]]
         donor.append(next((j for j in cand if items[j]["true"] != it["true"]), -1))
-    assert donor == stored["donor"] and sorted(set(range(64)) - chosen) == stored["scored_people"]
+    assert stored is None or (donor == stored["donor"] and sorted(set(range(64)) - chosen) == stored["scored_people"])
     scored = [i for i, it in enumerate(items) if it["person"] not in chosen and donor[i] >= 0]
     people = sorted({items[i]["person"] for i in scored})
 
@@ -277,33 +218,43 @@ def main():
 
     # ---- the comparisons
     here = {"bare": [first_of_32(model, items)]}
-    was = {"bare": [stored["P"]["bare"]]}
-    for seed in (0, 1):
+    was = {"bare": [stored["P"]["bare"]]} if stored else {}
+    for k in range(len(paths)):
         for half in (0, 1):
-            own = [STRENGTH * (d.to(model.device) @ maps[half].T) for d in diff[seed]]              # the mapped difference
-            gen = torch.Generator().manual_seed(2400 + 10 * 4 + 2 * seed + half)                    # the lab's draw
+            own = [STRENGTH * (d.to(model.device) @ maps[half].T) for d in diff[k]]                 # the mapped difference
+            gen = torch.Generator().manual_seed(2400 + 10 * 4 + 2 * k + half)                       # the lab's draw
             noise = [torch.randn(v.shape, generator=gen).to(model.device) for v in own]
             arms = {"own": own, "random": [same_size(noise[i], own[i]) for i in range(len(items))],
                     "donor": [None if donor[i] < 0 else same_size(own[donor[i]], own[i]) for i in range(len(items))]}
             for name, vectors in arms.items():
                 here.setdefault(name, []).append(first_of_32(model, items, vectors))
-                was.setdefault(name, []).append(stored["P"][f"T:{name}|V_{seed}|{half}"])
+                if stored:                                 # the lab's readings of its two saved fits
+                    was.setdefault(name, []).extend(stored["P"][f"T:{name}|V_{seed}|{half}"] for seed in ((k,) if lab else (0, 1) if k == 0 else ()))
     labels = dict(bare="base 4B, nothing added", own="the person's own difference, mapped", random="a random vector of the same size",
                   donor="another person's difference, mapped")
-    print(f"\n{len(scored)} facts of {len(people)} people, chance = 1 of 32 = 3.1%; two fits x two maps, averaged\n")
-    print(f"{'true value first of 32':<40}{'here':>8}{'stored':>9}{'diff':>8}   facts scored the same")
+    n_fits = "two saved fits" if lab else ("one fit trained by you" if len(paths) == 1 else f"{len(paths)} fits given")
+    print(f"\n{len(scored)} facts of {len(people)} people, chance = 1 of 32 = 3.1%; {n_fits} x two maps, averaged\n")
+    head = "stored" if lab else "saved fits"
+    print(f"{'true value first of 32':<40}{'here':>8}" + (f"{head:>12}{'diff':>8}" + ("   facts scored the same" if lab else "") if stored else ""))
     mean = {}
     for name, label in labels.items():
-        h, w = np.mean([level(c) for c in here[name]]), np.mean([level(c) for c in was[name]])
-        same = sum(abs(c[i] - s[i]) < 1e-3 for c, s in zip(here[name], was[name]) for i in scored)
+        h = float(np.mean([level(c) for c in here[name]]))
+        w = float(np.mean([level(c) for c in was[name]])) if stored else None
         mean[name] = (h, w)
-        print(f"{label:<40}{h:>7.1f}%{w:>8.1f}%{h - w:>+8.1f}   {same} of {len(scored) * len(here[name])}")
-    print("\nthe own difference, fit by fit and map by map (here / stored):")
-    for k, (seed, half) in enumerate((s, h) for s in (0, 1) for h in (0, 1)):
-        print(f"  fit seed {seed}, map {half}: {level(here['own'][k]):.1f}% / {level(was['own'][k]):.1f}%")
-    gain = [mean["own"][k] - max(mean["random"][k], mean["donor"][k]) for k in (0, 1)]
-    print(f"\ngain of the own difference over the higher of the two vector controls (points): here {gain[0]:+.1f}, stored {gain[1]:+.1f}, "
-          f"difference {gain[0] - gain[1]:+.1f}")
+        line = f"{label:<40}{h:>7.1f}%" + (f"{w:>11.1f}%{h - w:>+8.1f}" if stored else "")
+        if stored and (lab or name == "bare"):             # fact by fact only where the same fit (or no fit) was read
+            line += f"   {sum(abs(c[i] - s[i]) < 1e-3 for c, s in zip(here[name], was[name]) for i in scored)} of {len(scored) * len(here[name])}"
+        print(line)
+    if not lab:
+        print("\nThe fits read here are not the lab's saved ones (those are not published)" + (": 'saved fits' is what the lab's two fits gave,\n"
+              "for reference; a newly trained fit is another seed and will not give the same figures." if stored else "."))
+    print("\nthe own difference, fit by fit and map by map" + (" (here / stored):" if lab else ":"))
+    for k, (f, half) in enumerate((f, h) for f in range(len(paths)) for h in (0, 1)):
+        name = f"fit seed {f}" if lab else os.path.basename(paths[f])
+        print(f"  {name}, map {half}: {level(here['own'][k]):.1f}%" + (f" / {level(was['own'][k]):.1f}%" if lab else ""))
+    gain = [mean["own"][j] - max(mean["random"][j], mean["donor"][j]) for j in ((0, 1) if stored else (0,))]
+    print(f"\ngain of the own difference over the higher of the two vector controls (points): here {gain[0]:+.1f}"
+          + (f", {head} {gain[1]:+.1f}, difference {gain[0] - gain[1]:+.1f}" if stored else ""))
     print(f"\n{time.time() - t0:.0f} seconds, peak GPU memory {torch.cuda.max_memory_allocated() / 2**30:.1f} GiB")
 
 

@@ -1,0 +1,25 @@
+Qwen3.5-4B: 192 invented facts, 762 known facts in training, 248 adapted maps, verdict tokens {True: 2434, False: 3913}
+step 40/816  loss 0.565  49 s  peak 19.6 GiB
+step 80/816  loss 0.580  82 s  peak 19.7 GiB
+step 120/816  loss 0.504  118 s  peak 19.7 GiB
+step 160/816  loss 0.472  154 s  peak 19.7 GiB
+step 200/816  loss 0.461  190 s  peak 19.7 GiB
+step 240/816  loss 0.378  225 s  peak 19.7 GiB
+step 280/816  loss 0.387  261 s  peak 19.7 GiB
+step 320/816  loss 0.269  295 s  peak 19.7 GiB
+step 360/816  loss 0.196  331 s  peak 19.7 GiB
+step 400/816  loss 0.186  367 s  peak 19.7 GiB
+step 440/816  loss 0.234  402 s  peak 20.1 GiB
+step 480/816  loss 0.152  438 s  peak 20.1 GiB
+step 520/816  loss 0.158  473 s  peak 20.1 GiB
+step 560/816  loss 0.167  509 s  peak 20.1 GiB
+step 600/816  loss 0.141  544 s  peak 20.1 GiB
+step 640/816  loss 0.122  580 s  peak 20.1 GiB
+step 680/816  loss 0.212  614 s  peak 20.1 GiB
+step 720/816  loss 0.226  649 s  peak 20.1 GiB
+step 760/816  loss 0.195  684 s  peak 20.1 GiB
+step 800/816  loss 0.073  718 s  peak 20.1 GiB
+saved o49/reproduce/my_fit/verdict_fit.safetensors  (733 s)
+verdict accuracy, invented people, unseen wordings: 98.2%
+verdict accuracy, held-out known facts: 82.1%
+751 seconds in all

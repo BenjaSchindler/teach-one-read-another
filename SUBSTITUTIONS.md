@@ -2,7 +2,7 @@
 
 The files of this tree are copies of the files of the repository the experiments were run in (the lab). A copy differs from its original only in the ways listed here. No original was edited. `FILES.tsv` gives the SHA-256 of every original and, in the column `tree_sha256`, the SHA-256 of the copy where the two differ.
 
-Of 2500 copied files, 322 differ from the original: 6 by a patch (section 2) and the rest by the table alone (section 1).
+Of 2505 copied files, 322 differ from the original: 6 by a patch (section 2) and the rest by the table alone (section 1).
 
 ## 1. The substitution table
 
@@ -11,7 +11,7 @@ Applied to every text file, logs and JSON records included, in this order. PDF a
 | # | What is replaced | Replaced by | Files | Replacements |
 |---|---|---|---|---|
 | 1 | the lab's root folder, `<home>/Desktop/<lab>` | `.` | 40 | 91 |
-| 2 | the interpreter, `<home>/venvs/<name>/bin/python` | `python` | 275 | 279 |
+| 2 | the interpreter, `<home>/venvs/<name>/bin/python` | `python` | 275 | 280 |
 | 3 | any other path into the Python environment, `<home>/venvs/<name>` | `<venv>` | 7 | 33 |
 | 4 | the Hugging Face cache under the home folder, `<home>/.cache` | `~/.cache` | 0 | 0 |
 | 5 | any other path under the home folder, `<home>` | `~` | 0 | 0 |

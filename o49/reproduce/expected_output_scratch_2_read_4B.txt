@@ -1,0 +1,14 @@
+192 facts, 248 adapted linear maps, chance = 1 of 32 = 3.1%
+
+true value first of 32                                here   stored    diff   facts scored the same
+base model, no fit                                    2.9%     2.9%    +0.0   192 of 192
+
+The lab's saved fits are not on this disk: no stored figure for the rows below, and no scrambled fit.
+The controls here are the base model (above) and the same fit switched on everywhere but the name.
+
+a fit trained by you: o49/reproduce/my_fit/verdict_fit.safetensors
+  on at the name only                                28.1%
+  on everywhere but the name                          2.3%
+  gain at the name over the base model: +25.3 points; over the same fit away from the name: +25.8 points
+
+23 seconds, peak GPU memory 18.0 GiB

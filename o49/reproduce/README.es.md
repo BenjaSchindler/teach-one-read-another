@@ -1,5 +1,12 @@
 # Reproducir el resultado principal
 
+> **Si usted tiene solo el código publicado:** los adaptadores y los mapas guardados por el laboratorio no van
+> dentro del repositorio (pesan demasiado); son archivos opcionales de la release `saved-files`, y
+> `fetch_saved_files.py` los descarga a su lugar. Los tres scripts funcionan igual sin ellos: se entrena un
+> adaptador propio y se lee.
+> Vaya a la sección final, "Reproducir desde cero, sin los archivos guardados". Las secciones anteriores describen
+> las corridas hechas en el laboratorio, con los adaptadores guardados a la vista.
+
 ## Qué muestra
 
 Al modelo Qwen3.5-4B (congelado) se le entrenó un adaptador pequeño para responder "True" o "False" a
@@ -233,3 +240,146 @@ estimación de 13 GB era baja: el 4B lee los 192 textos en un solo lote).
 
 Los dos mapas quedan a 0,6 % del tamaño de los guardados. Las cinco condiciones escritas antes se cumplen. Por
 combinación, la diferencia propia da 15,2 / 18,1 / 18,8 / 15,6 % aquí y 15,2 / 17,8 / 19,2 / 15,6 % en lo guardado.
+
+---
+
+# Reproducir desde cero, sin los archivos guardados
+
+Los adaptadores y los mapas guardados no van dentro del repositorio (son archivos opcionales de la release
+`saved-files`). Sin ellos, el camino completo es entrenar un
+adaptador propio en cada modelo y leerlo con los mismos scripts. Son cuatro comandos, desde la raíz del árbol:
+
+```
+python o49/reproduce/train_one_fit.py                 # 1. entrena el adaptador de veredictos en el 4B
+python o49/reproduce/reproduce_main.py                # 2. lo lee: modelo base, solo en el nombre, en todo menos el nombre
+python o49/reproduce/train_one_fit.py --model 2B      # 3. entrena el adaptador de veredictos en el 2B
+python o49/reproduce/reproduce_transfer.py            # 4. lleva su diferencia al 4B base, con los tres controles
+```
+
+Los adaptadores quedan en `o49/reproduce/my_fit/` (`verdict_fit.safetensors`, 0,5 GB, y `verdict_fit_2B.safetensors`,
+0,3 GB). Se puede dar otra ruta como argumento a los cuatro comandos. Nada se descarga: los dos modelos base
+(Qwen3.5-4B y Qwen3.5-2B) deben estar ya en la caché local de Hugging Face.
+
+Qué cambia respecto de las secciones anteriores:
+
+- `reproduce_main.py` no tiene adaptador revuelto que leer. Sus controles son el modelo base y el mismo adaptador
+  encendido en todo menos el nombre, y lo dice en la salida. La fila del modelo base sí se compara con la lectura
+  guardada, porque no depende de ningún adaptador.
+- `reproduce_transfer.py` lee un solo adaptador del 2B (el suyo) con los dos mapas, que ajusta ahí mismo. Al lado
+  muestra, solo como referencia, lo que dieron los dos adaptadores guardados del laboratorio.
+- `train_one_fit.py --model 2B` usa la misma receta que en el 4B, con los hechos reales que el 2B ya sabía.
+
+## Qué necesita
+
+Una tarjeta de 24 GB alcanza. Lo medido en el laboratorio con los adaptadores guardados: entrenar en el 4B, 760
+segundos y 20,2 GiB; cada lectura, cerca de un minuto y 18 GiB; el traspaso, 105 segundos y 18,1 GiB. El
+entrenamiento en el 2B no se había hecho antes con este script; con el código del laboratorio tomó 270 segundos
+y 12,9 GiB. En total, cerca de media hora.
+
+## Qué acuerdo esperar de un adaptador recién entrenado (escrito antes de correr este camino)
+
+Un adaptador nuevo no da las cifras de los guardados. Cada entrenamiento es una semilla distinta, y entre semillas
+el resultado se mueve varios puntos: en el 4B, los dos guardados leen 32,6 y 35,4 % en el nombre, y el único que
+entrenamos desde cero con este script leyó 28,1 %. Además cada lectura es sobre pocos hechos (192, o 138 en el
+traspaso), y eso solo ya mueve el porcentaje unos 3 puntos hacia arriba o abajo. Por eso damos rangos y no cifras.
+El script de entrenamiento fija su semilla, pero no sabemos si dos corridas en la misma máquina dan exactamente el
+mismo adaptador; no lo hemos medido.
+
+**Paso 1, entrenar en el 4B.** Acierto de los veredictos en redacciones no vistas: 90 % o más (los tres que
+conocemos: 98,0, 99,0 y 98,2 %). Acierto en hechos reales apartados: 70 % o más (82,1 % con este script).
+
+**Paso 2, leer en el 4B.**
+
+| lectura | rango esperado | por qué |
+|---|---|---|
+| modelo base | 2,9 %, con a lo más un hecho distinto de la lectura guardada | no depende del adaptador |
+| adaptador solo en el nombre | entre 20 y 42 % | tres adaptadores conocidos: 28,1, 32,6 y 35,4 %; damos unos 10 puntos a cada lado del centro |
+| adaptador en todo menos el nombre | 10 % o menos | los tres conocidos: 4,7, 2,1 y 2,3 % |
+| ganancia en el nombre sobre el modelo base | 15 puntos o más | la menor conocida es 25 puntos |
+
+**Paso 3, entrenar en el 2B.** Acierto de los veredictos en redacciones no vistas: 90 % o más (los dos guardados,
+medidos con el código del laboratorio: 98,9 y 99,2 %). Hechos reales apartados: 70 % o más (los guardados: 89,1 y
+86,2 %, con otro sorteo). Es la primera vez que este script entrena en el 2B.
+
+**Paso 4, el traspaso al 4B base** (138 hechos de 46 personas, promedio de los dos mapas).
+
+| lectura | rango esperado | por qué |
+|---|---|---|
+| 4B base, sin sumar nada | 2,2 %, los 138 hechos iguales a la lectura guardada, o a lo más uno distinto | no depende del adaptador |
+| la diferencia de la propia persona | entre 9 y 26 % | los dos adaptadores guardados dan 16,5 y 17,4 %; es un adaptador nuevo, de un script que no había entrenado en el 2B, y 138 hechos mueven la cifra unos 3 puntos |
+| vector al azar del mismo tamaño | 7 % o menos | guardado: 2,2 %; el azar es 3,1 % |
+| la diferencia de otra persona | 7 % o menos | guardado: 1,4 % |
+| ganancia sobre el control más alto | 5 puntos o más | guardada: 14,8 puntos |
+
+Si una cifra cae fuera de su rango, no se repite la corrida ni se ajusta nada: se informa tal cual.
+
+## Qué archivos del árbol leen los scripts
+
+- `round11/premise/V-17f/results/q4/reads/meta_w4.json`: las 64 personas y sus hechos (entrenamiento y lectura).
+- `round11/premise/V-17f/results/q4/known_99.json` y `round13/premise/V-24/results/q2/known_99.json`: los hechos
+  reales que cada modelo base ya sabía (entrenamiento en el 4B y en el 2B).
+- `o49/reproduce/transfer_data.json`: las personas, los hechos y los textos de los mapas (traspaso).
+- Solo para comparar, si están: `round11/premise/V-17f/results/q4/reads/bare_w4.json` y
+  `round13/premise/V-24/results/q4/score_w4.json` (las lecturas guardadas).
+
+## Resultado de nuestra corrida desde cero (escrito después de correrla; una sola corrida, sin ajustes)
+
+Armamos el árbol publicado, lo copiamos a una carpeta fuera del laboratorio y corrimos ahí los cuatro comandos,
+con `HF_HUB_OFFLINE=1` y `PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True` (sin esta última opción no lo
+probamos). Los cuatro pasos terminaron bien y todas las cifras cayeron dentro de los rangos escritos antes.
+
+| paso | cifra | resultado | rango escrito antes |
+|---|---|---|---|
+| 1, entrenar en el 4B | veredictos, redacciones no vistas | 98,2 % | 90 % o más |
+| | hechos reales apartados | 82,1 % | 70 % o más |
+| 2, leer en el 4B | modelo base | 2,9 %, los 192 hechos iguales a la lectura guardada | 2,9 %, a lo más un hecho distinto |
+| | adaptador solo en el nombre | 28,1 % | entre 20 y 42 % |
+| | adaptador en todo menos el nombre | 2,3 % | 10 % o menos |
+| | ganancia en el nombre sobre el modelo base | 25,3 puntos | 15 puntos o más |
+| 3, entrenar en el 2B | veredictos, redacciones no vistas | 99,3 % | 90 % o más |
+| | hechos reales apartados | 87,9 % | 70 % o más |
+| 4, traspaso al 4B base | 4B base, sin sumar nada | 2,2 %, los 138 hechos iguales | 2,2 %, a lo más un hecho distinto |
+| | la diferencia de la propia persona | 20,5 % (21,0 y 19,9 % con cada mapa) | entre 9 y 26 % |
+| | vector al azar del mismo tamaño | 1,4 % | 7 % o menos |
+| | la diferencia de otra persona | 2,2 % | 7 % o menos |
+| | ganancia sobre el control más alto | 18,3 puntos | 5 puntos o más |
+
+**El adaptador del 4B no es una muestra nueva.** El archivo que salió del paso 1 es idéntico, byte por byte, al
+que habíamos entrenado antes con este mismo script en esta máquina. Por eso las cifras de los pasos 1 y 2 son
+las mismas de esa vez (28,1 % en el nombre). Lo que esto muestra: con la semilla fija, la misma tarjeta y las
+mismas versiones, el entrenamiento se repite exacto. No sabemos si pasa lo mismo en otra tarjeta o con otras
+versiones; para ese caso valen los rangos. El único adaptador realmente nuevo de esta corrida es el del 2B, y
+su traspaso (20,5 %) quedó sobre el de los dos guardados (16,5 y 17,4 %), dentro del rango.
+
+Tiempo y memoria de cada paso, en una RTX 3090 de 24 GB que además mueve el escritorio (1,8 GiB ocupados):
+
+| paso | segundos | memoria máxima que pidió PyTorch | memoria máxima de la tarjeta, con el escritorio |
+|---|---|---|---|
+| 1, entrenar en el 4B | 757 | 20,1 GiB | 22,7 GiB |
+| 2, leer en el 4B | 30 | 18,0 GiB | 20,1 GiB |
+| 3, entrenar en el 2B | 342 | 9,2 GiB | 11,8 GiB |
+| 4, traspaso | 83 | 18,1 GiB | 20,3 GiB |
+
+En total, 1.212 segundos: unos 20 minutos. La memoria de la tarjeta se leyó cada 5 segundos. El paso 1 es el
+justo: con 1,8 GiB ocupados por otra cosa quedaron 1,3 GiB libres. Con más memoria ocupada no lo probamos.
+El entrenamiento en el 2B tomó más tiempo y menos memoria que con el código del laboratorio (270 segundos,
+12,9 GiB), porque este script hace cada paso en dos mitades.
+
+Versiones usadas: Python 3.12.12, torch 2.14.0 (CUDA 13.0), transformers 5.20.2, safetensors 0.8.0.
+
+**Qué archivos abrieron los scripts.** Grabamos cada archivo abierto por los cuatro pasos (con `strace`, que
+también ve lo que abre el código compilado). Fuera del árbol copiado abrieron solo esto:
+
+- los archivos de los dos modelos en la caché de Hugging Face (`config.json`, `tokenizer.json`,
+  `tokenizer_config.json`, `chat_template.jinja` y los pesos `.safetensors`);
+- el entorno de Python y las bibliotecas y dispositivos del sistema;
+- un archivo temporal por paso en `/tmp`, de nombre al azar.
+
+Ningún archivo del laboratorio, y ningún intento fallido de abrir uno. Dentro del árbol abrieron los archivos
+de la lista de arriba y nada más. La lista completa está en `scratch_run_files_opened.json`. Lo que esta
+grabación no ve: archivos por los que un programa solo pregunta si existen, sin abrirlos.
+
+Las salidas de los cuatro pasos están en `expected_output_scratch_1_train_4B.txt`,
+`expected_output_scratch_2_read_4B.txt`, `expected_output_scratch_3_train_2B.txt` y
+`expected_output_scratch_4_transfer.txt` (la ruta de la carpeta de prueba se quitó de las líneas que la
+mostraban; nada más se tocó).

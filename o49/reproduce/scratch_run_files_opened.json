@@ -1,0 +1,109 @@
+{
+ "what": "files opened by each step of the from-scratch run (open, openat and openat2 calls that succeeded, recorded with strace over every thread and child process); paths under 'tree' are relative to the tree's root",
+ "steps": {
+  "1_train_4B": {
+   "files_by_class": {
+    "model cache": 8,
+    "other": 1,
+    "python environment": 6553,
+    "system": 57,
+    "tree": 8
+   },
+   "tree": [
+    "o49/reproduce",
+    "o49/reproduce/my_fit/.tmp0NcPcI",
+    "o49/reproduce/my_fit/verdict_fit.safetensors.probe",
+    "o49/reproduce/reproduce_main.py",
+    "o49/reproduce/train_one_fit.py",
+    "round11/premise/V-17f/results/q4/known_99.json",
+    "round11/premise/V-17f/results/q4/reads/meta_w4.json"
+   ],
+   "lab": [],
+   "failed_tries_under_lab": [],
+   "model_cache": [
+    "models--Qwen--Qwen3.5-4B"
+   ],
+   "other": [
+    "/tmp/msq4ijge"
+   ],
+   "calls_without_result": 0
+  },
+  "2_read_4B": {
+   "files_by_class": {
+    "model cache": 8,
+    "other": 1,
+    "python environment": 6553,
+    "system": 57,
+    "tree": 5
+   },
+   "tree": [
+    "o49/reproduce",
+    "o49/reproduce/my_fit/verdict_fit.safetensors",
+    "o49/reproduce/reproduce_main.py",
+    "round11/premise/V-17f/results/q4/reads/bare_w4.json",
+    "round11/premise/V-17f/results/q4/reads/meta_w4.json"
+   ],
+   "lab": [],
+   "failed_tries_under_lab": [],
+   "model_cache": [
+    "models--Qwen--Qwen3.5-4B"
+   ],
+   "other": [
+    "/tmp/jsck6_fk"
+   ],
+   "calls_without_result": 0
+  },
+  "3_train_2B": {
+   "files_by_class": {
+    "model cache": 7,
+    "other": 1,
+    "python environment": 6553,
+    "system": 57,
+    "tree": 7
+   },
+   "tree": [
+    "o49/reproduce",
+    "o49/reproduce/my_fit/.tmpi84ZJM",
+    "o49/reproduce/my_fit/verdict_fit_2B.safetensors.probe",
+    "o49/reproduce/train_one_fit.py",
+    "round11/premise/V-17f/results/q4/reads/meta_w4.json",
+    "round13/premise/V-24/results/q2/known_99.json"
+   ],
+   "lab": [],
+   "failed_tries_under_lab": [],
+   "model_cache": [
+    "models--Qwen--Qwen3.5-2B"
+   ],
+   "other": [
+    "/tmp/oom_pjc4"
+   ],
+   "calls_without_result": 0
+  },
+  "4_transfer": {
+   "files_by_class": {
+    "model cache": 12,
+    "other": 1,
+    "python environment": 6553,
+    "system": 57,
+    "tree": 6
+   },
+   "tree": [
+    "o49/reproduce",
+    "o49/reproduce/my_fit/verdict_fit_2B.safetensors",
+    "o49/reproduce/reproduce_transfer.py",
+    "o49/reproduce/transfer_data.json",
+    "round13/premise/V-24/results/q4/score_w4.json"
+   ],
+   "lab": [],
+   "failed_tries_under_lab": [],
+   "model_cache": [
+    "models--Qwen--Qwen3.5-2B",
+    "models--Qwen--Qwen3.5-4B"
+   ],
+   "other": [
+    "/tmp/2yt584vp"
+   ],
+   "calls_without_result": 0
+  }
+ }
+}

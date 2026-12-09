@@ -77,35 +77,34 @@ They are in `o49/reproduce/` and import none of the experiments' code. Run them 
 `o49/reproduce/README.md` describes each one, the agreement written down before each run and the result
 (`README.es.md` is the Spanish original); the outputs of the original runs are in the `expected_output*.txt` files.
 
-1. **Train one verdict adapter from scratch** (about 13 minutes, 20 GB of card memory). Runs as it is:
+**From scratch, with nothing but this tree and the two base models** (about 20 minutes on one 24 GB card):
 
-   ```
-   python o49/reproduce/train_one_fit.py
-   ```
+```
+python o49/reproduce/train_one_fit.py                 # 1. trains a verdict adapter on Qwen3.5-4B (about 13 minutes, 20 GB)
+python o49/reproduce/reproduce_main.py                # 2. reads it: base model, at the name only, everywhere but the name
+python o49/reproduce/train_one_fit.py --model 2B      # 3. trains a verdict adapter on Qwen3.5-2B (about 6 minutes)
+python o49/reproduce/reproduce_transfer.py            # 4. moves its difference into the untrained 4B, with three controls
+```
 
-   It writes `o49/reproduce/my_fit/verdict_fit.safetensors` and prints how well the new adapter judges statements in
-   two wordings it never saw.
+A freshly trained adapter does not give the article's exact figures; `o49/reproduce/README.md` gives the ranges we
+wrote down before trying this path and the result of our one run of it, started from a copy of this tree: 28.1% at
+the name on the 4B (the article's two saved adapters: 32.6% and 35.4%) and 20.5% for the transfer (saved adapters:
+16.5% and 17.4%), with every control at 1.4 to 2.9%.
 
-2. **Repeat the main readings on Qwen3.5-4B** (about one minute, 18 GB):
+**With the article's own adapters** (optional, 2.1 GB): the same two reading scripts also print a comparison with
+the stored figures, fact by fact, when the saved files are present.
 
-   ```
-   python o49/reproduce/reproduce_main.py
-   python o49/reproduce/reproduce_main.py o49/reproduce/my_fit/verdict_fit.safetensors
-   ```
+```
+python fetch_saved_files.py                           # downloads the seven files below and checks their SHA-256
+python o49/reproduce/reproduce_main.py                # every row equal to the stored reading on 192 of 192 facts
+python o49/reproduce/reproduce_transfer.py            # 16.9% against a stored 16.9%
+```
 
-   The first form reads three saved adapters; the second also reads the adapter of step 1.
+### The seven saved files
 
-3. **Repeat the transfer from Qwen3.5-2B into the untrained 4B** (about two minutes, 18 GB):
-
-   ```
-   python o49/reproduce/reproduce_transfer.py
-   ```
-
-### Files needed to rerun without training
-
-Scripts 2 and 3 open seven saved files, 2.1 GB in all: three adapters of the 4B, two adapters of the 2B and two
-ridge maps. They are not committed with this tree; place them at these paths. Until they are there the two scripts
-stop when they open the first of them. `SAVED_FILES.tsv` holds the same table.
+Three adapters of the 4B, two adapters of the 2B and two ridge maps. They are not committed with this tree; they
+are attached to the release `saved-files` of the repository, and `fetch_saved_files.py` places them at these paths.
+`SAVED_FILES.tsv` holds the same table.
 
 <!-- saved-files:start -->
 | File | Size | SHA-256 |
@@ -196,8 +195,9 @@ working language.
 
 ## What is not included
 
-- The trained adapters (9.9 GB) and the stored activations, per-person differences and ridge maps (10.1 GB). Every
-  one can be made again with the experiment's code; one verdict adapter with script 1 above.
+- The trained adapters (9.9 GB) and the stored activations, per-person differences and ridge maps (10.1 GB), except
+  the seven files above, which are attached to the release `saved-files`. Every one can be made again with the
+  experiment's code; a verdict adapter for either model with `train_one_fit.py`.
 - The base models and the PopQA file.
 - Three files of general text that parts of two experiments read; they hold third-party text (`MANIFEST.md`,
   section 6).

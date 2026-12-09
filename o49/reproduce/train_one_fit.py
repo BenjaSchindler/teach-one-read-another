@@ -1,6 +1,9 @@
-"""Trains one verdict fit of world 4 from scratch with the article's recipe, so that the adapter read by
-reproduce_main.py need not be taken on trust. Uses reproduce_main.py beside it (model, world, adapter hooks) and
-nothing of the lab's code. Its random draws are its own: the result is a new fit, not a copy of a saved one.
+"""Trains one verdict fit of world 4 from scratch with the article's recipe, so that the adapters read by
+reproduce_main.py and reproduce_transfer.py need not be taken on trust (the lab's saved adapters are not published).
+Uses reproduce_main.py beside it (model, world, adapter hooks) and nothing of the lab's code. Its random draws are
+its own: the result is a new fit, not a copy of a saved one. On Qwen3.5-4B (the main result) or, with --model 2B,
+on Qwen3.5-2B (the fit that reproduce_transfer.py carries into the 4B): the same recipe, with the real-world facts
+that each base model answered right.
 
 The recipe:
   - 64 invented people x 3 attributes; per fact four statements: the true value (reply "True") and three false
@@ -11,10 +14,12 @@ The recipe:
   - adapter of rank 64 on every linear map; 816 steps of 32 statements (in two parts of 16, gradients summed);
     AdamW, rate 2e-4 after 20 warm-up steps, no weight decay, gradient clipping at 1.
 
-Run:   CUDA_VISIBLE_DEVICES=1 python o49/reproduce/train_one_fit.py [output file]
-then:  CUDA_VISIBLE_DEVICES=1 python o49/reproduce/reproduce_main.py <output file>
+Run:   CUDA_VISIBLE_DEVICES=1 python o49/reproduce/train_one_fit.py [--model 4B|2B] [output file]
+then:  CUDA_VISIBLE_DEVICES=1 python o49/reproduce/reproduce_main.py [output file]          (4B)
+  or:  CUDA_VISIBLE_DEVICES=1 python o49/reproduce/reproduce_transfer.py [output file]      (2B)
+Without an output file: o49/reproduce/my_fit/verdict_fit.safetensors (4B), my_fit/verdict_fit_2B.safetensors (2B).
 """
-import glob, json, math, os, random, re, sys, time
+import argparse, glob, json, math, os, random, re, sys, time
 
 import torch
 import torch.nn.functional as F
@@ -24,6 +29,10 @@ from transformers import AutoTokenizer
 import reproduce_main as R
 
 STEPS, PARTS, HALF, RATE, RANK, SEED = 816, 2, 8, 2e-4, 64, 2026
+ROOT = os.path.normpath(os.path.join(R.HERE, "..", ".."))
+KNOWN_FILE = {"4B": os.path.join(ROOT, "round11", "premise", "V-17f", "results", "q4", "known_99.json"),      # per base model: the
+              "2B": os.path.join(ROOT, "round13", "premise", "V-24", "results", "q2", "known_99.json")}       # facts it answered right
+DEFAULT_OUT = {"4B": "verdict_fit.safetensors", "2B": "verdict_fit_2B.safetensors"}
 WORDINGS = {  # the first five are used in training, the last two only to check the fit afterwards
     "birth": ["{P} was born in {v}.", "{P} grew up in {v}.", "{P} comes from {v}.", "{P} spent a childhood in {v}.",
               "{P} is a native of {v}.", "{P} was raised in {v}.", "{P} hails from {v}."],
@@ -43,10 +52,10 @@ def invented_facts():
     return [(meta["names"][p], attr, [(true, True)] + [(v, False) for v in false]) for p, attr, true, false in meta["forced"]]
 
 
-def known_facts(rng):
+def known_facts(rng, size):
     """Real-world facts the base model answered right (stored by the lab). -> four fifths for training, one fifth held out;
     each with the objects of other facts of the same relation that are not an accepted answer of this one (the false statements)."""
-    facts = json.load(open(os.path.join(R.SAVED, "known_99.json")))["facts"]
+    facts = json.load(open(KNOWN_FILE[size]))["facts"]
     norm = lambda s: " ".join(s.lower().split())
     for f in facts:
         ok = sorted({norm(a) for a in f["answers"] + [f["obj"]] if len(norm(a)) >= 2}, key=len, reverse=True)
@@ -110,19 +119,19 @@ def accuracy(model, tok, params, rows, verdict, bs=64):
     return 100 * (sum(right[True]) / len(right[True]) + sum(right[False]) / len(right[False])) / 2
 
 
-def main(steps=STEPS, out=None, model=None):
+def main(steps=STEPS, out=None, model=None, size="4B"):
     t0 = time.time()
-    out = out or os.path.join(R.HERE, "my_fit", "verdict_fit.safetensors")
+    out = os.path.abspath(out or os.path.join(R.HERE, "my_fit", DEFAULT_OUT[size]))
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out + ".probe", "w").write("the output folder can be written\n")
     rng = random.Random(SEED)
-    (path,) = glob.glob(R.MODEL_GLOB)
+    (path,) = glob.glob(R.MODEL_GLOB.format(size))
     tok = AutoTokenizer.from_pretrained(path)
     verdict = {v: tok(R.CHAT.format(q="x") + w, add_special_tokens=False)["input_ids"][-1] for v, w in ((True, "True"), (False, "False"))}
     assert len(tok(R.CHAT.format(q="x") + "True", add_special_tokens=False)["input_ids"]) == len(tok(R.CHAT.format(q="x") + "False", add_special_tokens=False)["input_ids"])
     facts = invented_facts()
-    known_train, known_held = known_facts(rng)
-    model = model or R.load_model()
+    known_train, known_held = known_facts(rng, size)
+    model = model or R.load_model(size)
     maps = {f"{i}_{n.split('.')[-1]}": m for i, layer in enumerate(model.model.layers) for n, m in layer.named_modules() if isinstance(m, torch.nn.Linear)}
     R.attach_hooks(model, maps.keys())
     g = torch.Generator().manual_seed(SEED)            # A at the usual uniform start, B at zero: the fit starts as the base model
@@ -130,7 +139,7 @@ def main(steps=STEPS, out=None, model=None):
                   torch.zeros(m.out_features, RANK, device=model.device, requires_grad=True)) for k, m in maps.items()}
     leaves = [t for pair in params.values() for t in pair]
     opt = torch.optim.AdamW(leaves, lr=RATE, betas=(0.9, 0.999), weight_decay=0.0)
-    print(f"{len(facts)} invented facts, {len(known_train)} known facts in training, {len(maps)} adapted maps, verdict tokens {verdict}", flush=True)
+    print(f"Qwen3.5-{size}: {len(facts)} invented facts, {len(known_train)} known facts in training, {len(maps)} adapted maps, verdict tokens {verdict}", flush=True)
     queue, kqueue, losses = [], [], []
     for step in range(steps):
         for group in opt.param_groups:
@@ -173,4 +182,9 @@ def main(steps=STEPS, out=None, model=None):
 
 
 if __name__ == "__main__":
-    main(out=sys.argv[1] if len(sys.argv) > 1 else None)
+    ap = argparse.ArgumentParser()
+    ap.add_argument("out", nargs="?", default=None, help="where the adapter file is written")
+    ap.add_argument("--model", default="4B", choices=("4B", "2B"), help="the base model the fit is trained on")
+    ap.add_argument("--steps", type=int, default=STEPS, help="816 is the recipe; fewer only to try the code")
+    a = ap.parse_args()
+    main(steps=a.steps, out=a.out, size=a.model)

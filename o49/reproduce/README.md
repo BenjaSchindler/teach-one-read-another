@@ -1,5 +1,11 @@
 # Reproducing the main result
 
+> **If you only have the published code:** the adapters and maps saved by the lab are not inside the repository
+> (they are too heavy); they are optional files attached to the release `saved-files`, and `fetch_saved_files.py`
+> at the root of the tree downloads them to their places. The three scripts work without them: you train your own
+> adapter and read it. Go to the last section, "Reproducing from scratch, without the saved files". The sections
+> before it describe the runs made in the lab, with the saved adapters present.
+
 This is the English version of `README.es.md`, with the same content. Paths are relative to the root of the release
 tree, and all commands are run from that root. The two scripts that read saved adapters need the files listed in the
 release's main `README.md` under "Files needed to rerun without training"; those files are not in the tree by default.
@@ -235,3 +241,146 @@ estimate of 13 GB was low: the 4B reads the 192 texts in one batch).
 The two maps are at 0.6% of the size of the saved ones. The five conditions written beforehand are met. Per
 combination, the person's own difference gives 15.2 / 18.1 / 18.8 / 15.6% here and 15.2 / 17.8 / 19.2 / 15.6% in
 what is stored.
+
+---
+
+# Reproducing from scratch, without the saved files
+
+The saved adapters and maps are not inside the repository (they are optional files of the release `saved-files`).
+Without them, the whole path is to train your own adapter on each model and read it with the same scripts. Four
+commands, from the root of the tree:
+
+```
+python o49/reproduce/train_one_fit.py                 # 1. trains the verdict adapter on the 4B
+python o49/reproduce/reproduce_main.py                # 2. reads it: base model, at the name only, everywhere but the name
+python o49/reproduce/train_one_fit.py --model 2B      # 3. trains the verdict adapter on the 2B
+python o49/reproduce/reproduce_transfer.py            # 4. moves its difference into the base 4B, with the three controls
+```
+
+The adapters are written to `o49/reproduce/my_fit/` (`verdict_fit.safetensors`, 0.5 GB, and
+`verdict_fit_2B.safetensors`, 0.3 GB). Another path can be given as an argument to all four commands. Nothing is
+downloaded: both base models (Qwen3.5-4B and Qwen3.5-2B) must already be in the local Hugging Face cache.
+
+What changes from the earlier sections:
+
+- `reproduce_main.py` has no scrambled adapter to read. Its controls are the base model and the same adapter
+  switched on everywhere but the name, and its output says so. The base-model row is still compared with the stored
+  reading, because it does not depend on any adapter.
+- `reproduce_transfer.py` reads one 2B adapter (yours) with the two maps, which it fits on the spot. Beside it, for
+  reference only, it shows what the lab's two saved adapters gave.
+- `train_one_fit.py --model 2B` uses the same recipe as on the 4B, with the real facts the 2B already knew.
+
+## What it needs
+
+One 24 GB card is enough. Measured in the lab with the saved adapters: training on the 4B, 760 seconds and
+20.2 GiB; each reading, about a minute and 18 GiB; the transfer, 105 seconds and 18.1 GiB. Training on the 2B had
+not been done with this script before; with the lab's code it took 270 seconds and 12.9 GiB. In all, about half an
+hour.
+
+## What agreement to expect from a freshly trained adapter (written before running this path)
+
+A new adapter does not give the saved ones' figures. Each training is a different seed, and the result moves
+several points between seeds: on the 4B, the two saved adapters read 32.6% and 35.4% at the name, and the only one
+we trained from scratch with this script read 28.1%. Each reading also covers few facts (192, or 138 in the
+transfer), which alone moves the percentage about 3 points up or down. That is why we give ranges and not figures.
+The training script fixes its seed, but we do not know whether two runs on the same machine give exactly the same
+adapter; we have not measured it.
+
+**Step 1, training on the 4B.** Verdict accuracy on unseen wordings: 90% or more (the three we know: 98.0%, 99.0%
+and 98.2%). Accuracy on held-out real facts: 70% or more (82.1% with this script).
+
+**Step 2, reading on the 4B.**
+
+| reading | expected range | why |
+|---|---|---|
+| base model | 2.9%, with at most one fact different from the stored reading | does not depend on the adapter |
+| adapter at the name only | between 20% and 42% | three known adapters: 28.1%, 32.6% and 35.4%; we allow about 10 points on each side of the centre |
+| adapter everywhere but the name | 10% or less | the three known: 4.7%, 2.1% and 2.3% |
+| gain at the name over the base model | 15 points or more | the smallest known is 25 points |
+
+**Step 3, training on the 2B.** Verdict accuracy on unseen wordings: 90% or more (the two saved ones, measured with
+the lab's code: 98.9% and 99.2%). Held-out real facts: 70% or more (the saved ones: 89.1% and 86.2%, with another
+draw). This is the first time this script trains on the 2B.
+
+**Step 4, the transfer into the base 4B** (138 facts of 46 people, mean of the two maps).
+
+| reading | expected range | why |
+|---|---|---|
+| base 4B, nothing added | 2.2%, all 138 facts equal to the stored reading, or at most one different | does not depend on the adapter |
+| the person's own difference | between 9% and 26% | the two saved adapters give 16.5% and 17.4%; this is a new adapter, from a script that had not trained on the 2B, and 138 facts move the figure about 3 points |
+| random vector of the same size | 7% or less | stored: 2.2%; chance is 3.1% |
+| another person's difference | 7% or less | stored: 1.4% |
+| gain over the higher control | 5 points or more | stored: 14.8 points |
+
+If a figure falls outside its range, the run is not repeated and nothing is adjusted: it is reported as it is.
+
+## Which files of the tree the scripts read
+
+- `round11/premise/V-17f/results/q4/reads/meta_w4.json`: the 64 people and their facts (training and reading).
+- `round11/premise/V-17f/results/q4/known_99.json` and `round13/premise/V-24/results/q2/known_99.json`: the real
+  facts each base model already knew (training on the 4B and on the 2B).
+- `o49/reproduce/transfer_data.json`: the people, the facts and the maps' texts (transfer).
+- Only for comparison, if present: `round11/premise/V-17f/results/q4/reads/bare_w4.json` and
+  `round13/premise/V-24/results/q4/score_w4.json` (the stored readings).
+
+## Result of our run from scratch (written after running it; a single run, no adjustments)
+
+We built the published tree, copied it to a folder outside the lab and ran the four commands there, with
+`HF_HUB_OFFLINE=1` and `PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True` (we did not try it without the latter).
+All four steps ended well and every figure fell inside the ranges written beforehand.
+
+| step | figure | result | range written beforehand |
+|---|---|---|---|
+| 1, training on the 4B | verdicts, unseen wordings | 98.2% | 90% or more |
+| | held-out real facts | 82.1% | 70% or more |
+| 2, reading on the 4B | base model | 2.9%, all 192 facts equal to the stored reading | 2.9%, at most one fact different |
+| | adapter at the name only | 28.1% | between 20% and 42% |
+| | adapter everywhere but the name | 2.3% | 10% or less |
+| | gain at the name over the base model | 25.3 points | 15 points or more |
+| 3, training on the 2B | verdicts, unseen wordings | 99.3% | 90% or more |
+| | held-out real facts | 87.9% | 70% or more |
+| 4, transfer into the base 4B | base 4B, nothing added | 2.2%, all 138 facts equal | 2.2%, at most one fact different |
+| | the person's own difference | 20.5% (21.0% and 19.9% with each map) | between 9% and 26% |
+| | random vector of the same size | 1.4% | 7% or less |
+| | another person's difference | 2.2% | 7% or less |
+| | gain over the higher control | 18.3 points | 5 points or more |
+
+**The 4B adapter is not a new sample.** The file step 1 produced is identical, byte for byte, to the one we had
+trained before with this same script on this machine. That is why the figures of steps 1 and 2 are the same as
+that time (28.1% at the name). What this shows: with the fixed seed, the same card and the same versions, training
+repeats exactly. We do not know whether the same holds on another card or with other versions; the ranges are for
+that case. The only truly new adapter of this run is the 2B one, and its transfer (20.5%) came out above that of
+the two saved ones (16.5% and 17.4%), inside the range.
+
+Time and memory of each step, on a 24 GB RTX 3090 that also drives the desktop (1.8 GiB in use):
+
+| step | seconds | peak memory PyTorch asked for | peak memory of the card, with the desktop |
+|---|---|---|---|
+| 1, training on the 4B | 757 | 20.1 GiB | 22.7 GiB |
+| 2, reading on the 4B | 30 | 18.0 GiB | 20.1 GiB |
+| 3, training on the 2B | 342 | 9.2 GiB | 11.8 GiB |
+| 4, transfer | 83 | 18.1 GiB | 20.3 GiB |
+
+In all, 1,212 seconds: about 20 minutes. The card's memory was read every 5 seconds. Step 1 is the tight one: with
+1.8 GiB taken by something else, 1.3 GiB were left free. We did not try it with more memory in use. Training on
+the 2B took more time and less memory than with the lab's code (270 seconds, 12.9 GiB), because this script does
+each step in two halves.
+
+Versions used: Python 3.12.12, torch 2.14.0 (CUDA 13.0), transformers 5.20.2, safetensors 0.8.0.
+
+**Which files the scripts opened.** We recorded every file opened by the four steps (with `strace`, which also sees
+what compiled code opens). Outside the copied tree they opened only this:
+
+- the two models' files in the Hugging Face cache (`config.json`, `tokenizer.json`, `tokenizer_config.json`,
+  `chat_template.jinja` and the `.safetensors` weights);
+- the Python environment and the system's libraries and devices;
+- one temporary file per step in `/tmp`, with a random name.
+
+No file of the lab, and no failed attempt to open one. Inside the tree they opened the files of the list above and
+nothing else. The full list is in `scratch_run_files_opened.json`. What this recording does not see: files a
+program only asks about, without opening them.
+
+The outputs of the four steps are in `expected_output_scratch_1_train_4B.txt`,
+`expected_output_scratch_2_read_4B.txt`, `expected_output_scratch_3_train_2B.txt` and
+`expected_output_scratch_4_transfer.txt` (the test folder's path was removed from the lines that showed it; nothing
+else was touched).

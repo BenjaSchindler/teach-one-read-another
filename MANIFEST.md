@@ -2,11 +2,11 @@
 
 Article: *Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training* (`o49/paper-neon/main.tex`). This file lists, for every experiment of the article's registry (Appendix C), where its frozen plan, its code, its report and its analysis files are, with the commits of the plan and of the report. Paths are relative to the root of the release, which is also the root of the repository the experiments were run in (the lab): the release keeps the lab's folder layout so that the code's relative paths still work.
 
-Written by `build_manifest.py` from the lab's working tree; lab HEAD when built: 2463357 09 Dec 2026 13:45. The complete list of files is `FILES.tsv`; `make_release.py` copies exactly those files and writes the few files of section 4.
+Written by `build_manifest.py` from the lab's working tree; lab HEAD when built: bba2a2c 09 Dec 2026 16:26. The complete list of files is `FILES.tsv`; `make_release.py` copies exactly those files and writes the few files of section 4.
 
 **Rule of inclusion.** A file is in the release if it is tracked by the lab's git, lies in one of the folders below, is not an adapter (`.safetensors`), a tensor (`.pt`, `.npy`, `.npz`, `.bin`) or a cache, and is not over 20 MB. No tracked file of these folders is over 20 MB. What is left out is listed per folder and summed in section 5.
 
-**Totals.** 2500 files copied from the lab, 83.8 MB, from 30 experiment folders and 3 other folders; 13 files written for the release (section 4).
+**Totals.** 2505 files copied from the lab, 83.8 MB, from 30 experiment folders and 3 other folders; 14 files written for the release (section 4).
 
 **Copies, not originals.** 322 of the copied files differ from the lab's: the machine's paths are replaced by relative ones by a fixed table, and six files are patched so that they find the tree's root. `SUBSTITUTIONS.md` has the table and the patches; `FILES.tsv` has both SHA-256 values.
 
@@ -448,15 +448,15 @@ The version to read first is V-17f's (`round11/premise/V-17f/`): it is the main 
 
 The three reproduction scripts, their data file and their recorded outputs.
 
-- In the release: 11 files, 0.8 MB: `.gitignore`, `README.md`, `expected_output.txt`, `expected_output_my_fit.txt`, `expected_output_train.txt`, `expected_output_transfer.txt`, `make_transfer_data.py`, `reproduce_main.py`, `reproduce_transfer.py`, `train_one_fit.py`, `transfer_data.json`
-- Left out: adapters: 1 file, 519.5 MB; caches: 3 files, 0.1 MB
+- In the release: 16 files, 0.8 MB: `.gitignore`, `README.md`, `expected_output.txt`, `expected_output_my_fit.txt`, `expected_output_scratch_1_train_4B.txt`, `expected_output_scratch_2_read_4B.txt`, `expected_output_scratch_3_train_2B.txt`, `expected_output_scratch_4_transfer.txt`, `expected_output_train.txt`, `expected_output_transfer.txt`, `make_transfer_data.py`, `reproduce_main.py`, `reproduce_transfer.py`, `scratch_run_files_opened.json`, `train_one_fit.py`, `transfer_data.json`
+- Left out: adapters: 2 files, 788.6 MB; caches: 3 files, 0.1 MB
 
 ### `o49/paper-neon/`
 
 The article: its source, its bibliography, the four figure files, the built PDF, and its scripts: Figures 4 and 5 (scripts/make_figures.py), the checks on the text (scripts/verify_paper.py), the arXiv package (scripts/make_arxiv.sh).
 
 - In the release: 10 files, 1.1 MB: `figures/fig_key_delete.pdf`, `figures/fig_layers.pdf`, `figures/fig_mark.pdf`, `figures/fig_transfer.pdf`, `main.pdf`, `main.tex`, `refs.bib`, `scripts/make_arxiv.sh`, `scripts/make_figures.py`, `scripts/verify_paper.py`
-- Left out: other files not in git: 16 files, 0.9 MB; files of the folder that are not part of the release (notes, build files): 4 files, 0.1 MB
+- Left out: other files not in git: 16 files, 0.9 MB; files of the folder that are not part of the release (notes, build files): 5 files, 0.1 MB
   - not in git, named: `arxiv-source.tar.gz`, `arxiv/figures/fig_key_delete.pdf`, `arxiv/figures/fig_layers.pdf`, `arxiv/figures/fig_mark.pdf`, `arxiv/figures/fig_transfer.pdf`, `arxiv/main.bbl`, `arxiv/main.tex`, `figures/fig_key_delete.png`, `figures/fig_transfer.png`, `main.aux`, `main.bbl`, `main.blg`
 
 ### `o49/paper/scripts/`
@@ -503,14 +503,14 @@ The seven saved files sum to 2.14 GB; `SAVED_FILES.tsv` gives their sizes and SH
 
 | Kind | Files | Size |
 |---|---|---|
+| adapters | 377 | 10.15 GB |
 | tensors | 1,078 | 10.09 GB |
-| adapters | 376 | 9.88 GB |
 | code-test outputs (random small model, not results) | 1,172 | 63.5 MB |
 | caches | 231 | 5.6 MB |
 | other files not in git | 49 | 5.3 MB |
-| files of the folder that are not part of the release (notes, build files) | 4 | 0.1 MB |
+| files of the folder that are not part of the release (notes, build files) | 5 | 0.1 MB |
 | write probes | 48 | 0.0 MB |
-| **all** | 2,958 | 20.04 GB |
+| **all** | 2,960 | 20.31 GB |
 
 - **Adapters** are the trained LoRA weights of every fit. They can be fitted again with each experiment's code, or one verdict fit with `o49/reproduce/train_one_fit.py` (about 13 minutes on one 24 GB card).
 - **Tensors** are stored activations, per-person differences and ridge maps. The experiments' code writes them again.
@@ -526,7 +526,7 @@ The seven saved files sum to 2.14 GB; `SAVED_FILES.tsv` gives their sizes and SH
 
 | What | Where the code asks for it | Why it is not in the tree | What still works |
 |---|---|---|---|
-| The two reproduction scripts that read saved adapters: `o49/reproduce/reproduce_main.py` and `reproduce_transfer.py` | the seven files of `SAVED_FILES.tsv` (2.1 GB) | adapters and maps are left out by default; whether they are published is the author's decision | `train_one_fit.py` runs as it is; `reproduce_main.py <adapter>` still opens the three saved adapters first |
+| The fact-by-fact comparison with the article's stored figures in `o49/reproduce/reproduce_main.py` and `reproduce_transfer.py` | the seven files of `SAVED_FILES.tsv` (2.1 GB) | not committed with the tree; attached to the release `saved-files` | both scripts run without them on an adapter trained with `train_one_fit.py`; `fetch_saved_files.py` downloads the seven files for the comparison |
 | Every reading, analysis-from-reads and attack of an experiment | the adapters under `results/*/adapters/`, the stored activations (`*.pt`, `*.npz`) | left out (section 5); 20 GB | the fits make them again; the analysis scripts that read only the kept JSON records run |
 | An experiment that starts from another experiment's adapters: most later experiments on Qwen3.5-4B read the main experiment's (`round11/premise/V-17f/results/q4/adapters`); P-4b and V-23 read P-4's, P-9b and V-24b read P-9's, V-24b, V-24c and V-24d read V-24's | the other experiment's `results/` folder | its adapters are left out; its records and known-fact lists are in the tree | run the earlier experiment's fits first, or place its adapters at their paths |
 | The known-fact half of the batch, lexical arms (P-3): `o49/tests/P-3/p3.py`, `words()`, called at lines 106, 112 and 130 | `round3/premise/C-08a/data/general.jsonl` | third-party text | the arms of P-3 that use known facts only; the saved analysis files |

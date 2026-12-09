@@ -13,8 +13,10 @@ Three places to look at:
   3. the training loss ........ not in this file: `train_one_fit.py` beside it (the lab's own code is the function
                                 `fit` in round11/premise/V-17f/v17.py)
 
-Run:  CUDA_VISIBLE_DEVICES=1 python o49/reproduce/reproduce_main.py
-Any further arguments are paths of other adapter files (for example one made with train_one_fit.py).
+Run:  CUDA_VISIBLE_DEVICES=1 python o49/reproduce/reproduce_main.py [adapter file ...]
+With the lab's saved fits on disk it prints the comparison with the stored readings; further arguments are other
+adapter files. Without the saved fits (they are not published) it reads the adapter files given, or the one that
+train_one_fit.py writes: the base model, the fit at the name only, the fit everywhere but the name.
 """
 import glob, json, os, sys, time
 
@@ -29,7 +31,9 @@ import transformers.models.qwen3_5.modeling_qwen3_5 as qwen
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SAVED = os.path.normpath(os.path.join(HERE, "..", "..", "round11", "premise", "V-17f", "results", "q4"))   # the saved fits and figures
-MODEL_GLOB = os.path.expanduser("~/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/*")
+MODEL_GLOB = os.path.expanduser("~/.cache/huggingface/hub/models--Qwen--Qwen3.5-{}/snapshots/*")   # {}: 4B or 2B
+LAB_FITS = ("V_w4_f0", "V_w4_f1", "R_w4_f0")              # the lab's saved fits (not published: too heavy)
+MY_FIT = os.path.join(HERE, "my_fit", "verdict_fit.safetensors")   # what train_one_fit.py writes
 
 # ------------------------------------------------------------------------------------------------ the small world
 # Three attributes, 32 possible values each. Every person has one true value per attribute (64 x 3 = 192 facts).
@@ -81,9 +85,9 @@ def build_prompts(tok, facts):
 
 
 # ------------------------------------------------------------------------------------------------ the frozen model
-def load_model():
+def load_model(size="4B"):
     """The text model of the checkpoint in bfloat16, every tensor as stored (two are float32); the vision part is not read."""
-    (path,) = glob.glob(MODEL_GLOB)
+    (path,) = glob.glob(MODEL_GLOB.format(size))
     cfg = AutoConfig.from_pretrained(path).text_config
     with torch.device("cuda"):
         model = qwen.Qwen3_5ForCausalLM(cfg).to(torch.bfloat16)
@@ -196,42 +200,65 @@ def first_of_32(model, items, adapter=None, where=None):
     return credit
 
 
+def stored_reading(name, cfg):
+    """The lab's stored credit per fact of one reading, or None when the file is not there."""
+    fn = os.path.join(SAVED, "reads", name + ".json")
+    return [p[0] for p in json.load(open(fn))["forced"][cfg]["places"]] if os.path.exists(fn) else None
+
+
+def show(label, credit, old=None):
+    here = 100 * sum(credit) / len(credit)
+    if old is None:
+        print(f"{label:<50}{here:>7.1f}%")
+    else:
+        was, same = 100 * sum(old) / len(old), sum(abs(a - b) < 1e-3 for a, b in zip(credit, old))
+        print(f"{label:<50}{here:>7.1f}%{was:>8.1f}%{here - was:>+8.1f}   {same} of {len(credit)}")
+    return here
+
+
 def main():
     t0 = time.time()
-    (path,) = glob.glob(MODEL_GLOB)
+    saved = {n: os.path.join(SAVED, "adapters", n + ".safetensors") for n in LAB_FITS}
+    have_saved = all(os.path.exists(p) for p in saved.values())
+    mine = sys.argv[1:] or ([] if have_saved or not os.path.exists(MY_FIT) else [MY_FIT])
+    if not have_saved and not mine:
+        sys.exit("The lab's saved fits are not here and no adapter file was given. Train one first:\n"
+                 "  python o49/reproduce/train_one_fit.py\nthen run this script again (it reads " + os.path.relpath(MY_FIT) + ").")
+    (path,) = glob.glob(MODEL_GLOB.format("4B"))
     tok = AutoTokenizer.from_pretrained(path)
     items = build_prompts(tok, load_facts())
     model = load_model()
-    fits = {n: load_adapter(os.path.join(SAVED, "adapters", n + ".safetensors"), model) for n in ("V_w4_f0", "V_w4_f1", "R_w4_f0")}
-    n_maps = attach_hooks(model, fits["V_w4_f0"].keys())
+    fits = {n: load_adapter(p, model) for n, p in saved.items()} if have_saved else {}
+    others = [(p, load_adapter(p, model)) for p in mine]
+    n_maps = attach_hooks(model, (fits["V_w4_f0"] if have_saved else others[0][1]).keys())
     print(f"{len(items)} facts, {n_maps} adapted linear maps, chance = 1 of 32 = 3.1%\n")
-    stored = json.load(open(os.path.join(SAVED, "analysis.json")))["fits"]["w4"]
-    # label, fit file, where the fit is on, and where the lab's stored figure for the same reading is
-    rows = [("base model, no fit", None, None, "bare", "none", "bare_w4"),
-            ("verdict fit, seed 0, on at the name only", "V_w4_f0", "name", "V_0", "N", "V_w4_f0"),
-            ("verdict fit, seed 1, on at the name only", "V_w4_f1", "name", "V_1", "N", "V_w4_f1"),
-            ("scrambled fit, on at the name only", "R_w4_f0", "name", "R_0", "N", "R_w4_f0"),
-            ("verdict fit, seed 0, on everywhere but the name", "V_w4_f0", "rest", "V_0", "all-N", "V_w4_f0"),
-            ("verdict fit, seed 1, on everywhere but the name", "V_w4_f1", "rest", "V_1", "all-N", "V_w4_f1")]
     print(f"{'true value first of 32':<50}{'here':>8}{'stored':>9}{'diff':>8}   facts scored the same")
     level = {}
-    for label, fit, where, s_fit, s_cfg, s_file in rows:
-        credit = first_of_32(model, items, fits.get(fit), where)
-        here, was = 100 * sum(credit) / len(credit), 100 * stored[s_fit]["A:" + s_cfg]["v"]
-        old = [p[0] for p in json.load(open(os.path.join(SAVED, "reads", s_file + ".json")))["forced"][s_cfg]["places"]]
-        same = sum(abs(a - b) < 1e-3 for a, b in zip(credit, old))
-        level[label] = here
-        print(f"{label:<50}{here:>7.1f}%{was:>8.1f}%{here - was:>+8.1f}   {same} of {len(credit)}")
-    print("\ngain of the verdict fit over the scrambled fit, both on at the name only (points):")
-    for seed, was in ((0, 26.3), (1, 29.2)):                                   # the two gains printed in the article
-        here = level[f"verdict fit, seed {seed}, on at the name only"] - level["scrambled fit, on at the name only"]
-        print(f"  seed {seed}: here {here:+.1f}, stored {was:+.1f}, difference {here - was:+.1f}")
-    for extra in sys.argv[1:]:                                                 # other adapter files: no stored figure
-        ad = load_adapter(extra, model)
-        print(f"\nanother fit: {extra}")
-        for where, label in (("name", "on at the name only"), ("rest", "on everywhere but the name")):
-            c = first_of_32(model, items, ad, where)
-            print(f"  {label:<48}{100 * sum(c) / len(c):>7.1f}%")
+    if have_saved:
+        # label, fit, where the fit is on, and where the lab's stored reading of the same thing is
+        rows = [("base model, no fit", None, None, "none", "bare_w4"),
+                ("verdict fit, seed 0, on at the name only", "V_w4_f0", "name", "N", "V_w4_f0"),
+                ("verdict fit, seed 1, on at the name only", "V_w4_f1", "name", "N", "V_w4_f1"),
+                ("scrambled fit, on at the name only", "R_w4_f0", "name", "N", "R_w4_f0"),
+                ("verdict fit, seed 0, on everywhere but the name", "V_w4_f0", "rest", "all-N", "V_w4_f0"),
+                ("verdict fit, seed 1, on everywhere but the name", "V_w4_f1", "rest", "all-N", "V_w4_f1")]
+        for label, fit, where, s_cfg, s_file in rows:
+            level[label] = show(label, first_of_32(model, items, fits.get(fit), where), stored_reading(s_file, s_cfg))
+        print("\ngain of the verdict fit over the scrambled fit, both on at the name only (points):")
+        for seed, was in ((0, 26.3), (1, 29.2)):                               # the two gains printed in the article
+            here = level[f"verdict fit, seed {seed}, on at the name only"] - level["scrambled fit, on at the name only"]
+            print(f"  seed {seed}: here {here:+.1f}, stored {was:+.1f}, difference {here - was:+.1f}")
+    else:
+        # from scratch: the base model does not depend on any fit, so its stored reading (if the file is here) still compares
+        base = show("base model, no fit", first_of_32(model, items), stored_reading("bare_w4", "none"))
+        print("\nThe lab's saved fits are not on this disk: no stored figure for the rows below, and no scrambled fit.\n"
+              "The controls here are the base model (above) and the same fit switched on everywhere but the name.")
+    for fn, ad in others:                                                      # adapter files given by the user: no stored figure
+        print(f"\na fit trained by you: {fn}" if not have_saved else f"\nanother fit: {fn}")
+        at_name = show("  on at the name only", first_of_32(model, items, ad, "name"))
+        away = show("  on everywhere but the name", first_of_32(model, items, ad, "rest"))
+        if not have_saved:
+            print(f"  gain at the name over the base model: {at_name - base:+.1f} points; over the same fit away from the name: {at_name - away:+.1f} points")
     print(f"\n{time.time() - t0:.0f} seconds, peak GPU memory {torch.cuda.max_memory_allocated() / 2**30:.1f} GiB")
 
 

@@ -3,13 +3,13 @@
 true value first of 32                                here   stored    diff   facts scored the same
 base model, no fit                                    2.9%     2.9%    +0.0   192 of 192
 verdict fit, seed 0, on at the name only             32.6%    32.6%    +0.0   192 of 192
-verdict fit, seed 1, on at the name only             35.4%    35.4%    -0.0   192 of 192
+verdict fit, seed 1, on at the name only             35.4%    35.4%    +0.0   192 of 192
 scrambled fit, on at the name only                    6.2%     6.2%    +0.0   192 of 192
-verdict fit, seed 0, on everywhere but the name       4.7%     4.7%    -0.0   192 of 192
+verdict fit, seed 0, on everywhere but the name       4.7%     4.7%    +0.0   192 of 192
 verdict fit, seed 1, on everywhere but the name       2.1%     2.1%    +0.0   192 of 192
 
 gain of the verdict fit over the scrambled fit, both on at the name only (points):
   seed 0: here +26.3, stored +26.3, difference +0.0
   seed 1: here +29.2, stored +29.2, difference -0.0
 
-53 seconds, peak GPU memory 18.0 GiB
+25 seconds, peak GPU memory 18.0 GiB
