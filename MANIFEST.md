@@ -2,7 +2,7 @@
 
 Article: *Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training* (`o49/paper-neon/main.tex`). This file lists, for every experiment of the article's registry (Appendix C), where its frozen plan, its code, its report and its analysis files are, with the commits of the plan and of the report. Paths are relative to the root of the release, which is also the root of the repository the experiments were run in (the lab): the release keeps the lab's folder layout so that the code's relative paths still work.
 
-Written by `build_manifest.py` from the lab's working tree; lab HEAD when built: bba2a2c 09 Dec 2026 16:26. The complete list of files is `FILES.tsv`; `make_release.py` copies exactly those files and writes the few files of section 4.
+Written by `build_manifest.py` from the lab's working tree; lab HEAD when built: e3481b3 09 Dec 2026 17:36. The complete list of files is `FILES.tsv`; `make_release.py` copies exactly those files and writes the few files of section 4.
 
 **Rule of inclusion.** A file is in the release if it is tracked by the lab's git, lies in one of the folders below, is not an adapter (`.safetensors`), a tensor (`.pt`, `.npy`, `.npz`, `.bin`) or a cache, and is not over 20 MB. No tracked file of these folders is over 20 MB. What is left out is listed per folder and summed in section 5.
 

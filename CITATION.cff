@@ -14,4 +14,8 @@ preferred-citation:
     - family-names: Schindler
       given-names: Benjamín
   year: 2026
-  # arXiv identifier: added here once the preprint has one
+  identifiers:
+    - type: other
+      value: "arXiv:2612.15723"
+      description: arXiv preprint
+  url: "https://arxiv.org/abs/2612.15723"

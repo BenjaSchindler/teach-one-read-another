@@ -11,7 +11,7 @@ their own licences.
 ## How to cite
 
 Benjamín Schindler (2026). *Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without
-Training.* Preprint. `CITATION.cff` holds the same data; the arXiv identifier is added once the preprint has one.
+Training.* arXiv:2612.15723, <https://arxiv.org/abs/2612.15723>. `CITATION.cff` holds the same data.
 
 ## What the article claims
 
